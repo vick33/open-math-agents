@@ -1,0 +1,11 @@
+separated grid supremum 8.84418099
+mesh numerator 884218099 over 100000000 maximizing block h 52
+mesh upper bound 8.84418099
+global upper bound 621/64 < 39/4 < 10
+
+Pinned Lean 4.33.1
+'OMA.DecimalPrimeDensity.hundred_carry' depends on axioms: [propext, Quot.sound]
+'OMA.DecimalPrimeDensity.surviving_shifts_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.DecimalPrimeDensity.seed_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Independent GCC/UBSan CPU verification on 2026-11-30 reproduced the same integer output.
