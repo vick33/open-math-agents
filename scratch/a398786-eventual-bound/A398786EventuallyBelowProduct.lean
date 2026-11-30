@@ -832,3 +832,368 @@ end A398786Proof
 #print axioms A398786Proof.quantitative_falloff
 #print axioms A398786Proof.eventually_strictly_below_product
 #print axioms A398786Proof.tendsto_ratio_zero
+
+/-!
+For each prime p between sqrt(n) and n/2, the reverse step at its largest
+multiple up to n has two choices. Choosing them independently gives distinct
+starts whose first visit to 1 is at step n.
+-/
+
+open Finset
+open OMA.S_oeis_a398786
+
+namespace A398786Lower
+
+/-- Primes that have a proper positive cofactor at their last multiple up to n
+and cannot share this multiple with another selected prime. -/
+def selectablePrimes (n : ℕ) : Finset ℕ :=
+  (Nat.primesLE (n / 2)).filter (fun p => n.sqrt < p)
+
+private def lastMultiple (n p : ℕ) : ℕ := p * (n / p)
+
+private theorem facts_of_selectable {n p : ℕ} (hp : p ∈ selectablePrimes n) :
+    p.Prime ∧ n.sqrt < p ∧ 2 ≤ n / p := by
+  obtain ⟨hp', hlow⟩ := Finset.mem_filter.mp hp
+  obtain ⟨hhi, hprime⟩ := Nat.mem_primesLE.mp hp'
+  refine ⟨hprime, hlow, (Nat.le_div_iff_mul_le hprime.pos).2 ?_⟩
+  simpa only [Nat.mul_comm] using (Nat.le_div_iff_mul_le (by decide : 0 < 2)).1 hhi
+
+private theorem lastMultiple_mem {n p : ℕ} (hp : p ∈ selectablePrimes n) :
+    lastMultiple n p ∈ Finset.Icc 2 n := by
+  obtain ⟨hprime, _, ht⟩ := facts_of_selectable hp
+  exact Finset.mem_Icc.mpr
+    ⟨ht.trans (Nat.le_mul_of_pos_left _ hprime.pos),
+      by simpa only [lastMultiple, Nat.mul_comm] using Nat.div_mul_le_self n p⟩
+
+private theorem lastMultiple_inj (n : ℕ) :
+    Set.InjOn (lastMultiple n) (↑(selectablePrimes n) : Set ℕ) := by
+  intro p hp q hq he
+  obtain ⟨hp', hps, _⟩ := facts_of_selectable hp
+  obtain ⟨hq', hqs, _⟩ := facts_of_selectable hq
+  by_contra hn
+  have hc := (Nat.coprime_primes hp' hq').2 hn
+  have hpdiv : p ∣ lastMultiple n p := Nat.dvd_mul_right _ _
+  have hqdiv : q ∣ lastMultiple n p := he ▸ Nat.dvd_mul_right q (n / q)
+  have hpos : 0 < lastMultiple n p := by
+    have := (Finset.mem_Icc.mp (lastMultiple_mem hp)).1
+    omega
+  have hle : p * q ≤ n := (Nat.le_of_dvd hpos (hc.mul_dvd_of_dvd_of_dvd hpdiv hqdiv)).trans
+    (Finset.mem_Icc.mp (lastMultiple_mem hp)).2
+  have hlarge : n.sqrt.succ ^ 2 ≤ p * q := by
+    rw [pow_two]
+    exact Nat.mul_le_mul (by omega) (by omega)
+  exact (not_le_of_gt (Nat.lt_succ_sqrt' n)) (hlarge.trans hle)
+
+private theorem not_dvd_later {n p j : ℕ} (hp : p.Prime)
+    (hj : lastMultiple n p < j) (hjn : j ≤ n) : ¬ p ∣ j := by
+  rintro ⟨k, rfl⟩
+  have hk : k ≤ n / p := (Nat.le_div_iff_mul_le hp.pos).2 (by simpa [Nat.mul_comm] using hjn)
+  exact (not_le_of_gt hj) (Nat.mul_le_mul_left p hk)
+
+private def choicesAt (n : ℕ) (U : Finset ℕ) (j : ℕ) : Finset ℕ :=
+  U.filter fun p => lastMultiple n p = j
+
+private theorem choicesAt_cases {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    (j : ℕ) : choicesAt n U j = ∅ ∨
+      ∃ p ∈ U, lastMultiple n p = j ∧ choicesAt n U j = {p} := by
+  rcases (choicesAt n U j).eq_empty_or_nonempty with h | ⟨p, hp⟩
+  · exact Or.inl h
+  · obtain ⟨hpU, hpj⟩ := Finset.mem_filter.mp hp
+    refine Or.inr ⟨p, hpU, hpj, Finset.eq_singleton_iff_unique_mem.2 ⟨hp, ?_⟩⟩
+    intro q hq
+    obtain ⟨hqU, hqj⟩ := Finset.mem_filter.mp hq
+    exact lastMultiple_inj n (hU hqU) (hU hpU) (hqj.trans hpj.symm)
+
+private def multiplier (n : ℕ) (U : Finset ℕ) (j : ℕ) : ℕ :=
+  j / (∏ p ∈ choicesAt n U j, p)
+
+private theorem multiplier_split {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    (j : ℕ) : multiplier n U j * (∏ p ∈ choicesAt n U j, p) = j := by
+  rcases choicesAt_cases hU j with h | ⟨p, _, hpj, h⟩
+  · simp [multiplier, h]
+  · have hd : p ∣ j := hpj ▸ Nat.dvd_mul_right p (n / p)
+    simpa [multiplier, h] using Nat.div_mul_cancel hd
+
+private theorem multiplier_ge_two {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    {j : ℕ} (hj : 2 ≤ j) : 2 ≤ multiplier n U j := by
+  rcases choicesAt_cases hU j with h | ⟨p, hpU, hpj, h⟩
+  · simpa [multiplier, h] using hj
+  · obtain ⟨hp, _, hq⟩ := facts_of_selectable (hU hpU)
+    rw [multiplier, h, prod_singleton, ← hpj, lastMultiple, Nat.mul_div_cancel_left _ hp.pos]
+    exact hq
+
+private def state (n : ℕ) (U : Finset ℕ) (k : ℕ) : ℕ :=
+  ∏ j ∈ Finset.Ioc k n, multiplier n U j
+
+private theorem state_pos {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    {k : ℕ} (hk : 1 ≤ k) : 0 < state n U k :=
+  prod_pos fun j hj => by
+    have h := (Finset.mem_Ioc.mp hj).1
+    have := multiplier_ge_two hU (show 2 ≤ j by omega)
+    omega
+
+private theorem state_pred (n : ℕ) (U : Finset ℕ) {j : ℕ} (hj : j ∈ Finset.Icc 2 n) :
+    state n U (j - 1) = multiplier n U j * state n U j := by
+  obtain ⟨hj₂, hjn⟩ := Finset.mem_Icc.mp hj
+  have he : Finset.Ioc (j-1) n = insert j (Finset.Ioc j n) := by
+    ext i
+    simp only [Finset.mem_Ioc, Finset.mem_insert]
+    omega
+  unfold state
+  rw [he, prod_insert]
+  simp
+
+private theorem gcd_state {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    (j : ℕ) :
+    j.gcd (multiplier n U j * state n U j) = multiplier n U j := by
+  rcases choicesAt_cases hU j with hempty | ⟨p, hpU, hpj, hpone⟩
+  · have hm : multiplier n U j = j := by simp [multiplier, hempty]
+    rw [hm]
+    exact Nat.gcd_eq_left_iff_dvd.mpr (Nat.dvd_mul_right j (state n U j))
+  · have hp := (facts_of_selectable (hU hpU)).1
+    have hsplit : multiplier n U j * p = j := by
+      simpa only [hpone, prod_singleton] using multiplier_split hU j
+    have hnodvd : ¬ p ∣ state n U j := hp.prime.not_dvd_finsetProd fun i hi hd => by
+      obtain ⟨hlt, hle⟩ := Finset.mem_Ioc.mp hi
+      have hdi : multiplier n U i ∣ i := ⟨_, (multiplier_split hU i).symm⟩
+      exact not_dvd_later hp (by simpa only [hpj] using hlt) hle (hd.trans hdi)
+    calc
+      _ = (multiplier n U j * p).gcd (multiplier n U j * state n U j) :=
+        congrArg (fun k => k.gcd (multiplier n U j * state n U j)) hsplit.symm
+      _ = _ := by
+        rw [Nat.gcd_mul_left, (hp.coprime_iff_not_dvd.mpr hnodvd).gcd_eq_one, mul_one]
+
+private theorem reverse_step {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    {j : ℕ} (hj : j ∈ Finset.Icc 2 n) : step j (state n U (j-1)) = state n U j := by
+  rw [state_pred n U hj, step]
+  have hg := multiplier_ge_two hU (Finset.mem_Icc.mp hj).1
+  have hh : ¬ j.Coprime (multiplier n U j * state n U j) := by
+    change j.gcd (multiplier n U j * state n U j) ≠ 1
+    rw [gcd_state hU j]
+    omega
+  rw [if_neg hh, gcd_state hU j, Nat.mul_div_cancel_left _ (by omega)]
+
+private theorem trajectory_succ {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    (k : ℕ) (hk : k < n) :
+    b (state n U 1) (k+1) = state n U (k+1) := by
+  induction k with
+  | zero => rfl
+  | succ k ih =>
+    change step (k+2) (b (state n U 1) (k+1)) = state n U (k+2)
+    rw [ih (by omega)]
+    have h := reverse_step hU (j := k+2) (Finset.mem_Icc.mpr ⟨by omega, by omega⟩)
+    simpa only [show k+2-1 = k+1 by omega] using h
+
+private theorem trajectory {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    {k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) : b (state n U 1) k = state n U k := by
+  obtain ⟨i, rfl⟩ := Nat.exists_eq_succ_of_ne_zero (by omega : k ≠ 0)
+  exact trajectory_succ hU i (by omega)
+
+private theorem starts_hit {n : ℕ} {U : Finset ℕ} (hU : U ⊆ selectablePrimes n)
+    (hn : 1 ≤ n) : 1 ≤ state n U 1 ∧ Hits (state n U 1) n := by
+  refine ⟨state_pos hU (by decide), ?_, ?_⟩
+  · rw [trajectory hU hn le_rfl]
+    simp [state]
+  · intro k hk hkn
+    rw [trajectory hU hk hkn.le]
+    have hp := state_pred n U (j := k+1) (Finset.mem_Icc.mpr ⟨by omega, by omega⟩)
+    rw [show k+1-1 = k by omega] at hp
+    have hg := multiplier_ge_two hU (show 2 ≤ k+1 by omega)
+    have hpos := state_pos hU (show 1 ≤ k+1 by omega)
+    have hle := Nat.le_mul_of_pos_right (multiplier n U (k+1)) hpos
+    omega
+
+private theorem state_product (n : ℕ) {U : Finset ℕ} (hU : U ⊆ selectablePrimes n) :
+    state n U 1 * (∏ p ∈ U, p) = ∏ j ∈ Finset.Ioc 1 n, j := by
+  have hsplit : (∏ j ∈ Finset.Ioc 1 n, ∏ p ∈ choicesAt n U j, p) = ∏ p ∈ U, p := by
+    apply Finset.prod_fiberwise_of_maps_to
+    intro p hp
+    obtain ⟨hl, hh⟩ := Finset.mem_Icc.mp (lastMultiple_mem (hU hp))
+    exact Finset.mem_Ioc.mpr ⟨by omega, hh⟩
+  rw [← hsplit, state, ← Finset.prod_mul_distrib]
+  exact Finset.prod_congr rfl fun j _ => multiplier_split hU j
+
+private theorem starts_injective (n : ℕ) :
+    Set.InjOn (fun U : Finset ℕ => state n U 1)
+      (↑(selectablePrimes n).powerset : Set (Finset ℕ)) := by
+  intro U hU V hV he
+  have hUS := Finset.mem_powerset.mp hU
+  have hVS := Finset.mem_powerset.mp hV
+  have hpos := state_pos hUS (by decide : 1 ≤ 1)
+  change state n U 1 = state n V 1 at he
+  have heq : (∏ p ∈ U, p) = ∏ p ∈ V, p := Nat.eq_of_mul_eq_mul_left hpos
+    ((state_product n hUS).trans ((state_product n hVS).symm.trans (by rw [he])))
+  have sub_from_product {S T : Finset ℕ} (hS : S ⊆ selectablePrimes n)
+      (hT : T ⊆ selectablePrimes n) (e : (∏ p ∈ S, p) = ∏ p ∈ T, p) : S ⊆ T := by
+    intro p hp
+    have hpr := (facts_of_selectable (hS hp)).1
+    have hd : p ∣ ∏ q ∈ S, q := Finset.dvd_prod_of_mem (fun q => q) hp
+    rw [e] at hd
+    obtain ⟨q, hq, hpq⟩ := (hpr.prime.dvd_finsetProd_iff (fun q : ℕ => q)).mp hd
+    have eq := (Nat.prime_dvd_prime_iff_eq hpr (facts_of_selectable (hT hq)).1).mp hpq
+    exact eq ▸ hq
+  exact le_antisymm (sub_from_product hUS hVS heq) (sub_from_product hVS hUS heq.symm)
+
+private theorem le_step_times {j : ℕ} (hj : 2 ≤ j) (x : ℕ) : x ≤ j * step j x := by
+  unfold step
+  split
+  · exact (Nat.le_add_right x j).trans (Nat.le_mul_of_pos_left _ (by omega))
+  · have hdiv : x.gcd j ∣ x := Nat.gcd_dvd_left x j
+    rw [Nat.gcd_comm j x]
+    calc
+      x = x / x.gcd j * x.gcd j := (Nat.div_mul_cancel hdiv).symm
+      _ ≤ x / x.gcd j * j :=
+        Nat.mul_le_mul_left _ (Nat.le_of_dvd (by omega) (Nat.gcd_dvd_right x j))
+      _ = _ := Nat.mul_comm _ _
+
+private theorem starts_finite (n : ℕ) (hn : 1 ≤ n) :
+    {m : ℕ | 1 ≤ m ∧ Hits m n}.Finite := by
+  apply (Set.finite_le_nat n.factorial).subset
+  intro m hm
+  have h (k : ℕ) : m ≤ (k+1).factorial * b m (k+1) := by
+    induction k with
+    | zero => simp [b]
+    | succ k ih =>
+      have hs := le_step_times (j := k+2) (by omega) (b m (k+1))
+      change b m (k+1) ≤ (k+2) * b m (k+2) at hs
+      calc
+        m ≤ (k+1).factorial * b m (k+1) := ih
+        _ ≤ (k+1).factorial * ((k+2)*b m (k+2)) := Nat.mul_le_mul_left _ hs
+        _ = _ := by
+          change _ = (k+1+1).factorial * b m (k+2)
+          rw [Nat.factorial_succ (k+1)]
+          ac_rfl
+  have hb := h (n-1)
+  rw [show n-1+1=n by omega, hm.2.1, mul_one] at hb
+  exact hb
+
+/-- Each subset of the primes in (sqrt(n), n/2] supplies a distinct start
+whose first hit is at n. -/
+theorem power_le_a (n : ℕ) (hn : 1 ≤ n) : 2^(selectablePrimes n).card ≤ a n := by
+  let F : Finset ℕ → ℕ := fun U => state n U 1
+  let P := (selectablePrimes n).powerset
+  have hsub : F '' (↑P : Set (Finset ℕ)) ⊆ {m | 1 ≤ m ∧ Hits m n} := by
+    rintro m ⟨U, hU, rfl⟩
+    exact starts_hit (Finset.mem_powerset.mp hU) hn
+  calc
+    _ = (↑P : Set (Finset ℕ)).ncard := by
+      rw [Set.ncard_coe_finset]
+      exact (Finset.card_powerset _).symm
+    _ = (F '' (↑P : Set (Finset ℕ))).ncard := (starts_injective n).ncard_image.symm
+    _ ≤ a n := Set.ncard_le_ncard hsub (starts_finite n hn)
+
+/-- A398786 has an exponential lower bound in the number of primes between
+the square root and half of the index. -/
+theorem primeCounting_power_le_a (n : ℕ) (hn : 1 ≤ n) :
+    2^((n / 2).primeCounting - n.sqrt.primeCounting) ≤ a n := by
+  have h : (n / 2).primesLE.filter (fun p => ¬n.sqrt < p) =
+      (min (n / 2) n.sqrt).primesLE := by
+    ext p
+    simp only [Finset.mem_filter, Nat.mem_primesLE, not_lt, le_min_iff]
+    tauto
+  have hc := Finset.card_filter_add_card_filter_not (s := (n/2).primesLE)
+    (fun p => n.sqrt < p)
+  change (selectablePrimes n).card + _ = _ at hc
+  rw [h, Nat.primesLE_card_eq_primeCounting, Nat.primesLE_card_eq_primeCounting] at hc
+  have hle : (n/2).primeCounting - n.sqrt.primeCounting ≤ (selectablePrimes n).card := by
+    rcases le_total (n/2) n.sqrt with hh | hh
+    · have hp : (n/2).primeCounting ≤ n.sqrt.primeCounting := by
+        rw [← Nat.primesLE_card_eq_primeCounting, ← Nat.primesLE_card_eq_primeCounting]
+        apply Finset.card_le_card
+        intro p hp
+        obtain ⟨h₁, h₂⟩ := Nat.mem_primesLE.mp hp
+        exact Nat.mem_primesLE.mpr ⟨h₁.trans hh, h₂⟩
+      omega
+    · rw [min_eq_right hh] at hc
+      omega
+  exact (Nat.pow_le_pow_right (by decide) hle).trans (power_le_a n hn)
+
+end A398786Lower
+
+#print axioms A398786Lower.power_le_a
+#print axioms A398786Lower.primeCounting_power_le_a
+
+
+namespace A398786Lower
+
+open Filter
+
+private theorem counting_le_self (n : ℕ) : n.primeCounting ≤ n := by
+  rw [← Nat.primesLE_card_eq_primeCounting]
+  have hsub : n.primesLE ⊆ Finset.Icc 1 n := by
+    intro p hp
+    obtain ⟨hb, hp⟩ := Nat.mem_primesLE.mp hp
+    exact Finset.mem_Icc.mpr ⟨hp.one_le, hb⟩
+  exact (Finset.card_le_card hsub).trans_eq (by simp)
+
+/-- Chebyshev's explicit lower bound gives exponential growth in n / log n. -/
+theorem eventually_exp_le :
+    ∀ᶠ n : ℕ in atTop, Real.exp ((Real.log 2)^2 * (n : ℝ) / (6 * Real.log (n : ℝ))) ≤ a n := by
+  let ε := Real.log 2 / 12
+  have logTwoPos : 0 < Real.log 2 := Real.log_pos (by norm_num)
+  have hε : 0 < ε := div_pos logTwoPos (by norm_num)
+  have he := (isLittleO_log_rpow_atTop (r := 1/2) (by norm_num)).def hε
+  have hnlog : ∀ᶠ n : ℕ in atTop, Real.log (n : ℝ) ≤ ε * Real.sqrt n := by
+    have H := (tendsto_natCast_atTop_atTop (R := ℝ)).eventually he
+    filter_upwards [H, eventually_ge_atTop (1 : ℕ)] with n h hn
+    have hp : (1 : ℝ) ≤ n := by exact_mod_cast hn
+    simpa only [Real.norm_of_nonneg (Real.log_nonneg hp), ← Real.sqrt_eq_rpow,
+      Real.norm_of_nonneg (Real.sqrt_nonneg (n : ℝ))] using h
+  filter_upwards [hnlog, eventually_ge_atTop (4 : ℕ)] with n hlog hn
+  let m := n / 2
+  let d := m.primeCounting - n.sqrt.primeCounting
+  let L := Real.log (n : ℝ)
+  have hn₁ : (1 : ℝ) ≤ n := by exact_mod_cast (show 1 ≤ n by omega)
+  have hL : 0 < L := Real.log_pos (by exact_mod_cast (show 1 < n by omega))
+  have hm : 2 ≤ m := by dsimp [m]; omega
+  have hm' : (1 : ℝ) < m := by exact_mod_cast (show 1 < m by omega)
+  have hmn : (m : ℝ) ≤ n := by exact_mod_cast Nat.div_le_self n 2
+  have hm1n : (m : ℝ) + 1 ≤ n := by
+    exact_mod_cast (show m+1 ≤ n by dsimp [m]; omega)
+  have hthird : (n : ℝ) ≤ 3 * (m : ℝ) := by
+    exact_mod_cast (show n ≤ 3*m by dsimp [m]; omega)
+  have hcheb := (div_le_iff₀ (Real.log_pos hm')).mp (Chebyshev.pi_ge m)
+  have hlog_m : Real.log (m : ℝ) ≤ L := Real.log_le_log (by linarith) hmn
+  have hlog_m1 : Real.log ((m : ℝ)+1) ≤ L := Real.log_le_log (by positivity) hm1n
+  have hpi : (m.primeCounting : ℝ)*L ≥ (Real.log 2)*(n : ℝ)/3 - L := by
+    have hmul := mul_le_mul_of_nonneg_left hlog_m (Nat.cast_nonneg (α := ℝ) m.primeCounting)
+    have hhalf := mul_le_mul_of_nonneg_right hthird logTwoPos.le
+    linarith
+  have hsqrt : (n.sqrt : ℝ) ≤ Real.sqrt (n : ℝ) :=
+    (Real.le_sqrt (by positivity) (by positivity)).2 (by exact_mod_cast Nat.sqrt_le' n)
+  have hs : Real.sqrt (n : ℝ) ≤ n := (Real.sqrt_le_iff.mpr ⟨by positivity, by nlinarith⟩)
+  have hsmall : (n.sqrt.primeCounting : ℝ) * L ≤ ε * (n : ℝ) := by
+    have hpiS : (n.sqrt.primeCounting : ℝ) ≤ n.sqrt := by exact_mod_cast counting_le_self n.sqrt
+    have hcast : (n.sqrt.primeCounting : ℝ) ≤ Real.sqrt n := hpiS.trans hsqrt
+    have hmul := mul_le_mul_of_nonneg_right hcast hL.le
+    have hmul' := mul_le_mul_of_nonneg_left hlog (Real.sqrt_nonneg (n : ℝ))
+    dsimp [L] at hmul
+    calc
+      _ ≤ Real.sqrt (n : ℝ) * Real.log (n : ℝ) := hmul
+      _ ≤ Real.sqrt (n : ℝ) * (ε * Real.sqrt (n : ℝ)) := hmul'
+      _ = _ := by
+        rw [show ∀ x a : ℝ, x * (a * x) = a * x^2 by intros; ring,
+          Real.sq_sqrt (by positivity)]
+  have hlarge : L ≤ ε * (n : ℝ) :=
+    hlog.trans (mul_le_mul_of_nonneg_left hs hε.le)
+  have hdiffNat : m.primeCounting ≤ d + n.sqrt.primeCounting := by dsimp [d]; omega
+  have hdiff : (m.primeCounting : ℝ) ≤ (d : ℝ) + n.sqrt.primeCounting := by exact_mod_cast hdiffNat
+  have hdiffL := mul_le_mul_of_nonneg_right hdiff hL.le
+  have hbudget : (Real.log 2)*(n : ℝ)/6 ≤ (d : ℝ)*L := by
+    have heqn : ε * (n : ℝ) = Real.log 2 * (n : ℝ) / 12 := by dsimp [ε]; ring
+    rw [heqn] at hsmall hlarge
+    rw [add_mul] at hdiffL
+    linarith
+  have hbudget' := mul_le_mul_of_nonneg_left hbudget logTwoPos.le
+  have hExp : (Real.log 2)^2 * (n : ℝ) / (6*L) ≤ (d : ℝ) * Real.log 2 := by
+    apply (div_le_iff₀ (by positivity)).2
+    nlinarith
+  calc
+    _ ≤ Real.exp ((d : ℝ)*Real.log 2) := Real.exp_le_exp.mpr hExp
+    _ = (2:ℝ)^d := by rw [Real.exp_nat_mul, Real.exp_log (by norm_num)]
+    _ ≤ _ := by exact_mod_cast primeCounting_power_le_a n (by omega)
+
+end A398786Lower
+
+#print axioms A398786Lower.eventually_exp_le
+
