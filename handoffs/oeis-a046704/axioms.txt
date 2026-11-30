@@ -1,0 +1,6 @@
+'OMA.R_oeis_a046704_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a046704_R1.additive_asymptotic_iff_local_pnt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditivePrimeTauberian.gaussian_translates_determine_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditivePrimeTauberian.tendsto_gaussian_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditivePrimeTauberian.weak_iff_vague' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AddTight.compact_of_gaussian_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
