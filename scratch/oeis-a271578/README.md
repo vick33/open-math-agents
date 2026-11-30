@@ -30,6 +30,14 @@ c++ -O3 -std=c++17 magic-exact.cpp -o magic-exact
 ./magic-exact 152
 ```
 
+A second complete enumeration allowed all primes, including 2, and indexed disjoint pairs of rows by cumulative column and diagonal sums. It checked 42,184 signature matches at sum 152 and found zero fully disjoint boards. As a positive control it counted exactly 480 ordered squares at sum 154. The five stored sums suffice because the fourth column is forced by the total row sums. [Independent implementation](magic-meet.cpp)
+
+```sh
+c++ -O3 -std=c++17 magic-meet.cpp -o magic-meet
+./magic-meet 152
+./magic-meet 154
+```
+
 ## Singular series
 
 The two partitions enumerate subsets of cells over each odd prime up to 1024 and at the generic prime 1031. They compute exact ranks with an independent randomized differential test. A separate direct enumeration at 3, 5, 7 and 11 checks both the zero and nonzero targets. The proof explains the Hadamard bound covering every larger prime. [Coefficient tables and direct results](magic-singular-series.json)
