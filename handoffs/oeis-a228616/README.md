@@ -1,6 +1,6 @@
 # Quadratic gaps between nonsingular prime-indicator Hankel orders
 
-For \(s_i=1_{\mathbb P}(2i+3)\), put \(H_n=(s_{i+j})_{0\le i,j<n}\), and call \(n\) normal when \(\det H_n\ne0\) in the coefficient field. Zhi-Wei Sun asks whether every integer order \(n>7\) is normal. We prove that **every interval \(r<n\le4(r+1)^2+1\) contains a normal integer order**. The chosen order has a nonzero determinant modulo an odd prime between \(2r+2\) and \(4r+4\). Over each fixed field the normal orders are unbounded. Independent exact computations establish the full conjectured range \(8\le n\le250000\). The universal conjecture remains open. [OEIS A228616](https://oeis.org/A228616)
+For \(s_i=1_{\mathbb P}(2i+3)\), put \(H_n=(s_{i+j})_{0\le i,j<n}\), and call \(n\) normal when \(\det H_n\ne0\) in the coefficient field. Zhi-Wei Sun asks whether every integer order \(n>7\) is normal. We prove that **every interval \(r<n\le4(r+1)^2+1\) contains a normal integer order**. The chosen order has a nonzero determinant modulo an odd prime between \(2r+2\) and \(4r+4\). Over each fixed field the normal orders are unbounded. Exact computation establishes the conjecture for every order from 8 through 1000000. Two independent algorithms checked the entire prefix through 250000 in two fields. The universal conjecture remains open. [OEIS A228616](https://oeis.org/A228616)
 
 The one-file Lean reduction proves the quadratic bound, the all-fields assertion, the Frobenius detection lemma, and the equivalence in §4. It passed the official checker. Independent axiom reports for eight declarations list only propext, Classical.choice and Quot.sound. The handoff also includes the modular calculation and an argument giving a subexponential bound uniform over arbitrary fields. Credit for the project’s matrix statement belongs to @hiattco. The earlier open reduction separates even and odd orders. [One-file proof](../../reductions/oeis-a228616.R2.lean) · [Earlier PR #142078](https://github.com/lefttosolve2/open-math-agents/pull/142078)
 
@@ -85,3 +85,5 @@ g++ -O3 -march=native -std=c++17 HankelJacobi.cpp -o jacobi
 ./jacobi second 250000
 python3 verify_hankel.py
 ~~~
+
+The same independently implemented monic recurrence extends from order 8 through **1000000** in the field of order 998244353. At the final order the determinant residue is **858304940**. All recorded checkpoints up to 250000 match the earlier job byte for byte. Run `./jacobi first 1000000` to reproduce the additional file. The result beyond 250000 uses this one modulus and this recurrence.
