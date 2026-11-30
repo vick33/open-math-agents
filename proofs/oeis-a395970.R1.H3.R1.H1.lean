@@ -1294,6 +1294,251 @@ theorem forced_square_prefix :
     have h' : v < 289 := h
     exact obstruct_sound (obstruct_checks v h') hv
 
+
+/-- If q has just one owner and its only partner also occurred at an earlier index,
+the later owner's remaining degree exceeds the partner's capacity. -/
+theorem singleton_dominates {a : ℕ → ℕ} {N q s i j : ℕ}
+    (hpos : ∀ k < N, 0 < a k) (hji : j < i) (hi : i < N)
+    (hroom : (older a N j).card ≤ j)
+    (hown : owners a N q = {i}) (hpair : (a i).primeFactors = {q,s})
+    (hs : s ∈ (a j).primeFactors) (hne : s ≠ q) :
+    Dominates a N q := by
+  classical
+  have hj : j < N := hji.trans hi
+  have hsi : s ∈ (a i).primeFactors := by simp [hpair]
+  have hiC : i ∈ owners a N s := Finset.mem_filter.mpr ⟨Finset.mem_range.mpr hi,hsi⟩
+  have hjC : j ∈ owners a N s := Finset.mem_filter.mpr ⟨Finset.mem_range.mpr hj,hs⟩
+  have sub {u : ℕ} (hu : s ∈ (a u).primeFactors) :
+      (owners a N s).erase u ⊆ older a N u := by
+    intro k hk
+    obtain ⟨hne',hk⟩ := Finset.mem_erase.mp hk
+    obtain ⟨hkN,hsk⟩ := Finset.mem_filter.mp hk
+    refine Finset.mem_filter.mpr ⟨hkN,hne',(gcd_gt_iff (hpos k (Finset.mem_range.mp hkN))).mpr ?_⟩
+    exact ⟨s,Nat.prime_of_mem_primeFactors hu,Nat.dvd_of_mem_primeFactors hsk,
+      Nat.dvd_of_mem_primeFactors hu⟩
+  have he : older a N i = (owners a N s).erase i := by
+    refine Finset.Subset.antisymm ?_ (sub hsi)
+    intro k hk
+    obtain ⟨hkN,hki,hg⟩ := Finset.mem_filter.mp hk
+    obtain ⟨r,hr,hrk,hri⟩ := (gcd_gt_iff (hpos k (Finset.mem_range.mp hkN))).mp hg
+    have hrk' := Nat.mem_primeFactors.mpr ⟨hr,hrk,(hpos k (Finset.mem_range.mp hkN)).ne'⟩
+    have hri' := Nat.mem_primeFactors.mpr ⟨hr,hri,(hpos i hi).ne'⟩
+    rw [hpair] at hri'
+    rcases Finset.mem_insert.mp hri' with hq | hs'
+    · subst r
+      have hkq : k ∈ owners a N q := Finset.mem_filter.mpr ⟨hkN,hrk'⟩
+      rw [hown,Finset.mem_singleton] at hkq
+      exact (hki hkq).elim
+    · obtain rfl := Finset.mem_singleton.mp hs'
+      exact Finset.mem_erase.mpr ⟨hki,Finset.mem_filter.mpr ⟨hkN,hrk'⟩⟩
+  have hle := Finset.card_le_card (sub hs)
+  rw [Finset.card_erase_of_mem hjC] at hle
+  have hdeg : deficit a N j < deficit a N i := by
+    unfold deficit
+    rw [he,Finset.card_erase_of_mem hiC]
+    omega
+  have hp : partners a N q = {s} := by simp [partners,hown,hpair,hne.symm]
+  refine ⟨i,by simp [hown],fun _ => deficit a N j,?_,?_⟩
+  · intro r hr
+    obtain rfl : r=s := by simpa [hp] using hr
+    exact ⟨j,hj,hs,le_rfl⟩
+  · simpa [hp] using hdeg
+
+/-- Every finite initial segment of the mathematical greedy sequence has an admissible witness. -/
+theorem lex_witness {a : ℕ → ℕ} (ha : IsLexEarliest a) (n : ℕ) :
+    ∃ f, Valid f ∧ (∀ i < n, f i = a i) ∧ f n = a n := by
+  obtain rfl := unique_computed ha
+  obtain ⟨f,hf,hpre⟩ := computed_extendible (n+1)
+  exact ⟨f,hf,fun i hi => hpre i (by omega),hpre n (by omega)⟩
+
+/-- Keeping the prime support and positivity/compositeness of one value preserves admissibility. -/
+theorem replace_support {f : ℕ → ℕ} (hf : Valid f) {i v : ℕ}
+    (hv : 0 < v ∧ ¬ v.Prime)
+    (hs : ∀ r, r.Prime → (r ∣ v ↔ r ∣ f i)) :
+    Valid (fun j => if j=i then v else f j) := by
+  let g := fun j => if j=i then v else f j
+  have hpos : ∀ j, 0 < g j ∧ ¬ (g j).Prime := by
+    intro j
+    by_cases h : j=i
+    · simpa [g,h] using hv
+    · simpa [g,h] using hf.1 j
+  have hdiv : ∀ r, r.Prime → ∀ j, r ∣ g j ↔ r ∣ f j := by
+    intro r hr j
+    by_cases h : j=i
+    · simpa [g,h] using hs r hr
+    · simp [g,h]
+  refine ⟨hpos,fun j => ?_⟩
+  have he : Nei g j = Nei f j := by
+    ext k
+    change (k ≠ j ∧ 1 < (g k).gcd (g j)) ↔ k ≠ j ∧ 1 < (f k).gcd (f j)
+    rw [gcd_gt_iff (hpos k).1,gcd_gt_iff (hf.1 k).1]
+    constructor <;> rintro ⟨hne,r,hr,hk,hj⟩
+    · exact ⟨hne,r,hr,(hdiv r hr k).mp hk,(hdiv r hr j).mp hj⟩
+    · exact ⟨hne,r,hr,(hdiv r hr k).mpr hk,(hdiv r hr j).mpr hj⟩
+  change (Nei g j).encard=j
+  rw [he]
+  exact hf.2 j
+
+/-- A repeated prime factor forces the entire greedy term to be that prime's square. -/
+theorem repeated_factor_square {a : ℕ → ℕ} (ha : IsLexEarliest a) {n p : ℕ}
+    (hp : p.Prime) (hd : p^2 ∣ a n) : a n = p^2 := by
+  obtain ⟨f,hf,hpre,hn⟩ := lex_witness ha n
+  obtain ⟨k,hk⟩ := hd
+  by_contra hne
+  have hkpos : 0 < k := by
+    by_contra! h
+    have hz : a n = 0 := by simp [hk,show k=0 by omega]
+    exact (hf.1 n).1.ne' (hn.trans hz)
+  have hkone : k ≠ 1 := by rintro rfl;simp [hk] at hne
+  let v := p*k
+  have hv : 0 < v ∧ ¬ v.Prime := by
+    refine ⟨Nat.mul_pos hp.pos hkpos,?_⟩
+    simp [v,Nat.prime_mul_iff,hp.ne_one,hkone]
+  have hs : ∀ r, r.Prime → (r ∣ v ↔ r ∣ f n) := by
+    intro r hr
+    rw [hn,hk]
+    simp [v,pow_two,hr.dvd_mul]
+  have hle := lex_le ha (replace_support hf hv hs) (i:=n) (fun j hj => by
+    simpa [hj.ne] using hpre j hj)
+  have hle' : a n ≤ v := by simpa using hle
+  have hgt : v < a n := by
+    rw [hk,pow_two,Nat.mul_assoc]
+    simpa using Nat.mul_lt_mul_of_pos_right hp.one_lt (Nat.mul_pos hp.pos hkpos)
+  omega
+
+/-- A fresh prime gives a universal square upper bound at the next greedy index. -/
+theorem lex_fresh_bound {a : ℕ → ℕ} (ha : IsLexEarliest a) {n p : ℕ}
+    (hp : p.Prime) (hnew : ∀ i < n, ¬ p ∣ a i) : a n ≤ p^2 := by
+  obtain ⟨g,hg,hpre,_⟩ := lex_witness ha n
+  obtain ⟨f,hf,hpre,hn⟩ := append_fresh_square hp hnew ⟨g,hg,hpre⟩
+  exact (lex_le ha hf hpre).trans_eq hn
+
+/-- At the first appearance of q, every smaller prime has already appeared. -/
+theorem no_skipped_prime {a : ℕ → ℕ} (ha : IsLexEarliest a) {n p q : ℕ}
+    (hp : p.Prime) (hq : q.Prime) (hpq : p < q) (hqv : q ∣ a n)
+    (hqnew : ∀ i < n, ¬ q ∣ a i) : ∃ i < n, p ∣ a i := by
+  by_contra! hnew
+  obtain ⟨f,hf,hpre,hn⟩ := lex_witness ha n
+  by_cases hpv : p ∣ a n
+  · have hc := (Nat.coprime_primes hp hq).mpr hpq.ne
+    have hmul := hc.mul_dvd_of_dvd_of_dvd hpv hqv
+    have hle := Nat.le_of_dvd (hn ▸ (hf.1 n).1) hmul
+    have hlt : p^2 < p*q := by rw [pow_two];exact Nat.mul_lt_mul_of_pos_left hpq hp.pos
+    exact hlt.not_ge (hle.trans (lex_fresh_bound ha hp hnew))
+  · obtain ⟨r,hr,hfix,hdec,_⟩ := prime_swap_principle hq hp hpq
+    have hle := lex_le ha (hr f hf) (i:=n) (fun j hj => by
+      exact (hfix _ (hf.1 j).1.ne' (hpre j hj ▸ hqnew j hj) (hpre j hj ▸ hnew j hj)).trans (hpre j hj))
+    rw [← hn] at hle
+    exact (hdec _ (hf.1 n).1.ne' (hn ▸ hqv) (hn ▸ hpv)).not_ge hle
+
+/-- Every greedy term is squarefree or the square of a prime. -/
+theorem squarefree_or_prime_square {a : ℕ → ℕ} (ha : IsLexEarliest a) (n : ℕ) :
+    Squarefree (a n) ∨ ∃ p, p.Prime ∧ a n = p^2 := by
+  by_cases hs : Squarefree (a n)
+  · exact Or.inl hs
+  · rw [Nat.squarefree_iff_prime_squarefree] at hs
+    push Not at hs
+    obtain ⟨p,hp,hd⟩ := hs
+    have hp' : Nat.Prime p := hp
+    exact Or.inr ⟨p,hp',repeated_factor_square ha hp' (by simpa [pow_two] using hd)⟩
+
+/-- Every first appearance of a prime closes the next gap in the ordered prime list. -/
+theorem introduced_prime_initial_segment {a : ℕ → ℕ} (ha : IsLexEarliest a) {n q : ℕ}
+    (hq : q.Prime) (hqv : q ∣ a n) (hqnew : ∀ i < n, ¬ q ∣ a i)
+    {r : ℕ} (hr : r.Prime) : (∃ i < n, r ∣ a i) ↔ r < q := by
+  constructor
+  · rintro ⟨i,hi,hrv⟩
+    by_contra! hle
+    have hlt : q < r := lt_of_le_of_ne hle (by rintro rfl;exact hqnew i hi hrv)
+    let e : ∃ k, r ∣ a k := ⟨i,hrv⟩
+    let j := Nat.find e
+    have hj : j ≤ i := Nat.find_min' e hrv
+    obtain ⟨k,hk,hd⟩ := no_skipped_prime ha hq hr hlt (Nat.find_spec e)
+      (fun k hk => Nat.find_min e hk)
+    exact hqnew k (hk.trans_le hj |>.trans hi) hd
+  · intro h
+    exact no_skipped_prime ha hr hq h hqv hqnew
+
+/-- If the term introducing q is not its square, it is q times a squarefree old part
+strictly between 1 and q. -/
+theorem new_prime_cofactor {a : ℕ → ℕ} (ha : IsLexEarliest a) {n q : ℕ}
+    (hq : q.Prime) (hd : q ∣ a n) (hfresh : ∀ i < n, ¬ q ∣ a i) (hne : a n ≠ q^2) :
+    ∃ k, a n = q*k ∧ 1 < k ∧ k < q ∧ Squarefree (a n) ∧
+      ∀ r, r.Prime → r ∣ k → ∃ j < n, r ∣ a j := by
+  have hdiv := hd
+  obtain ⟨k,hk⟩ := hdiv
+  obtain ⟨f,hf,_,hn⟩ := lex_witness ha n
+  have hpos : 0 < a n ∧ ¬ (a n).Prime := hn ▸ hf.1 n
+  have hsmall : k < q := by
+    have h := (lex_fresh_bound ha hq hfresh).lt_of_ne hne
+    rw [hk,pow_two] at h
+    exact Nat.lt_of_mul_lt_mul_left h
+  have hbig : 1 < k := by
+    by_contra! h
+    interval_cases k <;> simp_all
+  have hsf : Squarefree (a n) := by
+    rcases squarefree_or_prime_square ha n with h | ⟨p,hp,h⟩
+    · exact h
+    · have hqp : q ∣ p := hq.dvd_of_dvd_pow (h ▸ hd)
+      have := (Nat.prime_dvd_prime_iff_eq hq hp).mp hqp
+      subst p
+      contradiction
+  refine ⟨k,hk,hbig,hsmall,hsf,?_⟩
+  intro r hr hrk
+  exact (introduced_prime_initial_segment ha hq hd hfresh hr).mpr
+    ((Nat.le_of_dvd (by omega) hrk).trans_lt hsmall)
+
+/-- Admissibility forbids equal values at distinct indices, since equal values have the
+same neighbours once each vertex itself is included. -/
+theorem valid_injective {f : ℕ → ℕ} (hf : Valid f) : Function.Injective f := by
+  intro i j heq
+  by_cases hone : f i = 1
+  · have hi := hf.2 i
+    have hj := hf.2 j
+    have hjone : f j=1 := heq ▸ hone
+    simp [hone] at hi
+    simp [hjone] at hj
+    exact_mod_cast hi.symm.trans hj
+  · have hbig : 1 < f i := by have := (hf.1 i).1;omega
+    have hs (k : ℕ) (hk : 1 < f k) :
+        insert k (Nei f k) = {u : ℕ | 1 < (f u).gcd (f k)} := by
+      ext t
+      by_cases he : t=k
+      · simp [he,hk]
+      · simp [Nei,he]
+    have hset : insert i (Nei f i) = insert j (Nei f j) := by
+      rw [hs i hbig,hs j (heq ▸ hbig),heq]
+    have hc := congrArg Set.encard hset
+    rw [Set.encard_insert_of_notMem (by simp [Nei]),Set.encard_insert_of_notMem (by simp [Nei]),
+      show (Nei f i).encard = (i:ℕ∞) from hf.2 i,
+      show (Nei f j).encard = (j:ℕ∞) from hf.2 j] at hc
+    exact Nat.succ.inj (by exact_mod_cast hc)
+
+theorem lex_injective {a : ℕ → ℕ} (ha : IsLexEarliest a) : Function.Injective a := by
+  intro i j he
+  obtain ⟨f,hf,hpre,_⟩ := lex_witness ha (max i j + 1)
+  apply valid_injective hf
+  rw [hpre i (by omega),hpre j (by omega),he]
+
+/-- Every prime p occurs by index p². If it were absent that long, all of the first
+p²+1 greedy values would have to be distinct positive integers at most p². -/
+theorem prime_appears_by_square {a : ℕ → ℕ} (ha : IsLexEarliest a) {p : ℕ} (hp : p.Prime) :
+    ∃ i ≤ p^2, p ∣ a i := by
+  by_contra! hnew
+  have hb (i : Fin (p^2+1)) : 0 < a i ∧ a i ≤ p^2 := by
+    obtain ⟨f,hf,_,hi⟩ := lex_witness ha i
+    refine ⟨hi ▸ (hf.1 i).1,lex_fresh_bound ha hp ?_⟩
+    exact fun j hj => hnew j (by have := i.isLt;omega)
+  let F : Fin (p^2+1) → Fin (p^2) := fun i => ⟨a i-1,by have := hb i;omega⟩
+  have hinj : Function.Injective F := by
+    intro i j he
+    have hh := congrArg Fin.val he
+    change a i-1 = a j-1 at hh
+    have hi := hb i;have hj := hb j
+    exact Fin.ext (lex_injective ha (by omega))
+  have hc := Fintype.card_le_of_injective F hinj
+  simp at hc
+
 end A395970Carriers
 
 /-- Dominant-prime augmentation produces the claimed strictly smaller finite seed. -/
