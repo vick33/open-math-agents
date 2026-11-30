@@ -46,7 +46,8 @@ The reverse counting and prime-divisor variance lemmas are from
 (https://github.com/lefttosolve2/open-math-agents/pull/104426). Padding each interval
 to the next common multiple lets its small reciprocal-sum estimate apply
 to every sufficiently large length. The resulting normalized count is at
-most 4 exp(-n/128), so the proposed lower bound always fails eventually.
+most 4 exp(-c*n) for all c below log(6/5)/2, so the proposed lower
+bound always fails eventually.
 -/
 
 
@@ -443,15 +444,6 @@ end A398786Proof
 
 namespace A398786Proof
 
-section Density
-
-private theorem prime_reciprocals_large :
-    ∃ S : Finset Nat.Primes, 1024 ≤ ∑ p ∈ S, (1 : ℝ) / (p.val : ℝ) := by
-  classical
-  by_contra! h
-  exact Nat.Primes.not_summable_one_div
-    (summable_of_sum_le (c := 1024) (fun _ => by positivity) (fun S => (h S).le))
-
 private theorem count_multiples (n d : ℕ) (hd : 0 < d) :
     ((Finset.Icc 1 n).filter (fun j => d ∣ j)).card = n / d := by
   have he : (Finset.Icc 1 n).filter (fun j => d ∣ j) =
@@ -597,15 +589,25 @@ private theorem countPrimes_le_D (S : Finset Nat.Primes) {j : ℕ} (hj : 2 ≤ j
   rw [← Finset.sum_filter, Finset.sum_const, nsmul_eq_mul, mul_one]
   exact_mod_cast hcard
 
-private theorem reciprocal_sum_of_prime_multiple (S : Finset Nat.Primes)
-    (hμ : 1024 ≤ primeMean S) (n : ℕ)
+private theorem prime_reciprocals_arbitrarily_large (M : ℝ) :
+    ∃ S : Finset Nat.Primes, M ≤ primeMean S := by
+  classical
+  by_contra! h
+  apply Nat.Primes.not_summable_one_div
+  exact summable_of_sum_le (c := M) (fun _ => by positivity) (fun S => (h S).le)
+
+private theorem reciprocal_sum_of_large_mean (S : Finset Nat.Primes)
+    {T : ℝ} (hT : 0 < T) (hμ : 8*T ≤ primeMean S) (n : ℕ)
     (hdiv : ∀ p ∈ S, p.val ∣ n) :
-    (∑ j ∈ Finset.Icc 2 n, (1 : ℝ) / (D j : ℝ)) ≤ 3 * (n : ℝ) / 256 := by
+    (∑ j ∈ Finset.Icc 2 n, (1 : ℝ) / (D j : ℝ)) ≤
+      (n : ℝ) / T + (n : ℝ)/(2*T) := by
   classical
   let μ := primeMean S
-  let B := (Finset.Icc 2 n).filter fun j => countPrimes S j < 128
+  let I := Finset.Icc 2 n
+  let B := I.filter fun j => countPrimes S j < T
+  have hμT : 8*T ≤ μ := hμ
   have hVariance := variance_bound n S hdiv
-  have hB : (B.card : ℝ) ≤ (n : ℝ) / 256 := by
+  have hB : (B.card : ℝ) ≤ (n : ℝ)/(2*T) := by
     have hv : (B.card : ℝ) * (μ / 2) ^ 2 ≤ (n : ℝ) * μ := by
       calc
         _ = ∑ _j ∈ B, (μ / 2) ^ 2 := by simp [nsmul_eq_mul]
@@ -613,7 +615,9 @@ private theorem reciprocal_sum_of_prime_multiple (S : Finset Nat.Primes)
           apply Finset.sum_le_sum
           intro j hj
           have hb := (Finset.mem_filter.mp hj).2
-          have hdiff : (μ / 2) ^ 2 ≤ (μ - countPrimes S j) ^ 2 := by (gcongr; linarith)
+          have hhalf : 0 ≤ μ / 2 := by linarith
+          have hgap : μ / 2 ≤ μ - countPrimes S j := by linarith
+          have hdiff := (sq_le_sq₀ hhalf (hhalf.trans hgap)).2 hgap
           calc
             _ ≤ _ := hdiff
             _ = _ := by ring
@@ -623,42 +627,45 @@ private theorem reciprocal_sum_of_prime_multiple (S : Finset Nat.Primes)
             have h := Finset.mem_Icc.mp (Finset.mem_filter.mp hj).1
             exact Finset.mem_Icc.mpr ⟨by omega, h.2⟩) (fun _ _ _ => sq_nonneg _)
         _ ≤ _ := hVariance
-    have hsq : (256 : ℝ) * μ ≤ (μ / 2) ^ 2 := by
+    have hμp : 0 < μ := by dsimp [μ]; linarith
+    have hsq : (2*T) * μ ≤ (μ / 2) ^ 2 := by
       calc
-        _ ≤ (μ / 4) * μ := mul_le_mul_of_nonneg_right (by linarith) (by linarith)
+        _ ≤ (μ / 4) * μ := mul_le_mul_of_nonneg_right (by dsimp [μ]; linarith) hμp.le
         _ = _ := by ring
     have hh := (mul_le_mul_of_nonneg_left hsq (show (0 : ℝ) ≤ B.card by positivity)).trans hv
-    have hcancel : ((B.card : ℝ) * 256) * μ ≤ (n : ℝ) * μ := by
+    have hcancel : ((B.card : ℝ) * (2*T)) * μ ≤ (n : ℝ) * μ := by
       simpa only [mul_assoc] using hh
-    exact (le_div_iff₀ (by norm_num)).mpr (le_of_mul_le_mul_right hcancel (by linarith))
-  have hrecip (j : ℕ) (hj : j ∈ Finset.Icc 2 n) :
-      (1 : ℝ) / (D j : ℝ) ≤ 1 / 128 + if countPrimes S j < 128 then 1 else 0 := by
+    exact (le_div_iff₀ (by positivity)).mpr (le_of_mul_le_mul_right hcancel hμp)
+  have hrecip (j : ℕ) (hj : j ∈ I) :
+      (1 : ℝ) / (D j : ℝ) ≤ 1 / T + if countPrimes S j < T then 1 else 0 := by
     have hj2 := (Finset.mem_Icc.mp hj).1
     have hD : (1 : ℝ) ≤ D j := by exact_mod_cast D_pos hj2
     split
     · have ht := one_div_le_one_div_of_le zero_lt_one hD
-      simpa using ht.trans (by norm_num : (1 : ℝ) / 1 ≤ 1 / 128 + 1)
+      have hT' : 0 ≤ 1 / T := by positivity
+      linarith
     next h =>
-      have hD' : (128 : ℝ) ≤ D j := (le_of_not_gt h).trans (countPrimes_le_D S hj2)
-      simpa only [add_zero] using one_div_le_one_div_of_le (by norm_num) hD'
+      have hD' : T ≤ D j := (le_of_not_gt h).trans (countPrimes_le_D S hj2)
+      simpa only [add_zero] using one_div_le_one_div_of_le hT hD'
+  have hcard : ((I.card : ℕ) : ℝ) ≤ n := by
+    exact_mod_cast (show I.card ≤ n by dsimp [I]; rw [Nat.card_Icc]; omega)
   calc
-    _ ≤ ∑ j ∈ Finset.Icc 2 n, ((1 : ℝ) / 128 + if countPrimes S j < 128 then 1 else 0) :=
+    _ ≤ ∑ j ∈ I, ((1 : ℝ) / T + if countPrimes S j < T then 1 else 0) :=
       Finset.sum_le_sum hrecip
-    _ = ((Finset.Icc 2 n).card : ℝ) * (1 / 128) + (B.card : ℝ) := by
+    _ = (I.card : ℝ) / T + (B.card : ℝ) := by
       rw [Finset.sum_add_distrib, Finset.sum_const, nsmul_eq_mul, ← Finset.sum_filter]
-      simp [B]
-    _ ≤ (n : ℝ) * (1 / 128) + (n : ℝ) / 256 := by
-      apply add_le_add _ hB
-      apply mul_le_mul_of_nonneg_right _ (by norm_num)
-      exact_mod_cast (show (Finset.Icc 2 n).card ≤ n by rw [Nat.card_Icc]; omega)
-    _ = _ := by ring
+      simp [B, div_eq_mul_inv]
+    _ ≤ _ := add_le_add ((div_le_div_iff_of_pos_right hT).2 hcard) hB
 
-
-theorem eventually_small_reciprocal_sum :
+/-- The mean reciprocal of one fewer than the divisor count tends to zero,
+in the form needed for an exponential upper bound. -/
+theorem eventually_reciprocal_sum_le {ε : ℝ} (hε : 0 < ε) :
     ∀ᶠ n : ℕ in Filter.atTop,
-      (∑ j ∈ Finset.Icc 2 n, (1 : ℝ) / (D j : ℝ)) ≤ 9 * (n : ℝ) / 512 := by
+      (∑ j ∈ Finset.Icc 2 n, (1 : ℝ) / (D j : ℝ)) ≤ ε * (n : ℝ) := by
   classical
-  obtain ⟨S, hS⟩ := prime_reciprocals_large
+  let T := 3 / ε
+  have hT : 0 < T := by dsimp [T]; positivity
+  obtain ⟨S, hS⟩ := prime_reciprocals_arbitrarily_large (8*T)
   let P := ∏ p ∈ S, p.val
   have hP : 0 < P := Finset.prod_pos fun p _ => p.property.pos
   refine Filter.eventually_atTop.2 ⟨2*P, ?_⟩
@@ -678,46 +685,36 @@ theorem eventually_small_reciprocal_sum :
     exact_mod_cast (show 2*N ≤ 3*n by omega)
   have hdiv (p : Nat.Primes) (hp : p ∈ S) : p.val ∣ N :=
     (Finset.dvd_prod_of_mem (fun p : Nat.Primes => p.val) hp).trans (dvd_mul_right _ _)
-  have hgood := reciprocal_sum_of_prime_multiple S hS N hdiv
   calc
     _ ≤ ∑ j ∈ Finset.Icc 2 N, (1 : ℝ) / (D j : ℝ) :=
       Finset.sum_le_sum_of_subset_of_nonneg
         (Finset.Icc_subset_Icc le_rfl hN₁) (fun _ _ _ => by positivity)
-    _ ≤ 3 * (N : ℝ) / 256 := hgood
-    _ ≤ _ := by linarith
+    _ ≤ (N : ℝ)/T + (N : ℝ)/(2*T) := reciprocal_sum_of_large_mean S hT hS N hdiv
+    _ = ε*((N : ℝ)/2) := by dsimp [T]; field_simp [hε.ne']; ring
+    _ ≤ ε*(n : ℝ) := by gcongr; linarith
 
-end Density
-end A398786Proof
+private noncomputable def decayLog (j : ℕ) : ℝ :=
+  if j % 2 = 0 ∧ 4 ≤ j then Real.log (6/5) else 0
 
-open OMA.S_oeis_a398786
-
-namespace A398786Proof
-
-private noncomputable def decay (j : ℕ) : ℝ :=
-  if j % 2 = 0 ∧ 4 ≤ j then 1 / 6 else 0
-
-private theorem bound_by_exp {j : ℕ} (hj : 2 ≤ j) :
-    branch j ≤ (D j : ℝ) * Real.exp (4 / (D j : ℝ) - decay j) := by
+private theorem bound_by_exp_log {j : ℕ} (hj : 2 ≤ j) :
+    branch j ≤ (D j : ℝ) * Real.exp (4 / (D j : ℝ) - decayLog j) := by
   have hp : (0 : ℝ) < D j := by exact_mod_cast D_pos hj
   have h₀ : 0 ≤ (4 : ℝ) / (D j : ℝ) := by positivity
-  unfold branch decay
+  unfold branch decayLog
   by_cases h : j % 2 = 0 ∧ 4 ≤ j
   · simp only [if_pos h]
-    have hbase : (5 / 6 : ℝ) ≤ Real.exp (-(1 / 6) : ℝ) := by
-      convert Real.add_one_le_exp (-(1 / 6) : ℝ) using 1
-      norm_num
-    have he : (5 / 6 : ℝ) ≤ Real.exp (4 / (D j : ℝ) - 1 / 6) :=
-      hbase.trans (Real.exp_le_exp.mpr (by linarith))
-    rw [mul_comm (5 / 6 : ℝ)]
+    have he : (5/6 : ℝ) ≤ Real.exp (4 / (D j : ℝ) - Real.log (6/5)) := by
+      calc
+        _ = Real.exp (-Real.log (6/5)) := by rw [Real.exp_neg, Real.exp_log (by norm_num)]; norm_num
+        _ ≤ _ := Real.exp_le_exp.mpr (by linarith)
+    rw [mul_comm (5/6 : ℝ)]
     exact mul_le_mul_of_nonneg_left he hp.le
   · simp only [if_neg h, sub_zero]
     have hm := mul_le_mul_of_nonneg_left (Real.add_one_le_exp ((4 : ℝ) / D j)) hp.le
     rwa [mul_add, mul_one, mul_div_cancel₀ _ hp.ne', add_comm] at hm
 
-
-
-private theorem sum_decay_ge {n : ℕ} (hn : 2 ≤ n) :
-    ((n : ℝ) / 2 - 2) / 6 ≤ ∑ j ∈ Finset.Icc 2 n, decay j := by
+private theorem sum_decayLog_ge {n : ℕ} (hn : 2 ≤ n) :
+    Real.log (6/5) * ((n : ℝ) / 2 - 2) ≤ ∑ j ∈ Finset.Icc 2 n, decayLog j := by
   let E := (Finset.Icc 2 n).filter fun j => j % 2 = 0 ∧ 4 ≤ j
   have hE : insert 2 E = (Finset.Icc 1 n).filter (fun j => 2 ∣ j) := by
     ext j
@@ -729,20 +726,28 @@ private theorem sum_decay_ge {n : ℕ} (hn : 2 ≤ n) :
   have hreal : ((E.card : ℕ) : ℝ) + 1 = ((n/2 : ℕ) : ℝ) := by exact_mod_cast hcard
   have hfloor : (n:ℝ) ≤ 2 * ((n/2:ℕ):ℝ) + 1 := by
     exact_mod_cast (show n ≤ 2*(n/2)+1 by omega)
-  unfold decay
+  unfold decayLog
   rw [← Finset.sum_filter, Finset.sum_const, nsmul_eq_mul]
-  change _ ≤ (E.card : ℝ) * (1 / 6)
-  linarith
+  change _ ≤ (E.card : ℝ) * Real.log (6/5)
+  rw [mul_comm]
+  exact mul_le_mul_of_nonneg_right (by linarith)
+    (Real.log_nonneg (by norm_num : (1:ℝ) ≤ 6/5))
 
-theorem quantitative_falloff :
+/-- Every exponential rate smaller than half of log(6/5) bounds the
+normalized count eventually. -/
+theorem rate_below_half_log_six_fifths {c : ℝ} (hc : c < Real.log (6/5)/2) :
     ∀ᶠ n : ℕ in Filter.atTop,
-      (a n : ℝ) ≤ 4 * Real.exp (-(n : ℝ) / 128) *
+      (a n : ℝ) ≤ 4 * Real.exp (-c * (n : ℝ)) *
         (∏ j ∈ Finset.Icc 2 n, (D j : ℝ)) := by
-  filter_upwards [eventually_small_reciprocal_sum,
-    Filter.eventually_ge_atTop (1000 : ℕ)] with n hmean hn
+  let δ := Real.log (6/5)
+  let ε := (δ/2-c)/8
+  have hε : 0 < ε := by dsimp [ε, δ]; linarith
+  obtain ⟨K, hK⟩ := exists_nat_ge (δ/(2*ε))
+  filter_upwards [eventually_reciprocal_sum_le hε,
+    Filter.eventually_ge_atTop (max K 2)] with n hmean hn
   let I := Finset.Icc 2 n
   let P := ∏ j ∈ I, (D j : ℝ)
-  let F : ℕ → ℝ := fun j => 4 / (D j : ℝ) - decay j
+  let F : ℕ → ℝ := fun j => 4 / (D j : ℝ) - decayLog j
   have hP : 0 ≤ P := Finset.prod_nonneg fun j hj => by positivity
   have hmul : ∏ j ∈ I, branch j ≤ P * Real.exp (∑ j ∈ I, F j) := by
     calc
@@ -751,20 +756,43 @@ theorem quantitative_falloff :
         · intro j _
           exact branch_nonneg j
         · intro j hj
-          exact bound_by_exp (Finset.mem_Icc.mp hj).1
+          exact bound_by_exp_log (Finset.mem_Icc.mp hj).1
       _ = _ := by rw [Finset.prod_mul_distrib, Real.exp_sum]
-  have hsum : (∑ j ∈ I, F j) ≤ -(n : ℝ) / 128 := by
-    have hnn : (1000 : ℝ) ≤ n := by exact_mod_cast hn
-    have hd := sum_decay_ge (show 2 ≤ n by omega)
+  have hsum : (∑ j ∈ I, F j) ≤ -c*(n : ℝ) := by
+    have hnK : (K : ℝ) ≤ n := by exact_mod_cast (le_max_left K 2).trans hn
+    have he := (div_le_iff₀ (by positivity : 0 < 2*ε)).mp (hK.trans hnK)
+    have hlarge : 2*δ ≤ 4*ε*(n : ℝ) := by linarith
+    have hd := sum_decayLog_ge (show 2 ≤ n by omega)
+    change δ * ((n:ℝ)/2-2) ≤ _ at hd
     simp only [I, F, Finset.sum_sub_distrib]
     simp_rw [show ∀ j, (4 : ℝ) / (D j : ℝ) = 4 * (1 / (D j : ℝ)) by intro j; ring]
     rw [← Finset.mul_sum]
-    linarith
+    have hεeq : 8*ε = δ/2-c := by dsimp [ε]; ring
+    have hεn := congrArg (fun x : ℝ => x*(n:ℝ)) hεeq
+    nlinarith
   calc
     (a n : ℝ) ≤ 4 * (∏ j ∈ I, branch j) := a_le_branch_product n (by omega)
     _ ≤ 4 * (P * Real.exp (∑ j ∈ I, F j)) := mul_le_mul_of_nonneg_left hmul (by norm_num)
-    _ ≤ 4 * (P * Real.exp (-(n:ℝ)/128)) := by gcongr
+    _ ≤ 4 * (P * Real.exp (-c*(n:ℝ))) := by gcongr
     _ = _ := by dsimp [P, I]; ring
+
+
+theorem eventually_small_reciprocal_sum :
+    ∀ᶠ n : ℕ in Filter.atTop,
+      (∑ j ∈ Finset.Icc 2 n, (1 : ℝ) / (D j : ℝ)) ≤ 9 * (n : ℝ) / 512 := by
+  filter_upwards [eventually_reciprocal_sum_le (ε := 9/512) (by norm_num)] with n hn
+  exact hn.trans_eq (by ring)
+
+theorem quantitative_falloff :
+    ∀ᶠ n : ℕ in Filter.atTop,
+      (a n : ℝ) ≤ 4 * Real.exp (-(n : ℝ) / 128) *
+        (∏ j ∈ Finset.Icc 2 n, (D j : ℝ)) := by
+  have hb := Real.log_le_sub_one_of_pos (by norm_num : (0:ℝ) < (6/5)⁻¹)
+  rw [Real.log_inv] at hb
+  have h : (1/128:ℝ) < Real.log (6/5)/2 := by norm_num at hb; linarith
+  filter_upwards [rate_below_half_log_six_fifths h] with n hn
+  rw [show -(n : ℝ)/128 = -(1/128:ℝ)*(n:ℝ) by ring]
+  exact hn
 
 theorem eventually_strictly_below_product :
     ∀ᶠ n : ℕ in Filter.atTop, a n < ∏ j ∈ Finset.Icc 2 n, D j := by
@@ -796,9 +824,11 @@ theorem tendsto_ratio_zero :
         Filter.tendsto_neg_atTop_atBot.comp htop
     simpa only [Function.comp_def, mul_zero] using (Real.tendsto_exp_atBot.comp harg).const_mul 4
 
+
 end A398786Proof
 
+#print axioms A398786Proof.eventually_reciprocal_sum_le
+#print axioms A398786Proof.rate_below_half_log_six_fifths
 #print axioms A398786Proof.quantitative_falloff
 #print axioms A398786Proof.eventually_strictly_below_product
-
 #print axioms A398786Proof.tendsto_ratio_zero
