@@ -1,0 +1,12 @@
+{
+  "transitions": 93,
+  "prime_outputs": 94,
+  "end_index": 5311453653387687388220041564331456323399354341763281956530607562341034677098216,
+  "end_prime": 31868721920326124329320249385988737940396126050579691739183645374046208062589301,
+  "gcd_events": 2519,
+  "individual_skipped_steps_recomputed": 456690,
+  "factor_skips": 343,
+  "post_jump_square_barrier_failures": 0,
+  "direct_recurrence_through": 2000000,
+  "flint_version": "0.9.0"
+}
