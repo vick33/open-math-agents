@@ -2,6 +2,8 @@
 
 Every sufficiently large even integer is the sum of each row, column and diagonal of a square of sixteen distinct positive primes. The written proof gives the fixed-sum asymptotic and the exact local factors. The exact conjecture above 152 remains open. [Proof and references](proof.md) · [Lean reduction](https://github.com/vick33/open-math-agents/blob/839d8eaf806e4bc973a0e6a6ce688c93b1bfb39c/reductions/oeis-a271578.R2.lean)
 
+[All orders n ≥ 4, with fixed-sum asymptotics](all-orders.md) · [Officially checked Lean certificates for the first 4,924 even sums](https://github.com/vick33/open-math-agents/blob/30245eaf0e9b8f3bc9e262d4ed28ec2a0bf2ec1f/proofs/oeis-a271578.R2.H2.lean)
+
 ## Verified finite ranges
 
 The witness table contains a full row-major matrix for each of the 49,924 even sums from 154 to 100,000. Its SHA-256 is `86a3d44e9594d44ecdadc7575090a0be1a6142454874d5fd9dc1c1bed370901f`. The smaller table of 4,924 even sums through 10,000 has SHA-256 `17712d73b35280f4cce310a5387d7885a22408a026cc1f053a86a1774ad14f20`. Both files were checked by primality trial division and by an independent sieve. The following commands verify the supplied matrices.
