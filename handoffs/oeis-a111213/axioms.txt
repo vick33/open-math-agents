@@ -1,0 +1,5 @@
+'OMA.R_oeis_a111213_R2.many_odd_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a111213_R2.finite_good_forces_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a111213_R2.side_length_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a111213_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a111213_R2.infinitude_of_sparse_empty_bins' depends on axioms: [propext, Classical.choice, Quot.sound]
