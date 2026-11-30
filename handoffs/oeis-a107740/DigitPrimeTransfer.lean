@@ -155,8 +155,92 @@ theorem seed_transfer {N c d H h p b : ℕ} (hN : N+c < 10^d) (hsmall : h ≤ H%
   rw [←h5]
   exact prefix_count N d (H-h) (by omega)
 
+/-- No generator can have a different prefix after the short low-digit
+borrow and carry intervals have been removed. -/
+theorem prefix_isolation {M N z z' w d m : ℕ} (hN : N<M) (hdN : 9*d ≤ N)
+    (hw : w<M) (hsw : s w ≤ 9*d)
+    (he : M*z'+w+s w+s z'=M*z+N+s z)
+    (hup : s z ≤ s z'+9*m) (hdn : s z' ≤ s z+9*m)
+    (upper : ∀ j : ℕ, 0<j → M*j-N ≤ 9*m →
+       j ≤ (z+j)%10^((M*j-N-1)/9))
+    (lower : ∀ j : ℕ, 0<j → N+M*(j-1)-9*d ≤ 9*m →
+       j ≤ z%10^((N+M*(j-1)-9*d)/9)) : z'=z := by
+  rcases lt_trichotomy z z' with hh | hh | hh
+  · let j := z'-z
+    have hj : 0<j := by dsimp [j];omega
+    have hz : z'=z+j := by dsimp [j];omega
+    have hm : M*z'=M*z+M*j := by rw [hz,Nat.mul_add]
+    have hMj : M ≤ M*j := by simpa using Nat.mul_le_mul_left M (show 1≤j by omega)
+    have hbd : M*j-N ≤ 9*m := by omega
+    have hs := safe_subtraction (upper j hj hbd)
+    rw [Nat.add_sub_cancel,←hz] at hs
+    omega
+  · exact hh.symm
+  · let j := z-z'
+    have hj : 0<j := by dsimp [j];omega
+    have hz : z=z'+j := by dsimp [j];omega
+    have hm : M*z=M*z'+M*j := by rw [hz,Nat.mul_add]
+    have hmj : M*j=M*(j-1)+M := by
+      conv_lhs => rw [show j=(j-1)+1 by omega]
+      rw [Nat.mul_add,mul_one]
+    have hb : N+M*(j-1)-9*d ≤ 9*m := by omega
+    have hs := safe_subtraction (lower j hj hb)
+    rw [show z-j=z' by omega] at hs
+    omega
+
+private theorem digit_sum_pos {n : ℕ} (hn : 0<n) : 0<s n := by
+  have he := Nat.getLast_digit_ne_zero 10 hn.ne'
+  have hm := List.getLast_mem ((Nat.digits_ne_nil_iff_ne_zero (b:=10)).mpr hn.ne')
+  have hl (l : List ℕ) {x : ℕ} (hx : x∈l) (hp : 0<x) : 0<l.sum := by
+    induction l with
+    | nil => simp at hx
+    | cons a t ih =>
+      rcases List.mem_cons.mp hx with rfl|ht
+      · simp; omega
+      · simp; specialize ih ht; omega
+  exact hl _ hm (Nat.pos_of_ne_zero he)
+
+/-- If every generator has the prescribed prefix, stripping that prefix gives
+an injection back to the seed and hence exact equality of multiplicities. -/
+theorem exact_generator_count {N d z p : ℕ} (hn : 0<N) (hN : N<10^d)
+    (hp : p=N+10^d*z+s z)
+    (fixed : ∀ y ∈ generators p, y/10^d=z) :
+    generatorCount p=generatorCount N := by
+  apply le_antisymm
+  · apply Finset.card_le_card_of_injOn (fun y => y%10^d)
+    · intro y hy
+      have hy' := (Finset.mem_filter.mp hy).2
+      change y+s y=p at hy'
+      have hq := fixed y hy
+      have hr := Nat.mod_lt y (by positivity : 0<10^d)
+      have hs := digit_sum_block d (y/10^d) (y%10^d) hr
+      have hrep := Nat.mod_add_div y (10^d)
+      rw [hrep,hq] at hs
+      rw [hq] at hrep
+      have hlow : y%10^d+s (y%10^d)=N := by omega
+      refine Finset.mem_filter.mpr ⟨Finset.mem_range.mpr ?_,hlow⟩
+      by_contra! h
+      have e : y%10^d=N := by omega
+      rw [e] at hlow
+      have := digit_sum_pos hn
+      omega
+    · intro a ha b hb he
+      change a%10^d=b%10^d at he
+      have h₁ := Nat.mod_add_div a (10^d)
+      have h₂ := Nat.mod_add_div b (10^d)
+      rw [fixed a ha] at h₁
+      rw [fixed b hb] at h₂
+      omega
+  · rw [hp]
+    exact prefix_count N d z hN
+
+theorem small_seeds : generatorCount 108=0 ∧ generatorCount 100=1 := by decide +kernel
+
 end OMA.DecimalPrimeDensity
 
 #print axioms OMA.DecimalPrimeDensity.hundred_carry
 #print axioms OMA.DecimalPrimeDensity.surviving_shifts_disjoint
 #print axioms OMA.DecimalPrimeDensity.seed_transfer
+
+#print axioms OMA.DecimalPrimeDensity.prefix_isolation
+#print axioms OMA.DecimalPrimeDensity.exact_generator_count

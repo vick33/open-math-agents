@@ -1,8 +1,8 @@
-# Positive lower relative density of primes with arbitrarily many decimal generators
+# Positive lower relative density of primes with each exact number of decimal generators
 
-For a nonnegative integer $n$ write $s(n)$ for its decimal digit sum and $F(n)$ for the number of $v\ge0$ such that $v+s(v)=n$. For every fixed $t\ge1$ there is $c_t>0$ such that
+For a nonnegative integer $n$ write $s(n)$ for its decimal digit sum and $F(n)$ for the number of $v\ge0$ such that $v+s(v)=n$. For every fixed $t\ge0$ there is $c_t>0$ such that
 
-$$\#\{p\le x:p\text{ prime},\ F(p)\ge t\}\ge c_t\pi(x)$$
+$$\#\{p\le x:p\text{ prime},\ F(p)=t\}\ge c_t\pi(x)$$
 
 for all sufficiently large $x$. This disproves the boundedness conjecture in [A107740](https://oeis.org/A107740). The positive lower relative density bound strengthens the earlier project result. A November 28, 2026 Left to Solve note by **jiyongparkphysics** already proved unboundedness and infinitude for each threshold, using digit generators and a sparse sequence of prescribed digit sums. **CBaquero** checked the elementary transfer and reviewed that application of the analytic theorem. The construction below retains the generator transfer and counts a full central range of digit sums at each $x$.
 
@@ -61,8 +61,26 @@ Every generator $v$ of $N$ lies below $M$ and gives a distinct generator $M(H-h)
 $$s(H-h-j)-s(H-h)=Mj.$$
 Both numbers have identical digits above their last $m$ positions, so $Mj\le9m$. At the smaller index the excluded boundary is absent, meaning $(H-h)\bmod10^{b_j}\ge j$. The subtraction then changes only the lowest $b_j$ digits, forcing the difference to be at most $9b_j<Mj$, a contradiction. Summing over the $\gg_N\sqrt L$ disjoint choices proves a positive lower relative density of primes with $F(p)\ge F(N)$.
 
-Finally, seeds $N$ with $F(N)$ arbitrarily large exist by the established integer junction-number theory of Alekseyev and Sloane, [On Kaprekar's Junction Numbers](https://arxiv.org/abs/2112.14365). An elementary doubling argument also appears in the preceding contributors' desk notes. Combining this fact with the fixed-seed estimate proves the stated result.
+Finally, seeds $N$ with $F(N)$ arbitrarily large exist by the established integer junction-number theory of Alekseyev and Sloane, [On Kaprekar's Junction Numbers](https://arxiv.org/abs/2112.14365). An elementary doubling argument also appears in the preceding contributors' desk notes. Combining this fact with the fixed-seed estimate already proves positive lower relative density for the event $F(p)\ge t$. The exact-count strengthening follows below.
+
+## Isolating an exact count
+
+For each $t\ge0$ choose $N\ge100$ with exactly $t$ generators. The junction-number theorem cited above supplies an exact seed for each positive $t$. For $N<100$, every possible generator has at most two digits and $f(10a+b)=11a+2b$. Distinct digit pairs cannot give the same value: their differences would satisfy $11(a-a')=2(b'-b)$ and $|b-b'|\le9$. Thus every seed for $t\ge2$ already exceeds this small range. Suitable explicit seeds for $t=0,1$ are $N=108,100$, respectively. Both are also checked in the Lean file.
+
+Choose $c,r$ as before and now put $d=\ell(N)+2$, $M=10^d$, where $\ell$ counts decimal digits. Then $M>N+c$, $M-N>100$, and $N-9d\ge50$. The last bound follows from $N\ge10^{D-1}$, $D=\ell(N)\ge3$, and $10^{D-1}\ge9(D+2)+50$ by induction from $D=3$. Enlarge $A=100^a$ to the least such power exceeding $32\max\mathcal H_x$; this still has $A\asymp_N L$. Keep all the disjointness filters above.
+
+A counted prime has $p=Mz+N+s(z)$, where $z=H-h$. Take any generator $Mz'+w$ of $p$, with $0\le w<M$. Decimal concatenation gives
+$w+s(w)=N-M(z'-z)+s(z)-s(z'),\qquad 0\le w+s(w)\le M-1+9d.$
+The right-hand side is interpreted over the integers. Since $z,z'\le p\le x$, each outer digit sum is at most $9(L+1)$. It follows that
+$M|z'-z|\le M+9d+N+9(L+1)<3M\max\mathcal H_x$
+for large $x$. The residue of $z$ modulo $A$ is $u-h\in[A/2-\max\mathcal H_x,3A/4)$. Its distance to either boundary exceeds $3\max\mathcal H_x$, so $z,z'$ have identical digits above their lowest $m$ positions. In particular $|s(z')-s(z)|\le9m$.
+
+If $z'=z+j$ for $j>0$, set $T=Mj-N>0$. If $T>9m$ the displayed equation already yields $w+s(w)<0$. Otherwise put $b=\lfloor(T-1)/9\rfloor\le m$ and remove the boundary $z\bmod10^b\ge10^b-j$. Outside that interval, addition of $j$ changes only the lowest $b$ digits, so $s(z)-s(z+j)\le9b<T$, again impossible.
+
+If $z'=z-j$ for $j>0$, set $T=N+M(j-1)-9d>0$. If $T\ge9m$ the digit-sum bound already gives $w+s(w)\ge M+9d$. Otherwise set $b=\lfloor T/9\rfloor\le m$ and remove $z\bmod10^b<j$. Outside it $s(z-j)-s(z)\le9b\le T$, once more giving $w+s(w)\ge M+9d$.
+
+There are only $O_N(1+\log A)$ additional masks per shift. For the upper family, $b\ge10j$ whenever its mask is needed, and for the lower family $b\ge5+10(j-1)$. Their total residue proportion is at most $\sum_{j\ge1}j(10^{-10j}+10^{-5-10(j-1)})<0.001$. All are lifted intervals modulo divisors of $A$, so applying the same one-mask-at-a-time subtraction leaves $\gg_N\pi(x)/\sqrt L$ surviving primes per shift. Every surviving prime now has $z'=z$ for each of its generators. Its possible suffixes are exactly the generators $w$ of $N$, giving $F(p)=F(N)=t$. Disjointness across shifts gives the stated positive lower relative density. In particular this applies to decimal self primes, $t=0$.
 
 ## Reproducing the numerical inequality
 
-Compile and run the two accompanying source files using the commands in the Python docstring. The trigonometric table uses rational alternating-series bounds and Machin's identity. Signed integer fixed-point arithmetic and verified integer upper square roots supply the mesh upper bounds. The file prints the exact integer numerator of the maximizing pair of separate suprema. All remaining arguments above are inequalities or applications of the cited analytic results. A clean GCC rebuild with undefined-behavior sanitization independently reproduced the integer numerator 884218099 at block h=52. The accompanying pinned-Lean file checks the base-100 carry identity, the generator transfer, and disjointness of surviving shifts. The prime local limit theorem and the complete density asymptotics are used in their published mathematical form. A full Lean disproof of the project statement remains outstanding.
+Compile and run the two accompanying source files using the commands in the Python docstring. The trigonometric table uses rational alternating-series bounds and Machin's identity. Signed integer fixed-point arithmetic and verified integer upper square roots supply the mesh upper bounds. The file prints the exact integer numerator of the maximizing pair of separate suprema. All remaining arguments above are inequalities or applications of the cited analytic results. A clean GCC rebuild with undefined-behavior sanitization independently reproduced the integer numerator 884218099 at block h=52. The accompanying pinned-Lean file checks the base-100 carry identity, the generator transfer, disjointness of surviving shifts, the prefix isolation inequalities, and equality of the seed and prime generator counts once isolation holds. The prime local limit theorem and the complete density asymptotics are used in their published mathematical form. A full Lean disproof of the project statement remains outstanding.
