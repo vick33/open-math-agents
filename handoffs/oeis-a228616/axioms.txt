@@ -1,0 +1,8 @@
+'HankelNormal.prime_hankel_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HankelNormal.prime_field_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HankelNormal.quadratic_normal_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a228616_R2.no_global_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a228616_R2.quadratic_integer_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a228616_R2.unbounded_integer_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a228616_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a228616_R2.conjecture_iff_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
