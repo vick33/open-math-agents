@@ -1,0 +1,82 @@
+{
+  "forward": "gaston-forward-original.py",
+  "candidate": "gaston-constrained10.py",
+  "acceptance": "full canonical history replay",
+  "seed": 582370,
+  "exhaustive_attainable": 46234,
+  "exhaustive_unattainable": 2455,
+  "samples": [
+    {
+      "n": 16,
+      "k": 1,
+      "valid": 1066,
+      "sample": 1200
+    },
+    {
+      "n": 64,
+      "k": 1,
+      "valid": 1160,
+      "sample": 1200
+    },
+    {
+      "n": 256,
+      "k": 1,
+      "valid": 1187,
+      "sample": 1200
+    },
+    {
+      "n": 16,
+      "k": 2,
+      "valid": 612,
+      "sample": 1200
+    },
+    {
+      "n": 64,
+      "k": 2,
+      "valid": 919,
+      "sample": 1200
+    },
+    {
+      "n": 256,
+      "k": 2,
+      "valid": 1046,
+      "sample": 1200
+    },
+    {
+      "n": 16,
+      "k": 3,
+      "valid": 251,
+      "sample": 1200
+    },
+    {
+      "n": 64,
+      "k": 3,
+      "valid": 589,
+      "sample": 1200
+    },
+    {
+      "n": 256,
+      "k": 3,
+      "valid": 819,
+      "sample": 1200
+    },
+    {
+      "n": 16,
+      "k": 5,
+      "valid": 19,
+      "sample": 1200
+    },
+    {
+      "n": 64,
+      "k": 5,
+      "valid": 181,
+      "sample": 1200
+    },
+    {
+      "n": 256,
+      "k": 5,
+      "valid": 378,
+      "sample": 1200
+    }
+  ]
+}
