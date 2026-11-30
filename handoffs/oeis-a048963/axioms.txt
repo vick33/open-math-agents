@@ -1,0 +1,5 @@
+Lean 4.33.1 (pinned), accepted by the project checker.
+'OMA.R_oeis_a048963_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a048963_R1.finite_fourier_interval_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a048963_R1.length_of_published_order_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a048963_R1.normality_from_large_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
