@@ -155,11 +155,10 @@ theorem seed_transfer {N c d H h p b : ℕ} (hN : N+c < 10^d) (hsmall : h ≤ H%
   rw [←h5]
   exact prefix_count N d (H-h) (by omega)
 
-/-- No generator can have a different prefix after the short low-digit
-borrow and carry intervals have been removed. -/
-theorem prefix_isolation {M N z z' w d m : ℕ} (hN : N<M) (hdN : 9*d ≤ N)
-    (hw : w<M) (hsw : s w ≤ 9*d)
-    (he : M*z'+w+s w+s z'=M*z+N+s z)
+/-- A safe prefix is unique even for arbitrary residual seeds, including seeds with zero generators. -/
+theorem residual_prefix_unique {M N z z' U d m : ℕ} (hN : N<M) (hdN : 9*d ≤ N)
+    (hU : U<M+9*d)
+    (he : M*z'+U+s z'=M*z+N+s z)
     (hup : s z ≤ s z'+9*m) (hdn : s z' ≤ s z+9*m)
     (upper : ∀ j : ℕ, 0<j → M*j-N ≤ 9*m →
        j ≤ (z+j)%10^((M*j-N-1)/9))
@@ -187,6 +186,32 @@ theorem prefix_isolation {M N z z' w d m : ℕ} (hN : N<M) (hdN : 9*d ≤ N)
     have hs := safe_subtraction (lower j hj hb)
     rw [show z-j=z' by omega] at hs
     omega
+
+/-- No generator can have a different prefix after the short low-digit
+borrow and carry intervals have been removed. -/
+theorem prefix_isolation {M N z z' w d m : ℕ} (hN : N<M) (hdN : 9*d ≤ N)
+    (hw : w<M) (hsw : s w ≤ 9*d)
+    (he : M*z'+w+s w+s z'=M*z+N+s z)
+    (hup : s z ≤ s z'+9*m) (hdn : s z' ≤ s z+9*m)
+    (upper : ∀ j : ℕ, 0<j → M*j-N ≤ 9*m →
+       j ≤ (z+j)%10^((M*j-N-1)/9))
+    (lower : ∀ j : ℕ, 0<j → N+M*(j-1)-9*d ≤ 9*m →
+       j ≤ z%10^((N+M*(j-1)-9*d)/9)) : z'=z := by
+
+  exact residual_prefix_unique hN hdN (show w+s w<M+9*d by omega) (by omega) hup hdn upper lower
+
+/-- Disjointness for two seeds uses no hypothesis on their generator counts. -/
+theorem cross_seed_unique {M N z z' U d m : ℕ} (hN : N<M) (hdN : 9*d ≤ N)
+    (hU : U<M)
+    (he : M*z'+U+s z'=M*z+N+s z)
+    (hup : s z ≤ s z'+9*m) (hdn : s z' ≤ s z+9*m)
+    (upper : ∀ j : ℕ, 0<j → M*j-N ≤ 9*m →
+       j ≤ (z+j)%10^((M*j-N-1)/9))
+    (lower : ∀ j : ℕ, 0<j → N+M*(j-1)-9*d ≤ 9*m →
+       j ≤ z%10^((N+M*(j-1)-9*d)/9)) : z'=z ∧ U=N := by
+  have hz := residual_prefix_unique hN hdN (show U<M+9*d by omega) he hup hdn upper lower
+  subst z'
+  exact ⟨rfl, by omega⟩
 
 private theorem digit_sum_pos {n : ℕ} (hn : 0<n) : 0<s n := by
   have he := Nat.getLast_digit_ne_zero 10 hn.ne'
@@ -244,3 +269,5 @@ end OMA.DecimalPrimeDensity
 
 #print axioms OMA.DecimalPrimeDensity.prefix_isolation
 #print axioms OMA.DecimalPrimeDensity.exact_generator_count
+
+#print axioms OMA.DecimalPrimeDensity.cross_seed_unique

@@ -10,4 +10,7 @@ Pinned Lean 4.33.1
 'OMA.DecimalPrimeDensity.prefix_isolation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OMA.DecimalPrimeDensity.exact_generator_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 
+'OMA.DecimalPrimeDensity.cross_seed_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 Independent GCC/UBSan CPU verification on 2026-11-30 reproduced the same integer output.
+
