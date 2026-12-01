@@ -1,0 +1,8 @@
+x 100000 minimum -60842 first_cut 59 last_cut 59 ties 1 pi_x 9592 cube_floor 46
+x 1000000 minimum -628412 first_cut 149 last_cut 149 ties 1 pi_x 78498 cube_floor 100
+x 10000000 minimum -6388320 first_cut 359 last_cut 359 ties 1 pi_x 664579 cube_floor 215
+x 100000000 minimum -64461352 first_cut 859 last_cut 859 ties 1 pi_x 5761455 cube_floor 464
+x 1000000000 minimum -648141218 first_cut 2081 last_cut 2081 ties 1 pi_x 50847534 cube_floor 1000
+x 10000000000 minimum -6503423646 first_cut 4987 last_cut 4987 ties 1 pi_x 455052511 cube_floor 2154
+x 100000000000 minimum -65179766404 first_cut 11941 last_cut 11941 ties 1 pi_x 4118054813 cube_floor 4641
+x 1000000000000 minimum -652807782548 first_cut 28549 last_cut 28549 ties 1 pi_x 37607912018 cube_floor 10000
