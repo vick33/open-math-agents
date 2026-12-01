@@ -1,0 +1,52 @@
+{
+  "small": {
+    "2": 11,
+    "3": 26,
+    "4": 70
+  },
+  "geometry": {
+    "bounds": {
+      "general_parameters": 19306,
+      "sharp_q": 396
+    },
+    "circle": {
+      "arcs": 1352,
+      "matchings": 622,
+      "start_patterns": 56953
+    },
+    "marked_pairs": {
+      "8": [
+        26,
+        105
+      ],
+      "10": [
+        197,
+        945
+      ],
+      "12": [
+        1823,
+        10395
+      ],
+      "14": [
+        20204,
+        135135
+      ]
+    }
+  },
+  "lean": {
+    "toolchain": "Lean 4.33.1 with project-pinned Mathlib",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lemmas": [
+      "bad_length",
+      "small_matching_margin",
+      "five_steps",
+      "six_steps",
+      "large_tail",
+      "safe_cut"
+    ]
+  }
+}
