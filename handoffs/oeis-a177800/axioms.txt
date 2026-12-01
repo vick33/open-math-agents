@@ -1,0 +1,7 @@
+'OMA.R_oeis_a177800_R1.residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a177800_R1.odious_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a177800_R1.offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a177800_R1.consecutive_of_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a177800_R1.common_weight_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a177800_R1.even_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a177800_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
