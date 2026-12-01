@@ -89,3 +89,14 @@ For \(i\ge4\), the largest \(L_j\) with \(j<i\) is \(L_{i-1}\), giving \(m^2\ge 
 \]
 In particular, \(d\ge(\log i)/(12800\log\alpha)-O(1)\) with an effective absolute constant. Combining this with the sublinear bound above, every infinite family of opposite-parity solutions with \(i\to\infty\) must have \(\log i\ll d=o(i)\).
 
+
+## Conditional finiteness under \(abc\)
+
+Assume the rational \(abc\) conjecture. For \(i\ge4\), the three positive numbers \(m^4\), \(5Y^2\), and \(4L_d\) form a sum relation after ordering them. Divide all three by \(g=\gcd(m^4,5Y^2)\). The norm identity implies \(g\mid4L_d\), and the resulting positive integers are pairwise coprime. Their largest term is \(\gg\alpha^{2i-d}\), since \(m^4\gg\alpha^{2i}\) and \(g\ll\alpha^d\).
+
+The radical of their product is at most \(20m|Y|L_d\ll\alpha^{3i/2+d}\). Here \(m\ll\alpha^{i/2}\) and \(|Y|\ll\alpha^i\) follow from Binet's formulas. For every fixed \(\eta>0\), \(abc\) therefore implies
+\[
+ 2i-d \le (1+\eta)(3i/2+d)+O_\eta(1).
+\]
+Along any infinite family, letting first \(i\to\infty\) and then \(\eta\downarrow0\) gives \(\liminf d/i\ge1/4\). This contradicts the unconditional sublinear-gap result. Thus \(abc\) implies finiteness of all opposite-parity square Lucas differences.
+
