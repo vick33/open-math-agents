@@ -1,0 +1,6 @@
+'OMA.R_oeis_a129758_R2.block_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a129758_R2.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a129758_R2.denom_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a129758_R2.total_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a129758_R2.dyadic_prime_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a129758_R2.limit_of_quantitative_roth' depends on axioms: [propext, Classical.choice, Quot.sound]
