@@ -1,0 +1,16 @@
+{
+  "model": "gaston-code",
+  "elapsed_seconds": 7.75,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 119,
+    "prompt_ms": 81.143,
+    "prompt_per_token_ms": 0.6818739495798319,
+    "prompt_per_second": 1466.5467138262081,
+    "predicted_n": 498,
+    "predicted_ms": 7133.267,
+    "predicted_per_token_ms": 14.352649899396377,
+    "predicted_per_second": 69.67354509511561
+  },
+  "finish_reason": "stop"
+}

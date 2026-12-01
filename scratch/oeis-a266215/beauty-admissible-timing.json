@@ -1,0 +1,16 @@
+{
+  "model": "beauty-code",
+  "elapsed_seconds": 7.05,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 156,
+    "prompt_ms": 74.261,
+    "prompt_per_token_ms": 0.4760320512820512,
+    "prompt_per_second": 2100.69888636027,
+    "predicted_n": 1006,
+    "predicted_ms": 6420.161,
+    "predicted_per_token_ms": 6.381869781312127,
+    "predicted_per_second": 156.69388976382368
+  },
+  "finish_reason": "stop"
+}
