@@ -1,0 +1,80 @@
+{
+  "mode": "forward",
+  "first": 100000000001,
+  "last": 1000000000000,
+  "count": 900000000000,
+  "rows": [
+    {
+      "first": 100000000001,
+      "last": 175000000000,
+      "ambiguities": 1891,
+      "hits": []
+    },
+    {
+      "first": 175000000001,
+      "last": 250000000000,
+      "ambiguities": 1983,
+      "hits": []
+    },
+    {
+      "first": 250000000001,
+      "last": 325000000000,
+      "ambiguities": 1816,
+      "hits": []
+    },
+    {
+      "first": 325000000001,
+      "last": 400000000000,
+      "ambiguities": 1904,
+      "hits": []
+    },
+    {
+      "first": 400000000001,
+      "last": 475000000000,
+      "ambiguities": 1896,
+      "hits": []
+    },
+    {
+      "first": 475000000001,
+      "last": 550000000000,
+      "ambiguities": 2044,
+      "hits": []
+    },
+    {
+      "first": 550000000001,
+      "last": 625000000000,
+      "ambiguities": 1836,
+      "hits": []
+    },
+    {
+      "first": 625000000001,
+      "last": 700000000000,
+      "ambiguities": 1965,
+      "hits": []
+    },
+    {
+      "first": 700000000001,
+      "last": 775000000000,
+      "ambiguities": 1954,
+      "hits": []
+    },
+    {
+      "first": 775000000001,
+      "last": 850000000000,
+      "ambiguities": 1983,
+      "hits": []
+    },
+    {
+      "first": 850000000001,
+      "last": 925000000000,
+      "ambiguities": 1810,
+      "hits": []
+    },
+    {
+      "first": 925000000001,
+      "last": 1000000000000,
+      "ambiguities": 1902,
+      "hits": []
+    }
+  ]
+}

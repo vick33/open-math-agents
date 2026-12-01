@@ -1,0 +1,44 @@
+{
+  "mode": "forward",
+  "first": 128,
+  "last": 1000000000,
+  "count": 999999873,
+  "rows": [
+    {
+      "first": 128,
+      "last": 166666773,
+      "ambiguities": 0,
+      "hits": []
+    },
+    {
+      "first": 166666774,
+      "last": 333333419,
+      "ambiguities": 0,
+      "hits": []
+    },
+    {
+      "first": 333333420,
+      "last": 500000065,
+      "ambiguities": 0,
+      "hits": []
+    },
+    {
+      "first": 500000066,
+      "last": 666666711,
+      "ambiguities": 0,
+      "hits": []
+    },
+    {
+      "first": 666666712,
+      "last": 833333357,
+      "ambiguities": 0,
+      "hits": []
+    },
+    {
+      "first": 833333358,
+      "last": 1000000000,
+      "ambiguities": 0,
+      "hits": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "mode": "back",
+  "first": 1000000001,
+  "last": 100000000000,
+  "count": 99000000000,
+  "rows": [
+    {
+      "first": 1000000001,
+      "last": 13375000000,
+      "ambiguities": 57,
+      "hits": []
+    },
+    {
+      "first": 13375000001,
+      "last": 25750000000,
+      "ambiguities": 63,
+      "hits": []
+    },
+    {
+      "first": 25750000001,
+      "last": 38125000000,
+      "ambiguities": 85,
+      "hits": []
+    },
+    {
+      "first": 38125000001,
+      "last": 50500000000,
+      "ambiguities": 52,
+      "hits": []
+    },
+    {
+      "first": 50500000001,
+      "last": 62875000000,
+      "ambiguities": 41,
+      "hits": []
+    },
+    {
+      "first": 62875000001,
+      "last": 75250000000,
+      "ambiguities": 46,
+      "hits": []
+    },
+    {
+      "first": 75250000001,
+      "last": 87625000000,
+      "ambiguities": 37,
+      "hits": []
+    },
+    {
+      "first": 87625000001,
+      "last": 100000000000,
+      "ambiguities": 31,
+      "hits": []
+    }
+  ]
+}
