@@ -1,0 +1,13 @@
+455 exact subset-rank comparisons passed (bases 3..12).
+Independent exhaustive coefficient enumeration passed for bases 3..6, primes 2,3,5.
+Decimal power pair 1,3: 9/2
+Decimal initial powers:
+1 3/2
+2 3
+3 9
+4 27
+5 405/4
+6 6075/16
+7 212625/128
+8 7441875/1024
+9 260465625/8192

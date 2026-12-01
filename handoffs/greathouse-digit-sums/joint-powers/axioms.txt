@@ -1,0 +1,6 @@
+'DigitalPowerSums.det_powerMinor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitalPowerSums.det_powerMinor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitalPowerSums.powerMinor_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitalPowerSums.exponent_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitalPowerSums.powers_survival_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitalPowerSums.one_vector_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
