@@ -1,0 +1,7 @@
+'PrimeAverageBlocks.sweep_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAverageBlocks.short_arc_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAverageBlocks.primeMean_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAverageBlocks.rootSum_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAverageBlocks.affine_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAverageBlocks.block_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeAverageBlocks.no_wrap' depends on axioms: [propext, Classical.choice, Quot.sound]

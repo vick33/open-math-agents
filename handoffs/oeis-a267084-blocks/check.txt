@@ -1,0 +1,4 @@
+Verified 570 finite start/step counts; integer moduli include even composites.
+N 10000 observed |mean e(first difference)| 0.2792584 0.7862204 limiting moduli 0.3033145 1
+N 100000 observed |mean e(first difference)| 0.2817406 0.8208201 limiting moduli 0.3033145 1
+N 1000000 observed |mean e(first difference)| 0.284731 0.8467463 limiting moduli 0.3033145 1
