@@ -1,0 +1,10 @@
+{
+  "modules": 6358,
+  "sourceBytes": 56743666,
+  "archiveBytes": 6566712,
+  "sha256": "64bf84cc8b4882c320d4e849c35313fd4acd087f0f893e53f3396f548855b835",
+  "external": [
+    "Mathlib"
+  ],
+  "statementSha256": "45f348208c64fb78e7b1c1af428fc51a362eb81856d0b3246660fe158a593bd2"
+}
