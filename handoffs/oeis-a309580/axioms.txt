@@ -1,0 +1,4 @@
+'OMA.R_oeis_a309580_R2.rank_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a309580_R2.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a309580_R2.zeros_one_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a309580_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
