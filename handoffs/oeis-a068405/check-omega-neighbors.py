@@ -58,3 +58,25 @@ for t in range(10001):
         if first[i] is None: first[i]=(t,k)
         counts[i]+=1;all_n.add(k)
 print('t=0..10000 pair counts',counts,'first (t,k)',first,'distinct witnesses',len(all_n))
+
+def cube_free(n): return all(x<=2 for x in factors(n).values())
+counts=[0,0,0]
+for t in range(10001):
+    A,B,C=5*t+2,22*t+9,12*t+5
+    rr=[rough(n,11) for n in (A,B,C)]
+    for i,(l,r,k) in enumerate([(0,1,22*A),(1,2,6*B),(0,2,12*A)]):
+        if not rr[l] or not rr[r]:continue
+        assert squarefree(k+1) and len(factors(k+1))==3 and len(factors(k))==4 and cube_free(k)
+        counts[i]+=1
+print('Exact (4,3) construction, t=0..10000 pair counts',counts)
+from pathlib import Path
+lines=[list(map(int,l.split())) for l in Path(__file__).with_name('omega-census.txt').read_text().splitlines()]
+acc=[0]*4
+for n in range(1,10001):
+    nu,v=len(factors(n)),len(factors(n+1))
+    u=squarefree(n+1)
+    if u and v>=2 and nu==v+1:
+        acc[0]+=1;acc[1]+=squarefree(n);acc[2]+=v==3
+    acc[3]+=u and nu>v
+assert acc==lines[0][1:] and lines[-1][1]==12702478
+print('Independent trial-division census through 10000:',acc)
