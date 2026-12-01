@@ -37,3 +37,7 @@ OMP_NUM_THREADS=20 ./inverse 23
 
 The two n=20 root-enumeration receipts cover contiguous prefix-shard ranges [0,1024) and [1024,2048). Run shuffle-maxima-twenty.cpp with arguments 20 0 1024 and 20 1024 2048 to regenerate them.
 
+
+## Formal midpoint criterion
+
+The theorem OMA.ShuffleMidpoint.square_iff_midpoint proves the queue-join equivalence for any alphabet and for halves of any two lengths. Its pinned Lean 4.33.1 axiom audit reports only propext. The numerical values in the table come from the exhaustive C++ computations. [Self-contained Lean source](ShuffleMidpoint.lean)
