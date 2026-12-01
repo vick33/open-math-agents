@@ -1,0 +1,6 @@
+'_private._stdin.0.OMA.R_oeis_a337455_R2.fiber_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.OMA.R_oeis_a337455_R2.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.OMA.R_oeis_a337455_R2.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private._stdin.0.OMA.R_oeis_a337455_R2.pair_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a337455_R2.dyadic_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a337455_R2.main' depends on axioms: [propext, Classical.choice, Quot.sound]
