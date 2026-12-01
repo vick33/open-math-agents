@@ -1,0 +1,8 @@
+ClusterClassification
+'Cluster10.prime_not_76' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cluster10.shape_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cluster10.shapes_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cluster10.shape_count' does not depend on any axioms
+'Cluster10.actual_prime_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cluster18.data_check' does not depend on any axioms
+'Cluster18.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
