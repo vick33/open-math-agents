@@ -1,0 +1,2 @@
+n 19 prefix_bits 12 shards [1024,2048) of 2048 best 609 first_word 97352592043 ties_zero 1 positive_zero 25389734511 incidences_zero 287194111670
+n 20 prefix_bits 12 shards [1024,2048) of 2048 best 958 first_word 390126196052 ties_zero 1 positive_zero 103743628204 incidences_zero 1475589535968
