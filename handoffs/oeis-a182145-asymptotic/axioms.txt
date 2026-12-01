@@ -1,0 +1,7 @@
+'PrimeGapXor.endpoint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGapXor.score_30_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGapXor.shift_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGapXor.power_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGapXor.score_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGapXor.score_nonpower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGapXor.score_30_lt_2' depends on axioms: [propext, Classical.choice, Quot.sound]
