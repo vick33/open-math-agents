@@ -1,0 +1,6 @@
+'OMA.SignMinimum.val_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SignMinimum.sum_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SignMinimum.oddLayer_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SignMinimum.oddLayer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SignMinimum.minimizing_layer_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SignMinimum.prime_sign_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
