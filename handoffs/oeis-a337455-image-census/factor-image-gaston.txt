@@ -1,0 +1,242 @@
+window Omega 1 1 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window omega 1 1 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window Omega 2 2 represented 0 missing 1 firstMoment 0 secondMoment 0 occupancy 0=1
+window omega 2 2 represented 0 missing 1 firstMoment 0 secondMoment 0 occupancy 0=1
+window Omega 3 3 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window omega 3 3 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window Omega 4 4 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window omega 4 4 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window Omega 5 5 represented 0 missing 1 firstMoment 0 secondMoment 0 occupancy 0=1
+window omega 5 5 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window Omega 6 6 represented 1 missing 0 firstMoment 2 secondMoment 4 occupancy 2=1
+window omega 6 6 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window Omega 7 7 represented 0 missing 1 firstMoment 0 secondMoment 0 occupancy 0=1
+window omega 7 7 represented 0 missing 1 firstMoment 0 secondMoment 0 occupancy 0=1
+window Omega 8 8 represented 1 missing 0 firstMoment 2 secondMoment 4 occupancy 2=1
+window omega 8 8 represented 1 missing 0 firstMoment 2 secondMoment 4 occupancy 2=1
+window Omega 9 9 represented 0 missing 1 firstMoment 0 secondMoment 0 occupancy 0=1
+window omega 9 9 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+window Omega 10 10 represented 0 missing 1 firstMoment 0 secondMoment 0 occupancy 0=1
+window omega 10 10 represented 1 missing 0 firstMoment 1 secondMoment 1 occupancy 1=1
+cumulative Omega 1 10 represented 5 missing 5 firstMoment 7 secondMoment 11 occupancy 0=5 1=3 2=2
+cumulative omega 1 10 represented 8 missing 2 firstMoment 9 secondMoment 11 occupancy 0=2 1=7 2=1
+window Omega 11 19 represented 7 missing 2 firstMoment 9 secondMoment 13 occupancy 0=2 1=5 2=2
+window omega 11 19 represented 5 missing 4 firstMoment 8 secondMoment 14 occupancy 0=4 1=2 2=3
+window Omega 20 28 represented 6 missing 3 firstMoment 10 secondMoment 18 occupancy 0=3 1=2 2=4
+window omega 20 28 represented 6 missing 3 firstMoment 10 secondMoment 18 occupancy 0=3 1=2 2=4
+window Omega 29 37 represented 7 missing 2 firstMoment 9 secondMoment 13 occupancy 0=2 1=5 2=2
+window omega 29 37 represented 6 missing 3 firstMoment 8 secondMoment 12 occupancy 0=3 1=4 2=2
+window Omega 38 46 represented 6 missing 3 firstMoment 8 secondMoment 12 occupancy 0=3 1=4 2=2
+window omega 38 46 represented 7 missing 2 firstMoment 9 secondMoment 13 occupancy 0=2 1=5 2=2
+window Omega 47 55 represented 6 missing 3 firstMoment 10 secondMoment 22 occupancy 0=3 1=4 3=2
+window omega 47 55 represented 6 missing 3 firstMoment 9 secondMoment 15 occupancy 0=3 1=3 2=3
+window Omega 56 64 represented 6 missing 3 firstMoment 9 secondMoment 17 occupancy 0=3 1=4 2=1 3=1
+window omega 56 64 represented 8 missing 1 firstMoment 9 secondMoment 11 occupancy 0=1 1=7 2=1
+window Omega 65 73 represented 8 missing 1 firstMoment 9 secondMoment 11 occupancy 0=1 1=7 2=1
+window omega 65 73 represented 8 missing 1 firstMoment 9 secondMoment 11 occupancy 0=1 1=7 2=1
+window Omega 74 82 represented 7 missing 2 firstMoment 8 secondMoment 10 occupancy 0=2 1=6 2=1
+window omega 74 82 represented 8 missing 1 firstMoment 10 secondMoment 14 occupancy 0=1 1=6 2=2
+window Omega 83 91 represented 6 missing 3 firstMoment 9 secondMoment 15 occupancy 0=3 1=3 2=3
+window omega 83 91 represented 5 missing 4 firstMoment 8 secondMoment 14 occupancy 0=4 1=2 2=3
+window Omega 92 100 represented 7 missing 2 firstMoment 8 secondMoment 10 occupancy 0=2 1=6 2=1
+window omega 92 100 represented 7 missing 2 firstMoment 9 secondMoment 13 occupancy 0=2 1=5 2=2
+cumulative Omega 1 100 represented 71 missing 29 firstMoment 96 secondMoment 152 occupancy 0=29 1=49 2=19 3=3
+cumulative omega 1 100 represented 74 missing 26 firstMoment 98 secondMoment 146 occupancy 0=26 1=50 2=24
+window Omega 101 190 represented 60 missing 30 firstMoment 91 secondMoment 171 occupancy 0=30 1=37 2=16 3=6 4=1
+window omega 101 190 represented 67 missing 23 firstMoment 90 secondMoment 140 occupancy 0=23 1=46 2=19 3=2
+window Omega 191 280 represented 66 missing 24 firstMoment 91 secondMoment 155 occupancy 0=24 1=45 2=19 3=1 5=1
+window omega 191 280 represented 68 missing 22 firstMoment 90 secondMoment 138 occupancy 0=22 1=48 2=18 3=2
+window Omega 281 370 represented 63 missing 27 firstMoment 89 secondMoment 149 occupancy 0=27 1=40 2=21 3=1 4=1
+window omega 281 370 represented 69 missing 21 firstMoment 90 secondMoment 138 occupancy 0=21 1=51 2=15 3=3
+window Omega 371 460 represented 60 missing 30 firstMoment 90 secondMoment 166 occupancy 0=30 1=37 2=17 3=5 4=1
+window omega 371 460 represented 67 missing 23 firstMoment 90 secondMoment 138 occupancy 0=23 1=45 2=21 3=1
+window Omega 461 550 represented 64 missing 26 firstMoment 90 secondMoment 158 occupancy 0=26 1=45 2=13 3=5 4=1
+window omega 461 550 represented 65 missing 25 firstMoment 90 secondMoment 142 occupancy 0=25 1=41 2=23 3=1
+window Omega 551 640 represented 61 missing 29 firstMoment 90 secondMoment 158 occupancy 0=29 1=37 2=19 3=5
+window omega 551 640 represented 62 missing 28 firstMoment 89 secondMoment 149 occupancy 0=28 1=38 2=21 3=3
+window Omega 641 730 represented 63 missing 27 firstMoment 90 secondMoment 152 occupancy 0=27 1=39 2=22 3=1 4=1
+window omega 641 730 represented 67 missing 23 firstMoment 91 secondMoment 143 occupancy 0=23 1=45 2=20 3=2
+window Omega 731 820 represented 58 missing 32 firstMoment 90 secondMoment 168 occupancy 0=32 1=33 2=18 3=7
+window omega 731 820 represented 65 missing 25 firstMoment 90 secondMoment 144 occupancy 0=25 1=42 2=21 3=2
+window Omega 821 910 represented 62 missing 28 firstMoment 90 secondMoment 162 occupancy 0=28 1=40 2=18 3=2 4=2
+window omega 821 910 represented 66 missing 24 firstMoment 90 secondMoment 144 occupancy 0=24 1=45 2=18 3=3
+window Omega 911 1000 represented 58 missing 32 firstMoment 91 secondMoment 163 occupancy 0=32 1=28 2=27 3=3
+window omega 911 1000 represented 64 missing 26 firstMoment 90 secondMoment 144 occupancy 0=26 1=39 2=24 3=1
+cumulative Omega 1 1000 represented 686 missing 314 firstMoment 998 secondMoment 1754 occupancy 0=314 1=430 2=209 3=39 4=7 5=1
+cumulative omega 1 1000 represented 734 missing 266 firstMoment 998 secondMoment 1566 occupancy 0=266 1=490 2=224 3=20
+window Omega 1001 1900 represented 609 missing 291 firstMoment 898 secondMoment 1608 occupancy 0=291 1=381 2=172 3=51 4=5
+window omega 1001 1900 represented 651 missing 249 firstMoment 899 secondMoment 1431 occupancy 0=249 1=421 2=212 3=18
+window Omega 1901 2800 represented 624 missing 276 firstMoment 902 secondMoment 1554 occupancy 0=276 1=390 2=194 3=36 4=4
+window omega 1901 2800 represented 645 missing 255 firstMoment 901 secondMoment 1455 occupancy 0=255 1=409 2=217 3=18 4=1
+window Omega 2801 3700 represented 602 missing 298 firstMoment 898 secondMoment 1642 occupancy 0=298 1=369 2=183 3=37 4=13
+window omega 2801 3700 represented 628 missing 272 firstMoment 900 secondMoment 1494 occupancy 0=272 1=381 2=222 3=25
+window Omega 3701 4600 represented 606 missing 294 firstMoment 901 secondMoment 1611 occupancy 0=294 1=368 2=184 3=51 4=3
+window omega 3701 4600 represented 631 missing 269 firstMoment 899 secondMoment 1495 occupancy 0=269 1=390 2=217 3=21 4=3
+window Omega 4601 5500 represented 626 missing 274 firstMoment 900 secondMoment 1568 occupancy 0=274 1=402 2=184 3=30 4=10
+window omega 4601 5500 represented 634 missing 266 firstMoment 901 secondMoment 1477 occupancy 0=266 1=386 2=231 3=15 4=2
+window Omega 5501 6400 represented 620 missing 280 firstMoment 899 secondMoment 1589 occupancy 0=280 1=402 2=162 3=51 4=5
+window omega 5501 6400 represented 632 missing 268 firstMoment 899 secondMoment 1479 occupancy 0=268 1=385 2=230 3=14 4=3
+window Omega 6401 7300 represented 603 missing 297 firstMoment 900 secondMoment 1628 occupancy 0=297 1=366 2=184 3=46 4=7
+window omega 6401 7300 represented 637 missing 263 firstMoment 900 secondMoment 1482 occupancy 0=263 1=400 2=213 3=22 4=2
+window Omega 7301 8200 represented 611 missing 289 firstMoment 901 secondMoment 1593 occupancy 0=289 1=370 2=199 3=35 4=7
+window omega 7301 8200 represented 637 missing 263 firstMoment 901 secondMoment 1487 occupancy 0=263 1=399 2=215 3=20 4=3
+window Omega 8201 9100 represented 611 missing 289 firstMoment 900 secondMoment 1612 occupancy 0=289 1=380 2=181 3=43 4=6 5=1
+window omega 8201 9100 represented 641 missing 259 firstMoment 900 secondMoment 1460 occupancy 0=259 1=402 2=220 3=18 4=1
+window Omega 9101 10000 represented 619 missing 281 firstMoment 900 secondMoment 1600 occupancy 0=281 1=396 2=175 3=39 4=8 5=1
+window omega 9101 10000 represented 651 missing 249 firstMoment 900 secondMoment 1442 occupancy 0=249 1=424 2=205 3=22
+cumulative Omega 1 10000 represented 6817 missing 3183 firstMoment 9997 secondMoment 17759 occupancy 0=3183 1=4254 2=2027 3=458 4=75 5=3
+cumulative omega 1 10000 represented 7121 missing 2879 firstMoment 9998 secondMoment 16268 occupancy 0=2879 1=4487 2=2406 3=213 4=15
+window Omega 10001 19000 represented 6126 missing 2874 firstMoment 9000 secondMoment 16012 occupancy 0=2874 1=3820 2=1800 3=446 4=58 5=2
+window omega 10001 19000 represented 6384 missing 2616 firstMoment 8999 secondMoment 14803 occupancy 0=2616 1=4039 2=2092 3=236 4=17
+window Omega 19001 28000 represented 6084 missing 2916 firstMoment 9001 secondMoment 16101 occupancy 0=2916 1=3738 2=1835 3=453 4=56 5=2
+window omega 19001 28000 represented 6380 missing 2620 firstMoment 9001 secondMoment 14887 occupancy 0=2620 1=4069 2=2013 3=286 4=12
+window Omega 28001 37000 represented 6138 missing 2862 firstMoment 8998 secondMoment 15928 occupancy 0=2862 1=3830 2=1808 3=449 4=50 5=1
+window omega 28001 37000 represented 6325 missing 2675 firstMoment 8999 secondMoment 15057 occupancy 0=2675 1=3992 2=2006 3=313 4=14
+window Omega 37001 46000 represented 6117 missing 2883 firstMoment 9001 secondMoment 16035 occupancy 0=2883 1=3801 2=1811 3=444 4=59 5=2
+window omega 37001 46000 represented 6353 missing 2647 firstMoment 9000 secondMoment 14964 occupancy 0=2647 1=4023 2=2031 3=281 4=18
+window Omega 46001 55000 represented 6093 missing 2907 firstMoment 9000 secondMoment 16110 occupancy 0=2907 1=3772 2=1794 3=471 4=53 5=3
+window omega 46001 55000 represented 6334 missing 2666 firstMoment 9000 secondMoment 15074 occupancy 0=2666 1=4020 2=1981 3=314 4=19
+window Omega 55001 64000 represented 6035 missing 2965 firstMoment 9000 secondMoment 16288 occupancy 0=2965 1=3676 2=1823 3=469 4=64 5=3
+window omega 55001 64000 represented 6367 missing 2633 firstMoment 9000 secondMoment 14982 occupancy 0=2633 1=4080 2=1953 3=322 4=12
+window Omega 64001 73000 represented 6085 missing 2915 firstMoment 8999 secondMoment 16233 occupancy 0=2915 1=3799 2=1728 3=493 4=60 5=5
+window omega 64001 73000 represented 6372 missing 2628 firstMoment 8999 secondMoment 14953 occupancy 0=2628 1=4080 2=1972 3=305 4=15
+window Omega 73001 82000 represented 6100 missing 2900 firstMoment 9001 secondMoment 16079 occupancy 0=2900 1=3767 2=1833 3=434 4=64 5=2
+window omega 73001 82000 represented 6331 missing 2669 firstMoment 9001 secondMoment 15071 occupancy 0=2669 1=4015 2=1973 3=332 4=11
+window Omega 82001 91000 represented 6106 missing 2894 firstMoment 9000 secondMoment 16040 occupancy 0=2894 1=3779 2=1816 3=458 4=50 5=3
+window omega 82001 91000 represented 6339 missing 2661 firstMoment 9000 secondMoment 15068 occupancy 0=2661 1=4037 2=1957 3=331 4=14
+window Omega 91001 100000 represented 6095 missing 2905 firstMoment 9000 secondMoment 16064 occupancy 0=2905 1=3751 2=1846 3=438 4=57 5=3
+window omega 91001 100000 represented 6335 missing 2665 firstMoment 9001 secondMoment 15097 occupancy 0=2665 1=4039 2=1938 3=346 4=12
+cumulative Omega 1 100000 represented 67796 missing 32204 firstMoment 99997 secondMoment 178649 occupancy 0=32204 1=41987 2=20121 3=5013 4=646 5=29
+cumulative omega 1 100000 represented 70641 missing 29359 firstMoment 99998 secondMoment 166224 occupancy 0=29359 1=44881 2=22322 3=3279 4=159
+window Omega 100001 190000 represented 60835 missing 29165 firstMoment 90000 secondMoment 160938 occupancy 0=29165 1=37361 2=18369 3=4545 4=535 5=24 6=1
+window omega 100001 190000 represented 63430 missing 26570 firstMoment 90000 secondMoment 150830 occupancy 0=26570 1=40560 2=19315 3=3410 4=145
+window Omega 190001 280000 represented 60735 missing 29265 firstMoment 90001 secondMoment 161385 occupancy 0=29265 1=37243 2=18341 3=4557 4=565 5=29
+window omega 190001 280000 represented 63154 missing 26846 firstMoment 90000 secondMoment 151598 occupancy 0=26846 1=40107 2=19401 3=3494 4=151 5=1
+window Omega 280001 370000 represented 60840 missing 29160 firstMoment 89999 secondMoment 161087 occupancy 0=29160 1=37417 2=18313 3=4507 4=580 5=23
+window omega 280001 370000 represented 63229 missing 26771 firstMoment 90000 secondMoment 151486 occupancy 0=26771 1=40275 2=19291 3=3510 4=152 5=1
+window Omega 370001 460000 represented 60732 missing 29268 firstMoment 90000 secondMoment 161330 occupancy 0=29268 1=37185 2=18470 3=4462 4=589 5=23 6=3
+window omega 370001 460000 represented 63102 missing 26898 firstMoment 89999 secondMoment 152201 occupancy 0=26898 1=40245 2=18981 3=3712 4=164
+window Omega 460001 550000 represented 60723 missing 29277 firstMoment 90000 secondMoment 161610 occupancy 0=29277 1=37280 2=18273 3=4535 4=607 5=27 6=1
+window omega 460001 550000 represented 63139 missing 26861 firstMoment 90000 secondMoment 151998 occupancy 0=26861 1=40229 2=19144 3=3583 4=181 5=2
+window Omega 550001 640000 represented 60768 missing 29232 firstMoment 89999 secondMoment 161353 occupancy 0=29232 1=37316 2=18308 3=4540 4=574 5=29 6=1
+window omega 550001 640000 represented 63085 missing 26915 firstMoment 89999 secondMoment 152283 occupancy 0=26915 1=40217 2=19002 3=3688 4=176 5=2
+window Omega 640001 730000 represented 60851 missing 29149 firstMoment 90000 secondMoment 161098 occupancy 0=29149 1=37390 2=18449 3=4372 4=604 5=36
+window omega 640001 730000 represented 63009 missing 26991 firstMoment 90001 secondMoment 152327 occupancy 0=26991 1=40046 2=19076 3=3745 4=142
+window Omega 730001 820000 represented 60683 missing 29317 firstMoment 90001 secondMoment 161701 occupancy 0=29317 1=37225 2=18237 3=4615 4=573 5=33
+window omega 730001 820000 represented 63001 missing 26999 firstMoment 90001 secondMoment 152417 occupancy 0=26999 1=40028 2=19127 3=3665 4=181
+window Omega 820001 910000 represented 60736 missing 29264 firstMoment 90000 secondMoment 161452 occupancy 0=29264 1=37230 2=18414 3=4464 4=590 5=38
+window omega 820001 910000 represented 62984 missing 27016 firstMoment 89999 secondMoment 152655 occupancy 0=27016 1=40095 2=18948 3=3758 4=181 5=2
+window Omega 910001 1000000 represented 60616 missing 29384 firstMoment 89999 secondMoment 161757 occupancy 0=29384 1=37015 2=18499 3=4456 4=612 5=34
+window omega 910001 1000000 represented 62907 missing 27093 firstMoment 90000 secondMoment 152880 occupancy 0=27093 1=39982 2=18935 3=3813 4=176 5=1
+cumulative Omega 1 1000000 represented 675315 missing 324685 firstMoment 999996 secondMoment 1792360 occupancy 0=324685 1=414649 2=203794 3=50066 4=6475 5=325 6=6
+cumulative omega 1 1000000 represented 701681 missing 298319 firstMoment 999997 secondMoment 1686899 occupancy 0=298319 1=446665 2=213542 3=39657 4=1808 5=9
+window Omega 1000001 1900000 represented 607369 missing 292631 firstMoment 900000 secondMoment 1615552 occupancy 0=292631 1=372965 2=182757 3=45401 4=5916 5=326 6=4
+window omega 1000001 1900000 represented 629017 missing 270983 firstMoment 900000 secondMoment 1527694 occupancy 0=270983 1=399042 2=190809 3=37338 4=1814 5=14
+window Omega 1900001 2800000 represented 606764 missing 293236 firstMoment 900000 secondMoment 1617636 occupancy 0=293236 1=372054 2=182857 3=45558 4=5922 5=368 6=5
+window omega 1900001 2800000 represented 627551 missing 272449 firstMoment 900001 secondMoment 1533051 occupancy 0=272449 1=397172 2=190293 3=38120 4=1947 5=19
+window Omega 2800001 3700000 represented 605932 missing 294068 firstMoment 900001 secondMoment 1620657 occupancy 0=294068 1=370887 2=182845 3=45776 4=6035 5=378 6=11
+window omega 2800001 3700000 represented 626735 missing 273265 firstMoment 899999 secondMoment 1535489 occupancy 0=273265 1=395906 2=190411 3=38430 4=1959 5=29
+window Omega 3700001 4600000 represented 605866 missing 294134 firstMoment 899999 secondMoment 1620695 occupancy 0=294134 1=370837 2=182661 3=45998 4=6013 5=348 6=9
+window omega 3700001 4600000 represented 625983 missing 274017 firstMoment 900000 secondMoment 1537734 occupancy 0=274017 1=394652 2=190787 3=38424 4=2098 5=22
+window Omega 4600001 5500000 represented 606251 missing 293749 firstMoment 900001 secondMoment 1619273 occupancy 0=293749 1=371140 2=183302 3=45381 4=6041 5=372 6=15
+window omega 4600001 5500000 represented 625887 missing 274113 firstMoment 900000 secondMoment 1538498 occupancy 0=274113 1=394721 2=190381 3=38650 4=2108 5=27
+window Omega 5500001 6400000 represented 606089 missing 293911 firstMoment 899999 secondMoment 1620439 occupancy 0=293911 1=371216 2=182677 3=45778 4=6004 5=405 6=9
+window omega 5500001 6400000 represented 625655 missing 274345 firstMoment 900000 secondMoment 1539792 occupancy 0=274345 1=394546 2=190159 3=38693 4=2228 5=29
+window Omega 6400001 7300000 represented 606162 missing 293838 firstMoment 900001 secondMoment 1620843 occupancy 0=293838 1=371501 2=182506 3=45508 4=6276 5=366 6=5
+window omega 6400001 7300000 represented 625922 missing 274078 firstMoment 900000 secondMoment 1538836 occupancy 0=274078 1=394843 2=190389 3=38413 4=2245 5=32
+window Omega 7300001 8200000 represented 605937 missing 294063 firstMoment 899999 secondMoment 1621745 occupancy 0=294063 1=371243 2=182370 3=45671 4=6270 5=375 6=8
+window omega 7300001 8200000 represented 625621 missing 274379 firstMoment 899999 secondMoment 1539949 occupancy 0=274379 1=394533 2=190078 3=38757 4=2226 5=27
+window Omega 8200001 9100000 represented 606093 missing 293907 firstMoment 900000 secondMoment 1620350 occupancy 0=293907 1=371164 2=182840 3=45597 4=6099 5=389 6=4
+window omega 8200001 9100000 represented 625349 missing 274651 firstMoment 900001 secondMoment 1540867 occupancy 0=274651 1=394149 2=190038 3=38911 4=2212 5=39
+window Omega 9100001 10000000 represented 605669 missing 294331 firstMoment 900001 secondMoment 1621559 occupancy 0=294331 1=370608 2=182595 3=46031 4=6066 5=368 6=1
+window omega 9100001 10000000 represented 624775 missing 275225 firstMoment 900001 secondMoment 1542291 occupancy 0=275225 1=393021 2=190697 3=38674 4=2351 5=32
+cumulative Omega 1 10000000 represented 6737447 missing 3262553 firstMoment 9999997 secondMoment 17991109 occupancy 0=3262553 1=4128264 2=2031204 3=506765 4=67117 5=4020 6=77
+cumulative omega 1 10000000 represented 6964176 missing 3035824 firstMoment 9999998 secondMoment 17061100 occupancy 0=3035824 1=4399250 2=2117584 3=424067 4=22996 5=279
+window Omega 10000001 19000000 represented 6057126 missing 2942874 firstMoment 8999999 secondMoment 16219399 occupancy 0=2942874 1=3707244 2=1826521 3=457838 4=61514 5=3912 6=96 7=1
+window omega 10000001 19000000 represented 6244442 missing 2755558 firstMoment 8999999 secondMoment 15438897 occupancy 0=2755558 1=3927447 2=1903372 3=389074 4=24160 5=388 6=1
+window Omega 19000001 28000000 represented 6054323 missing 2945677 firstMoment 9000000 secondMoment 16230666 occupancy 0=2945677 1=3704097 2=1824819 3=459437 4=61982 5=3903 6=84 7=1
+window omega 19000001 28000000 represented 6237375 missing 2762625 firstMoment 8999999 secondMoment 15467781 occupancy 0=2762625 1=3918795 2=1901324 3=390902 4=25921 5=432 6=1
+window Omega 28000001 37000000 represented 6053004 missing 2946996 firstMoment 9000000 secondMoment 16236966 occupancy 0=2946996 1=3702362 2=1824978 3=459288 4=62187 5=4068 6=117 7=4
+window omega 28000001 37000000 represented 6232026 missing 2767974 firstMoment 9000001 secondMoment 15484899 occupancy 0=2767974 1=3910479 2=1902736 3=391621 4=26765 5=423 6=2
+window Omega 37000001 46000000 represented 6053656 missing 2946344 firstMoment 9000000 secondMoment 16236386 occupancy 0=2946344 1=3704123 2=1823317 3=459963 4=62010 5=4146 6=95 7=2
+window omega 37000001 46000000 represented 6229159 missing 2770841 firstMoment 9000000 secondMoment 15495000 occupancy 0=2770841 1=3906327 2=1903012 3=392087 4=27282 5=446 6=5
+window Omega 46000001 55000000 represented 6052567 missing 2947433 firstMoment 9000001 secondMoment 16240645 occupancy 0=2947433 1=3703086 2=1822051 3=461210 4=62025 5=4088 6=106 7=1
+window omega 46000001 55000000 represented 6225830 missing 2774170 firstMoment 9000000 secondMoment 15507384 occupancy 0=2774170 1=3901758 2=1902929 3=392655 4=28023 5=463 6=2
+window Omega 55000001 64000000 represented 6051048 missing 2948952 firstMoment 8999999 secondMoment 16246007 occupancy 0=2948952 1=3700457 2=1823401 3=460429 4=62464 5=4187 6=108 7=2
+window omega 55000001 64000000 represented 6222866 missing 2777134 firstMoment 8999999 secondMoment 15515465 occupancy 0=2777134 1=3896666 2=1904435 3=393095 4=28173 5=496 6=1
+window Omega 64000001 73000000 represented 6049689 missing 2950311 firstMoment 9000002 secondMoment 16251610 occupancy 0=2950311 1=3699241 2=1821828 3=461647 4=62810 5=4054 6=109
+window omega 64000001 73000000 represented 6222518 missing 2777482 firstMoment 9000002 secondMoment 15519798 occupancy 0=2777482 1=3897316 2=1902528 3=393589 4=28563 5=521 6=1
+window Omega 73000001 82000000 represented 6050501 missing 2949499 firstMoment 8999999 secondMoment 16248661 occupancy 0=2949499 1=3699881 2=1823172 3=460433 4=62710 5=4195 6=110
+window omega 73000001 82000000 represented 6222573 missing 2777427 firstMoment 9000000 secondMoment 15522158 occupancy 0=2777427 1=3898130 2=1901575 3=393298 4=29030 5=534 6=6
+window Omega 82000001 91000000 represented 6048197 missing 2951803 firstMoment 8999999 secondMoment 16256519 occupancy 0=2951803 1=3696955 2=1821992 3=462392 4=62539 5=4189 6=127 7=3
+window omega 82000001 91000000 represented 6219805 missing 2780195 firstMoment 8999998 secondMoment 15530450 occupancy 0=2780195 1=3893677 2=1902521 3=393654 4=29453 5=495 6=5
+window Omega 91000001 100000000 represented 6049674 missing 2950326 firstMoment 9000000 secondMoment 16250496 occupancy 0=2950326 1=3698476 2=1823294 3=461134 4=62429 5=4231 6=107 7=3
+window omega 91000001 100000000 represented 6217868 missing 2782132 firstMoment 9000001 secondMoment 15537293 occupancy 0=2782132 1=3891097 2=1902017 3=394684 4=29537 5=528 6=5
+cumulative Omega 1 100000000 represented 67257232 missing 32742768 firstMoment 99999996 secondMoment 180408464 occupancy 0=32742768 1=41144186 2=20266577 3=5110536 4=689787 5=44993 6=1136 7=17
+cumulative omega 1 100000000 represented 69238638 missing 30761362 firstMoment 99999997 secondMoment 172080225 occupancy 0=30761362 1=43440942 2=21144033 3=4348726 4=299903 5=5005 6=29
+window Omega 100000001 190000000 represented 60474061 missing 29525939 firstMoment 90000000 secondMoment 162598836 occupancy 0=29525939 1=36958531 2=18222079 3=4621388 4=628374 5=42494 6=1184 7=11
+window omega 100000001 190000000 represented 62141523 missing 27858477 firstMoment 89999999 secondMoment 155525869 occupancy 0=27858477 1=38864231 2=19013641 3=3951809 4=306202 5=5589 6=51
+window Omega 190000001 280000000 represented 60462544 missing 29537456 firstMoment 90000000 secondMoment 162662234 occupancy 0=29537456 1=36948327 2=18214039 3=4623291 4=631894 5=43818 6=1169 7=6
+window omega 190000001 280000000 represented 62089554 missing 27910446 firstMoment 90000001 secondMoment 155729179 occupancy 0=27910446 1=38796099 2=19007189 3=3961897 4=318079 5=6223 6=67
+window Omega 280000001 370000000 represented 60441916 missing 29558084 firstMoment 90000001 secondMoment 162730049 occupancy 0=29558084 1=36917975 2=18215006 3=4630105 4=633643 5=44010 6=1162 7=15
+window omega 280000001 370000000 represented 62051242 missing 27948758 firstMoment 90000000 secondMoment 155870102 occupancy 0=27948758 1=38744813 2=19001399 3=3974308 4=324233 5=6401 6=88
+window Omega 370000001 460000000 represented 60436624 missing 29563376 firstMoment 89999999 secondMoment 162756481 occupancy 0=29563376 1=36912040 2=18213391 3=4630805 4=634431 5=44718 6=1225 7=14
+window omega 370000001 460000000 represented 62021534 missing 27978466 firstMoment 90000000 secondMoment 155980848 occupancy 0=27978466 1=38704072 2=19000329 3=3980238 4=330026 5=6762 6=107
+window Omega 460000001 550000000 represented 60431082 missing 29568918 firstMoment 90000000 secondMoment 162793458 occupancy 0=29568918 1=36910544 2=18203102 3=4633727 4=637710 5=44779 6=1204 7=16
+window omega 460000001 550000000 represented 62003599 missing 27996401 firstMoment 89999999 secondMoment 156052827 occupancy 0=27996401 1=38681452 2=18996598 3=3983822 4=334830 5=6817 6=80
+window Omega 550000001 640000000 represented 60426163 missing 29573837 firstMoment 89999999 secondMoment 162810793 occupancy 0=29573837 1=36904211 2=18200920 3=4637695 4=637114 5=44949 6=1256 7=18
+window omega 550000001 640000000 represented 61989676 missing 28010324 firstMoment 90000000 secondMoment 156119834 occupancy 0=28010324 1=38669270 2=18982785 3=3992613 4=337808 5=7111 6=89
+window Omega 640000001 730000000 represented 60420032 missing 29579968 firstMoment 90000001 secondMoment 162832909 occupancy 0=29579968 1=36894105 2=18205187 3=4635301 4=638841 5=45346 6=1239 7=13
+window omega 640000001 730000000 represented 61973551 missing 28026449 firstMoment 90000001 secondMoment 156165981 occupancy 0=28026449 1=38641471 2=18992463 3=3992169 4=340255 5=7081 6=112
+window Omega 730000001 820000000 represented 60412420 missing 29587580 firstMoment 90000000 secondMoment 162863386 occupancy 0=29587580 1=36885479 2=18200569 3=4639981 4=639834 5=45250 6=1295 7=12
+window omega 730000001 820000000 represented 61956876 missing 28043124 firstMoment 90000000 secondMoment 156238212 occupancy 0=28043124 1=38623732 2=18981686 3=4000296 4=343922 5=7120 6=120
+window Omega 820000001 910000000 represented 60410969 missing 29589031 firstMoment 90000001 secondMoment 162872359 occupancy 0=29589031 1=36884929 2=18197889 3=4641286 4=640211 5=45348 6=1290 7=16
+window omega 820000001 910000000 represented 61949813 missing 28050187 firstMoment 90000000 secondMoment 156264996 occupancy 0=28050187 1=38613783 2=18982243 3=4001104 4=345093 5=7493 6=97
+window Omega 910000001 1000000000 represented 60407764 missing 29592236 firstMoment 90000000 secondMoment 162875692 occupancy 0=29592236 1=36877969 2=18201198 3=4642677 4=639387 5=45152 6=1371 7=10
+window omega 910000001 1000000000 represented 61944723 missing 28055277 firstMoment 90000000 secondMoment 156288948 occupancy 0=28055277 1=38609359 2=18976901 3=4004735 4=346118 5=7498 6=112
+cumulative Omega 1 1000000000 represented 671580807 missing 328419193 firstMoment 999999997 secondMoment 1808204661 occupancy 0=328419193 1=410238296 2=202339957 3=51446792 4=7051226 5=490857 6=13531 7=148
+cumulative omega 1 1000000000 represented 689360729 missing 310639271 firstMoment 999999997 secondMoment 1732317021 occupancy 0=310639271 1=430389224 2=211079267 3=44191717 4=3626469 5=73100 6=952
+window Omega 1000000001 1900000000 represented 603941234 missing 296058766 firstMoment 899999999 secondMoment 1629334135 occupancy 0=296058766 1=368609485 2=181987087 3=46447339 4=6426038 5=457695 6=13434 7=156
+window omega 1000000001 1900000000 represented 619060501 missing 280939499 firstMoment 900000000 secondMoment 1564399540 occupancy 0=280939499 1=385597167 2=189689223 3=40152967 4=3541376 5=78626 6=1142
+window Omega 1900000001 2800000000 represented 603788412 missing 296211588 firstMoment 900000000 secondMoment 1629960110 occupancy 0=296211588 1=368418321 2=181949124 3=46492369 4=6451012 5=463402 6=14022 7=162
+window omega 1900000001 2800000000 represented 618642442 missing 281357558 firstMoment 899999999 secondMoment 1566068141 occupancy 0=281357558 1=385080888 2=189558222 3=40297227 4=3620813 5=84018 6=1274
+window Omega 2800000001 3700000000 represented 603674574 missing 296325426 firstMoment 900000000 secondMoment 1630441940 occupancy 0=296325426 1=368284599 2=181903768 3=46532922 4=6472038 5=466713 6=14356 7=178
+window omega 2800000001 3700000000 represented 618364781 missing 281635219 firstMoment 900000000 secondMoment 1567177668 occupancy 0=281635219 1=384740511 2=189465100 3=40396926 4=3674061 5=86831 6=1352
+window Omega 3700000001 4600000000 represented 603617300 missing 296382700 firstMoment 900000000 secondMoment 1630687858 occupancy 0=296382700 1=368214065 2=181891956 3=46541810 4=6485459 5=469456 6=14402 7=151 8=1
+window omega 3700000001 4600000000 represented 618164818 missing 281835182 firstMoment 900000000 secondMoment 1567982304 occupancy 0=281835182 1=384496350 2=189396788 3=40469447 4=3710853 5=89959 6=1421
+window Omega 4600000001 5500000000 represented 603546094 missing 296453906 firstMoment 900000000 secondMoment 1630973314 occupancy 0=296453906 1=368127031 2=181866003 3=46572115 4=6495216 5=470797 6=14756 7=175 8=1
+window omega 4600000001 5500000000 represented 617989274 missing 282010726 firstMoment 900000001 secondMoment 1568669033 occupancy 0=282010726 1=384275384 2=189347686 3=40530432 4=3742369 5=91945 6=1458
+window Omega 5500000001 6400000000 represented 603507917 missing 296492083 firstMoment 900000000 secondMoment 1631111460 occupancy 0=296492083 1=368072980 2=181866421 3=46582489 4=6498525 5=472567 6=14770 7=164 8=1
+window omega 5500000001 6400000000 represented 617859165 missing 282140835 firstMoment 899999999 secondMoment 1569165383 occupancy 0=282140835 1=384105192 2=189324075 3=40569473 4=3765383 5=93546 6=1496
+window Omega 6400000001 7300000000 represented 603469680 missing 296530320 firstMoment 900000001 secondMoment 1631290003 occupancy 0=296530320 1=368030458 2=181852290 3=46586742 4=6511475 5=473628 6=14912 7=175
+window omega 6400000001 7300000000 represented 617762332 missing 282237668 firstMoment 900000001 secondMoment 1569599947 occupancy 0=282237668 1=384006814 2=189253968 3=40618990 4=3786030 5=95019 6=1511
+window Omega 7300000001 8200000000 represented 603431564 missing 296568436 firstMoment 899999997 secondMoment 1631446081 occupancy 0=296568436 1=367981938 2=181844189 3=46598680 4=6515790 5=475494 6=15300 7=173
+window omega 7300000001 8200000000 represented 617679611 missing 282320389 firstMoment 899999999 secondMoment 1569959557 occupancy 0=282320389 1=383916435 2=189206706 3=40655646 4=3802425 5=96880 6=1519
+window Omega 8200000001 9100000000 represented 603405453 missing 296594547 firstMoment 900000003 secondMoment 1631557347 occupancy 0=296594547 1=367953077 2=181829160 3=46611601 4=6519731 5=476613 6=15083 7=188
+window omega 8200000001 9100000000 represented 617603752 missing 282396248 firstMoment 900000001 secondMoment 1570247327 occupancy 0=282396248 1=383818394 2=189188377 3=40684180 4=3813196 5=98101 6=1504
+window Omega 9100000001 10000000000 represented 603368071 missing 296631929 firstMoment 899999999 secondMoment 1631739335 occupancy 0=296631929 1=367915497 2=181806599 3=46621682 4=6530955 5=477763 6=15402 7=173
+window omega 9100000001 10000000000 represented 617520990 missing 282479010 firstMoment 899999999 secondMoment 1570568877 occupancy 0=282479010 1=383714861 2=189162545 3=40715922 4=3827648 5=98394 6=1620
+cumulative Omega 1 10000000000 represented 6707331106 missing 3292668894 firstMoment 9999999996 secondMoment 18116746244 occupancy 0=3292668894 1=4091845747 2=2021136554 3=517034541 4=71957465 5=5194985 6=159968 7=1843 8=3
+cumulative omega 1 10000000000 represented 6870008395 missing 3129991605 firstMoment 9999999996 secondMoment 17416154798 occupancy 0=3129991605 1=4274141220 2=2104671957 3=449282927 4=40910623 5=986419 6=15249
+window Omega 10000000001 19000000000 represented 6032530559 missing 2967469441 firstMoment 9000000001 secondMoment 16321911515 occupancy 0=2967469441 1=3677677107 2=1817821225 3=466574523 4=65490259 5=4810719 6=154839 7=1886 8=1
+window omega 10000000001 19000000000 represented 6172221415 missing 2827778585 firstMoment 9000000001 secondMoment 15717835235 occupancy 0=2827778585 1=3833564148 2=1890470250 3=408319142 4=38818431 5=1032461 6=16983
+window Omega 19000000001 28000000000 represented 6031209982 missing 2968790018 firstMoment 8999999999 secondMoment 16327330215 occupancy 0=2968790018 1=3676036223 2=1817472506 3=466964277 4=65722808 5=4852234 6=160018 7=1905 8=11
+window omega 19000000001 28000000000 represented 6168704884 missing 2831295116 firstMoment 9000000000 secondMoment 15732029938 occupancy 0=2831295116 1=3829334531 2=1889096685 3=409748732 4=39416613 5=1090487 6=17836
+window Omega 28000000001 37000000000 represented 6030361377 missing 2969638623 firstMoment 9000000000 secondMoment 16331077078 occupancy 0=2969638623 1=3675066835 2=1817123485 3=467212455 4=65910539 5=4883731 6=162308 7=2021 8=3
+window omega 28000000001 37000000000 represented 6166457319 missing 2833542681 firstMoment 8999999999 secondMoment 15741290337 occupancy 0=2833542681 1=3826704065 2=1888091426 3=410701364 4=39811661 5=1130472 6=18331
+window Omega 37000000001 46000000000 represented 6029762446 missing 2970237554 firstMoment 9000000000 secondMoment 16333595734 occupancy 0=2970237554 1=3674341058 2=1816935325 3=467398332 4=66014998 5=4905125 6=165579 7=2027 8=2
+window omega 37000000001 46000000000 represented 6164822384 missing 2835177616 firstMoment 9000000001 secondMoment 15747990293 occupancy 0=2835177616 1=3824795953 2=1887324500 3=411450748 4=40072126 5=1160043 6=19013 7=1
+window Omega 46000000001 55000000000 represented 6029202040 missing 2970797960 firstMoment 9000000000 secondMoment 16335817008 occupancy 0=2970797960 1=3673618422 2=1816828859 3=467559740 4=66100504 5=4926464 6=166061 7=1982 8=8
+window omega 46000000001 55000000000 represented 6163527926 missing 2836472074 firstMoment 8999999999 secondMoment 15753149819 occupancy 0=2836472074 1=3823213833 2=1886860372 3=411971018 4=40280188 5=1183475 6=19039 7=1
+window Omega 55000000001 64000000000 represented 6028772523 missing 2971227477 firstMoment 9000000000 secondMoment 16337582168 occupancy 0=2971227477 1=3673090256 2=1816703752 3=467690225 4=66181089 5=4938088 6=167024 7=2087 8=2
+window omega 55000000001 64000000000 represented 6162463536 missing 2837536464 firstMoment 9000000001 secondMoment 15757639205 occupancy 0=2837536464 1=3822011751 2=1886303913 3=412453353 4=40471589 5=1203572 6=19357 7=1
+window Omega 64000000001 73000000000 represented 6028423366 missing 2971576634 firstMoment 9000000001 secondMoment 16339113201 occupancy 0=2971576634 1=3672685066 2=1816568744 3=467797826 4=66248338 5=4951874 6=169385 7=2127 8=6
+window omega 64000000001 73000000000 represented 6161587029 missing 2838412971 firstMoment 9000000000 secondMoment 15761244622 occupancy 0=2838412971 1=3820976997 2=1885934321 3=412808165 4=40627355 5=1220700 6=19491
+window Omega 73000000001 82000000000 represented 6028127767 missing 2971872233 firstMoment 9000000000 secondMoment 16340208920 occupancy 0=2971872233 1=3672278438 2=1816555958 3=467867636 4=66295812 5=4958162 6=169650 7=2108 8=3
+window omega 73000000001 82000000000 represented 6160786805 missing 2839213195 firstMoment 9000000000 secondMoment 15764516128 occupancy 0=2839213195 1=3820045962 2=1885546443 3=413191023 4=40748791 5=1234598 6=19987 7=1
+window Omega 82000000001 91000000000 represented 6027857804 missing 2972142196 firstMoment 8999999999 secondMoment 16341489275 occupancy 0=2972142196 1=3672008475 2=1816371956 3=467979391 4=66354954 5=4970627 6=170327 7=2066 8=8
+window omega 82000000001 91000000000 represented 6160106080 missing 2839893920 firstMoment 8999999999 secondMoment 15767293207 occupancy 0=2839893920 1=3819238368 2=1885258924 3=413480308 4=40859660 5=1248702 6=20117 7=1
+window Omega 91000000001 100000000000 represented 6027583116 missing 2972416884 firstMoment 9000000000 secondMoment 16342554156 occupancy 0=2972416884 1=3671637659 2=1816356966 3=468033561 4=66402554 5=4978932 6=171267 7=2168 8=9
+window omega 91000000001 100000000000 represented 6159520576 missing 2840479424 firstMoment 9000000000 secondMoment 15769772394 occupancy 0=2840479424 1=3818576004 2=1884960622 3=413733931 4=40969272 5=1260611 6=20136
+cumulative Omega 1 100000000000 represented 67001162086 missing 32998837914 firstMoment 99999999996 secondMoment 181467425514 occupancy 0=32998837914 1=40830285286 2=20189875330 3=5192112507 4=732679320 5=54370941 6=1816426 7=22220 8=56
+cumulative omega 1 100000000000 represented 68510206349 missing 31489793651 firstMoment 99999999996 secondMoment 174928915976 occupancy 0=31489793651 1=42512602832 2=20974519413 3=4567140711 4=442986309 5=12751540 6=205539 7=5
