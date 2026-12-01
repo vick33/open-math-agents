@@ -1,0 +1,5 @@
+'OMA.R_oeis_a068405_R1.admissibility_proved' depends on axioms: [propext, Quot.sound]
+'OMA.R_oeis_a068405_R1.rough_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a068405_R1.pair_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a068405_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.R_oeis_a068405_R1.infinitude_of_basic_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
