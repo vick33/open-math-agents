@@ -130,3 +130,14 @@ theorem four_sheeted (L : Voltage (Fin 4)) (large : 6 ≤ (lift L).egirth) : (li
 #print axioms four_sheeted
 end QuarticCover
 
+namespace QuarticCover
+/-- Monodromy of the specified base pentagon in spanning-tree coordinates. -/
+def pentagonMonodromy {A : Type} (L : Voltage A) : Equiv.Perm A := closing L
+
+theorem pentagon_no_fixed {A : Type} (L : Voltage A) (large : 6 ≤ (lift L).egirth) (i : A) :
+    pentagonMonodromy L i ≠ i := by
+  intro h
+  have bad : (6 : ℕ∞) ≤ 5 := large.trans (constant_pentagon L i h)
+  norm_num at bad
+end QuarticCover
+

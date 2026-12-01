@@ -1,0 +1,5 @@
+independently checked 278356 coloring and pentagon certificates
+second traversal {21,6,0} valid 269605 connected 269556
+independently checked 282683 coloring and pentagon certificates
+second traversal {21,6,1} valid 291543 connected 291483
+{"family": "b6", "distinct_colored_classes": 561039, "sha256_sorted_u64_le": "244488d18b37f5861d6a285c654110655371be5a2288ea1c4932918bb931f35e"}

@@ -1,0 +1,15 @@
+independently checked 1364 coloring and pentagon certificates
+second traversal {21,5,0} valid 1497 connected 1496
+independently checked 1258 coloring and pentagon certificates
+second traversal {21,5,1} valid 1128 connected 1126
+{"family": "b5", "distinct_colored_classes": 2622, "sha256_sorted_u64_le": "169403c3bccdf7ead91589a9de208e670f2ada1f6ad78f28267c50cb49c01820"}
+independently checked 1146 coloring and pentagon certificates
+second traversal {25,4,0} valid 718 connected 718
+independently checked 534 coloring and pentagon certificates
+second traversal {25,4,1} valid 963 connected 962
+{"family": "d4", "distinct_colored_classes": 1680, "sha256_sorted_u64_le": "3e9d064b1bc190dadfe9af5d864dcd6f89436251d9ba1ff027181c52ad011725"}
+independently checked 137815 coloring and pentagon certificates
+second traversal {25,5,0} valid 146482 connected 146480
+independently checked 93501 coloring and pentagon certificates
+second traversal {25,5,1} valid 84840 connected 84836
+{"family": "d5", "distinct_colored_classes": 231316, "sha256_sorted_u64_le": "196eab8d671effdd04107d470fd40bcdc03cf33bf59a3a05f1d9879d7c86dc45"}
