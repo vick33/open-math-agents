@@ -1,0 +1,18 @@
+OMAStatements/S_oeis_a384728 0 5.2
+ShuffleUpper 0 6.6
+ShuffleConcreteMerge 0 7.7
+ShuffleConcreteMask 0 6.7
+ShuffleConcreteAccept 0 7.7
+ShuffleConcreteCount 0 7.4
+ShuffleConcreteBranch 0 5.4
+ShuffleConcrete14Base 0 5.1
+ShuffleConcrete14Part2 0 193.8
+ShuffleConcrete14Part0 0 196.6
+ShuffleConcrete14Part1 0 216.5
+ShuffleConcrete14Part5 0 167.8
+ShuffleConcrete14Part3 0 194.5
+ShuffleConcrete14Part4 0 194.2
+ShuffleConcrete14Part6 0 191.3
+ShuffleConcrete14Part7 0 200.6
+ShuffleConcrete14 0 1239.4
+Checked all three catalogue-level statements.

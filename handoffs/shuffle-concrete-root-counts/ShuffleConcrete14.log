@@ -1,0 +1,101 @@
+ShuffleConcrete14.lean:17:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:17:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:22:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:22:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:27:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:27:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:32:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:32:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:37:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:37:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:42:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:42:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:45:13: warning: This simp argument is unused:
+  List.cons_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.nil_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ShuffleConcrete14.lean:47:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:47:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:52:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:52:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:57:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:57:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:62:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:62:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:67:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:67:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:72:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:72:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:77:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:77:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+ShuffleConcrete14.lean:80:13: warning: This simp argument is unused:
+  List.cons_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.nil_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ShuffleConcrete14.lean:82:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+ShuffleConcrete14.lean:82:2: warning: Unused tactic linter: `all_goals decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'OMA.ShuffleConcrete.prefix14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleConcrete.rival14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleConcrete.loses14' depends on axioms: [propext, Classical.choice, Quot.sound]
