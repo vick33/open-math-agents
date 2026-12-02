@@ -1,0 +1,622 @@
+wheel 2 max 3626 span 18878
+beam 0 retained 0 top 0 best 0
+DONE_ROW 0 size 1991 best 1025 visits 82 dual 4
+DONE_ROW 1 size 1921 best 1025 visits 292 dual 15
+DONE_ROW 2 size 1906 best 1025 visits 330 dual 17
+DONE_ROW 3 size 1837 best 1025 visits 741 dual 51
+DONE_ROW 4 size 1826 best 1025 visits 1012 dual 71
+DONE_ROW 5 size 1819 best 1025 visits 1096 dual 75
+DONE_ROW 6 size 1793 best 1025 visits 1190 dual 82
+DONE_ROW 7 size 1785 best 1025 visits 1328 dual 87
+DONE_ROW 8 size 1776 best 1025 visits 1365 dual 89
+DONE_ROW 9 size 1751 best 1025 visits 1482 dual 94
+DONE_ROW 10 size 1743 best 1025 visits 1629 dual 99
+DONE_ROW 11 size 1691 best 1025 visits 1825 dual 111
+DONE_ROW 12 size 1683 best 1025 visits 2064 dual 138
+DONE_ROW 13 size 1673 best 1025 visits 2261 dual 148
+DONE_ROW 14 size 1671 best 1025 visits 2285 dual 148
+DONE_ROW 15 size 1668 best 1025 visits 2371 dual 152
+DONE_ROW 16 size 1585 best 1025 visits 2377 dual 153
+DONE_ROW 17 size 1584 best 1025 visits 2393 dual 153
+DONE_ROW 18 size 1583 best 1025 visits 2451 dual 157
+DONE_ROW 19 size 1549 best 1025 visits 2759 dual 174
+DONE_ROW 20 size 1545 best 1025 visits 2800 dual 177
+DONE_ROW 21 size 1541 best 1025 visits 2817 dual 177
+DONE_ROW 22 size 1533 best 1025 visits 2868 dual 180
+DONE_ROW 23 size 1520 best 1025 visits 2872 dual 180
+DONE_ROW 24 size 1515 best 1025 visits 3012 dual 188
+DONE_ROW 25 size 1506 best 1025 visits 3021 dual 188
+DONE_ROW 26 size 1501 best 1025 visits 3036 dual 189
+DONE_ROW 27 size 1498 best 1025 visits 3049 dual 189
+DONE_ROW 28 size 1492 best 1025 visits 3100 dual 196
+DONE_ROW 29 size 1492 best 1025 visits 3325 dual 213
+DONE_ROW 30 size 1470 best 1025 visits 3463 dual 218
+DONE_ROW 31 size 1467 best 1025 visits 3524 dual 219
+DONE_ROW 32 size 1458 best 1025 visits 3585 dual 222
+visits 100000 pruned 4031 dual 2901 packed 80118 forced 1896 best 1025
+visits 200000 pruned 4971 dual 5156 packed 167440 forced 1999 best 1025
+visits 300000 pruned 6026 dual 9402 packed 252143 forced 2214 best 1025
+visits 400000 pruned 7566 dual 12438 packed 336978 forced 2478 best 1025
+visits 500000 pruned 11528 dual 15992 packed 416183 forced 3155 best 1025
+visits 600000 pruned 13242 dual 18991 packed 501083 forced 3391 best 1025
+visits 700000 pruned 15318 dual 22707 packed 585239 forced 3706 best 1025
+visits 800000 pruned 17308 dual 25508 packed 670249 forced 3963 best 1025
+visits 900000 pruned 19059 dual 27768 packed 756427 forced 4221 best 1025
+visits 1000000 pruned 22238 dual 30719 packed 838630 forced 4776 best 1025
+visits 1100000 pruned 26505 dual 33225 packed 920231 forced 5430 best 1025
+visits 1200000 pruned 29555 dual 36422 packed 1003584 forced 5965 best 1025
+visits 1300000 pruned 32277 dual 38438 packed 1088783 forced 6389 best 1025
+visits 1400000 pruned 34200 dual 40744 packed 1174896 forced 6779 best 1025
+visits 1500000 pruned 37351 dual 43764 packed 1256670 forced 7258 best 1025
+visits 1600000 pruned 40687 dual 46950 packed 1339092 forced 7780 best 1025
+visits 1700000 pruned 45604 dual 50845 packed 1419481 forced 8356 best 1025
+visits 1800000 pruned 49501 dual 54351 packed 1501664 forced 8848 best 1025
+visits 1900000 pruned 52582 dual 58133 packed 1584991 forced 9208 best 1025
+visits 2000000 pruned 55458 dual 61290 packed 1669024 forced 9696 best 1025
+visits 2100000 pruned 58488 dual 65000 packed 1751294 forced 10114 best 1025
+visits 2200000 pruned 62854 dual 69512 packed 1829446 forced 10831 best 1025
+visits 2300000 pruned 67131 dual 73838 packed 1908534 forced 11382 best 1025
+visits 2400000 pruned 70253 dual 77538 packed 1990278 forced 11672 best 1025
+visits 2500000 pruned 73780 dual 81197 packed 2070810 forced 12279 best 1025
+visits 2600000 pruned 77635 dual 85261 packed 2152278 forced 12865 best 1025
+visits 2700000 pruned 80922 dual 88701 packed 2234373 forced 13554 best 1025
+visits 2800000 pruned 85294 dual 92795 packed 2314087 forced 14428 best 1025
+visits 2900000 pruned 87790 dual 97306 packed 2397616 forced 14892 best 1025
+visits 3000000 pruned 90831 dual 101437 packed 2479723 forced 15458 best 1025
+visits 3100000 pruned 95749 dual 106063 packed 2555748 forced 16409 best 1025
+visits 3200000 pruned 100054 dual 109507 packed 2633922 forced 17215 best 1025
+visits 3300000 pruned 104448 dual 112905 packed 2713124 forced 18009 best 1025
+visits 3400000 pruned 110192 dual 117485 packed 2790904 forced 18885 best 1025
+visits 3500000 pruned 115251 dual 122049 packed 2868028 forced 19658 best 1025
+visits 3600000 pruned 120424 dual 126440 packed 2945482 forced 20549 best 1025
+visits 3700000 pruned 125624 dual 132845 packed 3018604 forced 21617 best 1025
+visits 3800000 pruned 127641 dual 141353 packed 3099835 forced 22428 best 1025
+visits 3900000 pruned 128817 dual 149277 packed 3182652 forced 22921 best 1025
+visits 4000000 pruned 130899 dual 156673 packed 3264203 forced 24034 best 1025
+visits 4100000 pruned 133139 dual 163780 packed 3345580 forced 24850 best 1025
+visits 4200000 pruned 135510 dual 167797 packed 3429905 forced 25447 best 1025
+visits 4300000 pruned 137978 dual 172542 packed 3512711 forced 26104 best 1025
+visits 4400000 pruned 140711 dual 178275 packed 3593995 forced 26978 best 1025
+visits 4500000 pruned 143903 dual 184282 packed 3675603 forced 27672 best 1025
+visits 4600000 pruned 146141 dual 190593 packed 3758167 forced 28214 best 1025
+visits 4700000 pruned 149413 dual 195234 packed 3840071 forced 29244 best 1025
+visits 4800000 pruned 152443 dual 200000 packed 3921608 forced 29620 best 1025
+visits 4900000 pruned 155538 dual 203686 packed 4005229 forced 30363 best 1025
+visits 5000000 pruned 158662 dual 205626 packed 4090782 forced 30847 best 1025
+visits 5100000 pruned 164198 dual 210474 packed 4168114 forced 32280 best 1025
+visits 5200000 pruned 167887 dual 214643 packed 4248432 forced 33126 best 1025
+visits 5300000 pruned 169909 dual 218326 packed 4331850 forced 33661 best 1025
+visits 5400000 pruned 173528 dual 220943 packed 4412994 forced 34152 best 1025
+visits 5500000 pruned 176982 dual 224230 packed 4495906 forced 34708 best 1025
+visits 5600000 pruned 180462 dual 226785 packed 4578471 forced 35138 best 1025
+visits 5700000 pruned 183890 dual 231079 packed 4656415 forced 35635 best 1025
+visits 5800000 pruned 187497 dual 234819 packed 4735409 forced 36160 best 1025
+visits 5900000 pruned 193002 dual 240490 packed 4808999 forced 37753 best 1025
+visits 6000000 pruned 198852 dual 246670 packed 4883318 forced 39499 best 1025
+visits 6100000 pruned 204995 dual 250791 packed 4959337 forced 41302 best 1025
+visits 6200000 pruned 210169 dual 254591 packed 5037096 forced 43420 best 1025
+visits 6300000 pruned 215970 dual 258095 packed 5114288 forced 44698 best 1025
+visits 6400000 pruned 221749 dual 263102 packed 5190401 forced 46305 best 1025
+visits 6500000 pruned 226888 dual 269127 packed 5265682 forced 47776 best 1025
+visits 6600000 pruned 232721 dual 272771 packed 5343147 forced 49169 best 1025
+visits 6700000 pruned 237682 dual 278031 packed 5419700 forced 50066 best 1025
+visits 6800000 pruned 244020 dual 283717 packed 5494207 forced 51972 best 1025
+visits 6900000 pruned 250009 dual 289239 packed 5569329 forced 54002 best 1025
+visits 7000000 pruned 257290 dual 295088 packed 5643484 forced 55462 best 1025
+visits 7100000 pruned 262332 dual 301886 packed 5717469 forced 57339 best 1025
+visits 7200000 pruned 266974 dual 308363 packed 5790882 forced 59007 best 1025
+visits 7300000 pruned 270206 dual 311166 packed 5871478 forced 59808 best 1025
+visits 7400000 pruned 274984 dual 316417 packed 5945864 forced 61721 best 1025
+visits 7500000 pruned 279251 dual 320644 packed 6022671 forced 63314 best 1025
+visits 7600000 pruned 286034 dual 328329 packed 6093150 forced 65362 best 1025
+visits 7700000 pruned 290436 dual 334954 packed 6166971 forced 66550 best 1025
+visits 7800000 pruned 294758 dual 337732 packed 6248386 forced 67515 best 1025
+visits 7900000 pruned 299381 dual 340277 packed 6330281 forced 68272 best 1025
+visits 8000000 pruned 304584 dual 345356 packed 6406367 forced 69787 best 1025
+visits 8100000 pruned 310019 dual 348794 packed 6484106 forced 71111 best 1025
+visits 8200000 pruned 315737 dual 352895 packed 6559895 forced 72872 best 1025
+visits 8300000 pruned 321500 dual 358798 packed 6634040 forced 74478 best 1025
+visits 8400000 pruned 325447 dual 364651 packed 6710498 forced 75628 best 1025
+visits 8500000 pruned 329386 dual 369705 packed 6785996 forced 76962 best 1025
+DONE_ROW 33 size 1457 best 1025 visits 8545521 dual 371600
+DONE_ROW 34 size 1446 best 1025 visits 8545620 dual 371614
+DONE_ROW 35 size 1444 best 1025 visits 8545663 dual 371617
+DONE_ROW 36 size 1443 best 1025 visits 8545687 dual 371617
+DONE_ROW 37 size 1443 best 1025 visits 8545800 dual 371623
+DONE_ROW 38 size 1440 best 1025 visits 8545951 dual 371632
+DONE_ROW 39 size 1437 best 1025 visits 8546100 dual 371641
+DONE_ROW 40 size 1412 best 1025 visits 8546337 dual 371655
+DONE_ROW 41 size 1410 best 1025 visits 8546547 dual 371676
+DONE_ROW 42 size 1409 best 1025 visits 8546862 dual 371699
+DONE_ROW 43 size 1408 best 1025 visits 8546889 dual 371701
+DONE_ROW 44 size 1406 best 1025 visits 8546927 dual 371704
+DONE_ROW 45 size 1395 best 1025 visits 8547046 dual 371712
+DONE_ROW 46 size 1382 best 1025 visits 8547067 dual 371712
+DONE_ROW 47 size 1380 best 1025 visits 8547084 dual 371712
+DONE_ROW 48 size 1377 best 1025 visits 8547089 dual 371713
+DONE_ROW 49 size 1376 best 1025 visits 8547101 dual 371716
+DONE_ROW 50 size 1375 best 1025 visits 8547172 dual 371720
+DONE_ROW 51 size 1375 best 1025 visits 8547196 dual 371722
+DONE_ROW 52 size 1367 best 1025 visits 8547217 dual 371723
+DONE_ROW 53 size 1363 best 1025 visits 8547220 dual 371724
+DONE_ROW 54 size 1363 best 1025 visits 8547238 dual 371726
+DONE_ROW 55 size 1361 best 1025 visits 8547244 dual 371726
+DONE_ROW 56 size 1353 best 1025 visits 8547297 dual 371729
+DONE_ROW 57 size 1348 best 1025 visits 8547394 dual 371736
+DONE_ROW 58 size 1348 best 1025 visits 8548110 dual 371783
+DONE_ROW 59 size 1347 best 1025 visits 8548202 dual 371784
+DONE_ROW 60 size 1342 best 1025 visits 8548313 dual 371789
+DONE_ROW 61 size 1342 best 1025 visits 8548486 dual 371804
+DONE_ROW 62 size 1339 best 1025 visits 8548677 dual 371811
+DONE_ROW 63 size 1339 best 1025 visits 8548689 dual 371811
+DONE_ROW 64 size 1327 best 1025 visits 8548693 dual 371811
+DONE_ROW 65 size 1314 best 1025 visits 8548830 dual 371816
+DONE_ROW 66 size 1314 best 1025 visits 8548840 dual 371816
+DONE_ROW 67 size 1312 best 1025 visits 8548874 dual 371819
+DONE_ROW 68 size 1312 best 1025 visits 8548893 dual 371819
+DONE_ROW 69 size 1312 best 1025 visits 8548939 dual 371822
+DONE_ROW 70 size 1310 best 1025 visits 8548950 dual 371822
+DONE_ROW 71 size 1310 best 1025 visits 8548962 dual 371822
+DONE_ROW 72 size 1309 best 1025 visits 8548973 dual 371823
+DONE_ROW 73 size 1308 best 1025 visits 8549163 dual 371836
+DONE_ROW 74 size 1308 best 1025 visits 8549187 dual 371836
+DONE_ROW 75 size 1307 best 1025 visits 8549203 dual 371837
+DONE_ROW 76 size 1307 best 1025 visits 8549287 dual 371841
+DONE_ROW 77 size 1307 best 1025 visits 8549310 dual 371842
+DONE_ROW 78 size 1306 best 1025 visits 8549335 dual 371844
+DONE_ROW 79 size 1305 best 1025 visits 8549393 dual 371849
+DONE_ROW 80 size 1305 best 1025 visits 8549406 dual 371849
+DONE_ROW 81 size 1304 best 1025 visits 8549425 dual 371851
+DONE_ROW 82 size 1304 best 1025 visits 8549446 dual 371853
+DONE_ROW 83 size 1291 best 1025 visits 8549448 dual 371853
+DONE_ROW 84 size 1291 best 1025 visits 8549459 dual 371853
+DONE_ROW 85 size 1290 best 1025 visits 8549466 dual 371853
+DONE_ROW 86 size 1288 best 1025 visits 8549500 dual 371854
+DONE_ROW 87 size 1288 best 1025 visits 8549511 dual 371855
+DONE_ROW 88 size 1288 best 1025 visits 8549547 dual 371856
+DONE_ROW 89 size 1288 best 1025 visits 8549636 dual 371870
+DONE_ROW 90 size 1287 best 1025 visits 8549663 dual 371872
+DONE_ROW 91 size 1287 best 1025 visits 8549671 dual 371872
+DONE_ROW 92 size 1287 best 1025 visits 8549717 dual 371877
+DONE_ROW 93 size 1286 best 1025 visits 8549728 dual 371877
+DONE_ROW 94 size 1286 best 1025 visits 8549749 dual 371880
+DONE_ROW 95 size 1286 best 1025 visits 8549780 dual 371882
+DONE_ROW 96 size 1286 best 1025 visits 8549795 dual 371883
+DONE_ROW 97 size 1285 best 1025 visits 8549800 dual 371883
+DONE_ROW 98 size 1285 best 1025 visits 8549833 dual 371886
+DONE_ROW 99 size 1285 best 1025 visits 8549836 dual 371887
+DONE_ROW 100 size 1285 best 1025 visits 8549845 dual 371887
+DONE_ROW 101 size 1285 best 1025 visits 8549882 dual 371891
+DONE_ROW 102 size 1285 best 1025 visits 8549945 dual 371891
+DONE_ROW 103 size 1281 best 1025 visits 8549999 dual 371893
+DONE_ROW 104 size 1279 best 1025 visits 8550021 dual 371895
+DONE_ROW 105 size 1276 best 1025 visits 8550036 dual 371895
+DONE_ROW 106 size 1275 best 1025 visits 8550038 dual 371895
+DONE_ROW 107 size 1274 best 1025 visits 8550093 dual 371897
+DONE_ROW 108 size 1273 best 1025 visits 8550132 dual 371899
+DONE_ROW 109 size 1268 best 1025 visits 8550150 dual 371900
+DONE_ROW 110 size 1268 best 1025 visits 8550171 dual 371902
+DONE_ROW 111 size 1266 best 1025 visits 8550236 dual 371907
+DONE_ROW 112 size 1260 best 1025 visits 8550246 dual 371908
+DONE_ROW 113 size 1259 best 1025 visits 8550268 dual 371908
+DONE_ROW 114 size 1259 best 1025 visits 8550275 dual 371908
+DONE_ROW 115 size 1259 best 1025 visits 8550287 dual 371908
+DONE_ROW 116 size 1258 best 1025 visits 8550307 dual 371908
+DONE_ROW 117 size 1257 best 1025 visits 8550310 dual 371908
+DONE_ROW 118 size 1255 best 1025 visits 8550316 dual 371908
+DONE_ROW 119 size 1255 best 1025 visits 8550322 dual 371909
+DONE_ROW 120 size 1255 best 1025 visits 8550395 dual 371911
+DONE_ROW 121 size 1254 best 1025 visits 8550415 dual 371911
+DONE_ROW 122 size 1254 best 1025 visits 8550421 dual 371911
+DONE_ROW 123 size 1254 best 1025 visits 8550444 dual 371912
+DONE_ROW 124 size 1254 best 1025 visits 8550454 dual 371912
+DONE_ROW 125 size 1252 best 1025 visits 8550471 dual 371915
+DONE_ROW 126 size 1252 best 1025 visits 8550481 dual 371915
+DONE_ROW 127 size 1252 best 1025 visits 8550487 dual 371915
+DONE_ROW 128 size 1252 best 1025 visits 8550498 dual 371915
+DONE_ROW 129 size 1252 best 1025 visits 8550522 dual 371915
+DONE_ROW 130 size 1252 best 1025 visits 8550547 dual 371917
+DONE_ROW 131 size 1252 best 1025 visits 8550565 dual 371917
+DONE_ROW 132 size 1252 best 1025 visits 8550581 dual 371919
+DONE_ROW 133 size 1251 best 1025 visits 8550586 dual 371919
+DONE_ROW 134 size 1250 best 1025 visits 8550619 dual 371924
+DONE_ROW 135 size 1250 best 1025 visits 8550634 dual 371925
+DONE_ROW 136 size 1250 best 1025 visits 8550683 dual 371927
+DONE_ROW 137 size 1250 best 1025 visits 8550731 dual 371928
+DONE_ROW 138 size 1249 best 1025 visits 8550742 dual 371929
+DONE_ROW 139 size 1247 best 1025 visits 8550752 dual 371929
+DONE_ROW 140 size 1243 best 1025 visits 8550754 dual 371929
+DONE_ROW 141 size 1239 best 1025 visits 8550775 dual 371930
+DONE_ROW 142 size 1239 best 1025 visits 8550806 dual 371930
+DONE_ROW 143 size 1239 best 1025 visits 8550832 dual 371933
+DONE_ROW 144 size 1238 best 1025 visits 8550834 dual 371933
+DONE_ROW 145 size 1237 best 1025 visits 8550862 dual 371936
+DONE_ROW 146 size 1236 best 1025 visits 8550878 dual 371938
+DONE_ROW 147 size 1236 best 1025 visits 8550879 dual 371938
+DONE_ROW 148 size 1235 best 1025 visits 8550890 dual 371940
+DONE_ROW 149 size 1229 best 1025 visits 8550900 dual 371940
+DONE_ROW 150 size 1229 best 1025 visits 8550907 dual 371940
+DONE_ROW 151 size 1229 best 1025 visits 8550915 dual 371940
+DONE_ROW 152 size 1227 best 1025 visits 8550920 dual 371940
+DONE_ROW 153 size 1226 best 1025 visits 8550934 dual 371940
+DONE_ROW 154 size 1225 best 1025 visits 8550942 dual 371940
+DONE_ROW 155 size 1219 best 1025 visits 8550944 dual 371940
+DONE_ROW 156 size 1219 best 1025 visits 8550952 dual 371941
+DONE_ROW 157 size 1219 best 1025 visits 8550955 dual 371941
+DONE_ROW 158 size 1217 best 1025 visits 8550957 dual 371941
+DONE_ROW 159 size 1216 best 1025 visits 8550971 dual 371941
+DONE_ROW 160 size 1216 best 1025 visits 8550982 dual 371941
+DONE_ROW 161 size 1215 best 1025 visits 8550995 dual 371941
+DONE_ROW 162 size 1213 best 1025 visits 8551021 dual 371943
+DONE_ROW 163 size 1212 best 1025 visits 8551023 dual 371943
+DONE_ROW 164 size 1211 best 1025 visits 8551038 dual 371943
+DONE_ROW 165 size 1208 best 1025 visits 8551045 dual 371943
+DONE_ROW 166 size 1205 best 1025 visits 8551059 dual 371946
+DONE_ROW 167 size 1205 best 1025 visits 8551067 dual 371946
+DONE_ROW 168 size 1205 best 1025 visits 8551076 dual 371947
+DONE_ROW 169 size 1204 best 1025 visits 8551094 dual 371949
+DONE_ROW 170 size 1204 best 1025 visits 8551097 dual 371949
+DONE_ROW 171 size 1203 best 1025 visits 8551108 dual 371949
+DONE_ROW 172 size 1203 best 1025 visits 8551121 dual 371950
+DONE_ROW 173 size 1203 best 1025 visits 8551130 dual 371950
+DONE_ROW 174 size 1203 best 1025 visits 8551136 dual 371951
+DONE_ROW 175 size 1202 best 1025 visits 8551146 dual 371952
+DONE_ROW 176 size 1201 best 1025 visits 8551153 dual 371953
+DONE_ROW 177 size 1201 best 1025 visits 8551160 dual 371953
+DONE_ROW 178 size 1199 best 1025 visits 8551164 dual 371953
+DONE_ROW 179 size 1198 best 1025 visits 8551176 dual 371954
+DONE_ROW 180 size 1197 best 1025 visits 8551182 dual 371954
+DONE_ROW 181 size 1195 best 1025 visits 8551187 dual 371954
+DONE_ROW 182 size 1194 best 1025 visits 8551200 dual 371954
+DONE_ROW 183 size 1193 best 1025 visits 8551204 dual 371954
+DONE_ROW 184 size 1192 best 1025 visits 8551221 dual 371957
+DONE_ROW 185 size 1192 best 1025 visits 8551227 dual 371958
+DONE_ROW 186 size 1190 best 1025 visits 8551235 dual 371960
+DONE_ROW 187 size 1188 best 1025 visits 8551239 dual 371960
+DONE_ROW 188 size 1186 best 1025 visits 8551245 dual 371962
+DONE_ROW 189 size 1185 best 1025 visits 8551252 dual 371962
+DONE_ROW 190 size 1185 best 1025 visits 8551263 dual 371963
+DONE_ROW 191 size 1184 best 1025 visits 8551266 dual 371963
+DONE_ROW 192 size 1184 best 1025 visits 8551271 dual 371963
+DONE_ROW 193 size 1184 best 1025 visits 8551275 dual 371963
+DONE_ROW 194 size 1183 best 1025 visits 8551282 dual 371963
+DONE_ROW 195 size 1183 best 1025 visits 8551284 dual 371963
+DONE_ROW 196 size 1183 best 1025 visits 8551287 dual 371963
+DONE_ROW 197 size 1183 best 1025 visits 8551291 dual 371963
+DONE_ROW 198 size 1183 best 1025 visits 8551296 dual 371964
+DONE_ROW 199 size 1182 best 1025 visits 8551302 dual 371964
+DONE_ROW 200 size 1182 best 1025 visits 8551303 dual 371964
+DONE_ROW 201 size 1182 best 1025 visits 8551307 dual 371964
+DONE_ROW 202 size 1182 best 1025 visits 8551311 dual 371964
+DONE_ROW 203 size 1181 best 1025 visits 8551314 dual 371964
+DONE_ROW 204 size 1181 best 1025 visits 8551317 dual 371964
+DONE_ROW 205 size 1180 best 1025 visits 8551322 dual 371964
+DONE_ROW 206 size 1180 best 1025 visits 8551326 dual 371965
+DONE_ROW 207 size 1180 best 1025 visits 8551330 dual 371965
+DONE_ROW 208 size 1174 best 1025 visits 8551338 dual 371966
+DONE_ROW 209 size 1173 best 1025 visits 8551342 dual 371966
+DONE_ROW 210 size 1172 best 1025 visits 8551348 dual 371966
+DONE_ROW 211 size 1172 best 1025 visits 8551354 dual 371966
+DONE_ROW 212 size 1170 best 1025 visits 8551361 dual 371966
+DONE_ROW 213 size 1169 best 1025 visits 8551369 dual 371966
+DONE_ROW 214 size 1169 best 1025 visits 8551373 dual 371966
+DONE_ROW 215 size 1168 best 1025 visits 8551375 dual 371966
+DONE_ROW 216 size 1164 best 1025 visits 8551377 dual 371966
+DONE_ROW 217 size 1163 best 1025 visits 8551383 dual 371967
+DONE_ROW 218 size 1162 best 1025 visits 8551388 dual 371967
+DONE_ROW 219 size 1162 best 1025 visits 8551390 dual 371967
+DONE_ROW 220 size 1160 best 1025 visits 8551391 dual 371967
+DONE_ROW 221 size 1159 best 1025 visits 8551395 dual 371968
+DONE_ROW 222 size 1157 best 1025 visits 8551397 dual 371968
+DONE_ROW 223 size 1157 best 1025 visits 8551398 dual 371968
+DONE_ROW 224 size 1156 best 1025 visits 8551404 dual 371968
+DONE_ROW 225 size 1156 best 1025 visits 8551408 dual 371969
+DONE_ROW 226 size 1156 best 1025 visits 8551409 dual 371969
+DONE_ROW 227 size 1154 best 1025 visits 8551410 dual 371969
+DONE_ROW 228 size 1153 best 1025 visits 8551411 dual 371969
+DONE_ROW 229 size 1152 best 1025 visits 8551412 dual 371969
+DONE_ROW 230 size 1152 best 1025 visits 8551414 dual 371969
+DONE_ROW 231 size 1152 best 1025 visits 8551415 dual 371969
+DONE_ROW 232 size 1152 best 1025 visits 8551422 dual 371970
+DONE_ROW 233 size 1152 best 1025 visits 8551423 dual 371970
+DONE_ROW 234 size 1151 best 1025 visits 8551424 dual 371970
+DONE_ROW 235 size 1151 best 1025 visits 8551425 dual 371970
+DONE_ROW 236 size 1150 best 1025 visits 8551427 dual 371970
+DONE_ROW 237 size 1150 best 1025 visits 8551429 dual 371970
+DONE_ROW 238 size 1149 best 1025 visits 8551430 dual 371970
+DONE_ROW 239 size 1148 best 1025 visits 8551431 dual 371970
+DONE_ROW 240 size 1147 best 1025 visits 8551432 dual 371970
+DONE_ROW 241 size 1147 best 1025 visits 8551433 dual 371970
+DONE_ROW 242 size 1145 best 1025 visits 8551435 dual 371970
+DONE_ROW 243 size 1145 best 1025 visits 8551436 dual 371970
+DONE_ROW 244 size 1145 best 1025 visits 8551437 dual 371970
+DONE_ROW 245 size 1143 best 1025 visits 8551439 dual 371970
+DONE_ROW 246 size 1143 best 1025 visits 8551447 dual 371971
+DONE_ROW 247 size 1140 best 1025 visits 8551448 dual 371971
+DONE_ROW 248 size 1140 best 1025 visits 8551450 dual 371971
+DONE_ROW 249 size 1139 best 1025 visits 8551452 dual 371971
+DONE_ROW 250 size 1139 best 1025 visits 8551453 dual 371971
+DONE_ROW 251 size 1139 best 1025 visits 8551454 dual 371971
+DONE_ROW 252 size 1139 best 1025 visits 8551456 dual 371971
+DONE_ROW 253 size 1138 best 1025 visits 8551457 dual 371971
+DONE_ROW 254 size 1138 best 1025 visits 8551464 dual 371972
+DONE_ROW 255 size 1138 best 1025 visits 8551466 dual 371972
+DONE_ROW 256 size 1138 best 1025 visits 8551467 dual 371972
+DONE_ROW 257 size 1138 best 1025 visits 8551468 dual 371972
+DONE_ROW 258 size 1138 best 1025 visits 8551470 dual 371973
+DONE_ROW 259 size 1138 best 1025 visits 8551472 dual 371973
+DONE_ROW 260 size 1137 best 1025 visits 8551473 dual 371973
+DONE_ROW 261 size 1137 best 1025 visits 8551474 dual 371973
+DONE_ROW 262 size 1137 best 1025 visits 8551475 dual 371973
+DONE_ROW 263 size 1137 best 1025 visits 8551476 dual 371973
+DONE_ROW 264 size 1137 best 1025 visits 8551477 dual 371973
+DONE_ROW 265 size 1137 best 1025 visits 8551478 dual 371973
+DONE_ROW 266 size 1137 best 1025 visits 8551480 dual 371973
+DONE_ROW 267 size 1137 best 1025 visits 8551481 dual 371973
+DONE_ROW 268 size 1137 best 1025 visits 8551482 dual 371973
+DONE_ROW 269 size 1137 best 1025 visits 8551483 dual 371973
+DONE_ROW 270 size 1136 best 1025 visits 8551484 dual 371973
+DONE_ROW 271 size 1136 best 1025 visits 8551486 dual 371973
+DONE_ROW 272 size 1136 best 1025 visits 8551488 dual 371973
+DONE_ROW 273 size 1136 best 1025 visits 8551490 dual 371973
+DONE_ROW 274 size 1135 best 1025 visits 8551491 dual 371973
+DONE_ROW 275 size 1135 best 1025 visits 8551494 dual 371973
+DONE_ROW 276 size 1135 best 1025 visits 8551495 dual 371973
+DONE_ROW 277 size 1135 best 1025 visits 8551496 dual 371973
+DONE_ROW 278 size 1135 best 1025 visits 8551497 dual 371973
+DONE_ROW 279 size 1134 best 1025 visits 8551498 dual 371973
+DONE_ROW 280 size 1134 best 1025 visits 8551499 dual 371973
+DONE_ROW 281 size 1134 best 1025 visits 8551500 dual 371973
+DONE_ROW 282 size 1134 best 1025 visits 8551502 dual 371973
+DONE_ROW 283 size 1134 best 1025 visits 8551503 dual 371973
+DONE_ROW 284 size 1134 best 1025 visits 8551504 dual 371973
+DONE_ROW 285 size 1133 best 1025 visits 8551505 dual 371973
+DONE_ROW 286 size 1132 best 1025 visits 8551506 dual 371973
+DONE_ROW 287 size 1131 best 1025 visits 8551508 dual 371973
+DONE_ROW 288 size 1129 best 1025 visits 8551509 dual 371973
+DONE_ROW 289 size 1128 best 1025 visits 8551510 dual 371973
+DONE_ROW 290 size 1128 best 1025 visits 8551511 dual 371973
+DONE_ROW 291 size 1128 best 1025 visits 8551512 dual 371973
+DONE_ROW 292 size 1126 best 1025 visits 8551513 dual 371973
+DONE_ROW 293 size 1124 best 1025 visits 8551514 dual 371973
+DONE_ROW 294 size 1124 best 1025 visits 8551515 dual 371973
+DONE_ROW 295 size 1122 best 1025 visits 8551516 dual 371973
+DONE_ROW 296 size 1122 best 1025 visits 8551517 dual 371973
+DONE_ROW 297 size 1122 best 1025 visits 8551518 dual 371973
+DONE_ROW 298 size 1121 best 1025 visits 8551520 dual 371973
+DONE_ROW 299 size 1121 best 1025 visits 8551521 dual 371973
+DONE_ROW 300 size 1121 best 1025 visits 8551522 dual 371973
+DONE_ROW 301 size 1120 best 1025 visits 8551523 dual 371973
+DONE_ROW 302 size 1120 best 1025 visits 8551524 dual 371973
+DONE_ROW 303 size 1119 best 1025 visits 8551526 dual 371974
+DONE_ROW 304 size 1119 best 1025 visits 8551527 dual 371974
+DONE_ROW 305 size 1118 best 1025 visits 8551528 dual 371974
+DONE_ROW 306 size 1118 best 1025 visits 8551529 dual 371974
+DONE_ROW 307 size 1118 best 1025 visits 8551530 dual 371974
+DONE_ROW 308 size 1118 best 1025 visits 8551531 dual 371974
+DONE_ROW 309 size 1117 best 1025 visits 8551532 dual 371974
+DONE_ROW 310 size 1117 best 1025 visits 8551533 dual 371974
+DONE_ROW 311 size 1116 best 1025 visits 8551534 dual 371974
+DONE_ROW 312 size 1116 best 1025 visits 8551535 dual 371974
+DONE_ROW 313 size 1115 best 1025 visits 8551536 dual 371974
+DONE_ROW 314 size 1115 best 1025 visits 8551537 dual 371974
+DONE_ROW 315 size 1112 best 1025 visits 8551540 dual 371974
+DONE_ROW 316 size 1111 best 1025 visits 8551541 dual 371974
+DONE_ROW 317 size 1111 best 1025 visits 8551542 dual 371974
+DONE_ROW 318 size 1108 best 1025 visits 8551543 dual 371974
+DONE_ROW 319 size 1108 best 1025 visits 8551544 dual 371974
+DONE_ROW 320 size 1107 best 1025 visits 8551546 dual 371974
+DONE_ROW 321 size 1106 best 1025 visits 8551547 dual 371974
+DONE_ROW 322 size 1104 best 1025 visits 8551549 dual 371975
+DONE_ROW 323 size 1103 best 1025 visits 8551550 dual 371975
+DONE_ROW 324 size 1102 best 1025 visits 8551551 dual 371975
+DONE_ROW 325 size 1101 best 1025 visits 8551552 dual 371975
+DONE_ROW 326 size 1101 best 1025 visits 8551553 dual 371975
+DONE_ROW 327 size 1100 best 1025 visits 8551554 dual 371975
+DONE_ROW 328 size 1100 best 1025 visits 8551557 dual 371975
+DONE_ROW 329 size 1099 best 1025 visits 8551558 dual 371975
+DONE_ROW 330 size 1099 best 1025 visits 8551559 dual 371975
+DONE_ROW 331 size 1098 best 1025 visits 8551563 dual 371975
+DONE_ROW 332 size 1097 best 1025 visits 8551565 dual 371975
+DONE_ROW 333 size 1096 best 1025 visits 8551568 dual 371975
+DONE_ROW 334 size 1090 best 1025 visits 8551569 dual 371975
+DONE_ROW 335 size 1090 best 1025 visits 8551570 dual 371975
+DONE_ROW 336 size 1086 best 1025 visits 8551571 dual 371975
+DONE_ROW 337 size 1085 best 1025 visits 8551572 dual 371976
+DONE_ROW 338 size 1085 best 1025 visits 8551573 dual 371976
+DONE_ROW 339 size 1084 best 1025 visits 8551574 dual 371977
+DONE_ROW 340 size 1084 best 1025 visits 8551575 dual 371977
+DONE_ROW 341 size 1083 best 1025 visits 8551576 dual 371978
+DONE_ROW 342 size 1082 best 1025 visits 8551577 dual 371979
+DONE_ROW 343 size 1082 best 1025 visits 8551579 dual 371979
+DONE_ROW 344 size 1082 best 1025 visits 8551580 dual 371979
+DONE_ROW 345 size 1081 best 1025 visits 8551581 dual 371979
+DONE_ROW 346 size 1081 best 1025 visits 8551583 dual 371979
+DONE_ROW 347 size 1080 best 1025 visits 8551584 dual 371980
+DONE_ROW 348 size 1080 best 1025 visits 8551585 dual 371980
+DONE_ROW 349 size 1080 best 1025 visits 8551586 dual 371981
+DONE_ROW 350 size 1080 best 1025 visits 8551587 dual 371981
+DONE_ROW 351 size 1078 best 1025 visits 8551588 dual 371981
+DONE_ROW 352 size 1077 best 1025 visits 8551589 dual 371982
+DONE_ROW 353 size 1076 best 1025 visits 8551590 dual 371982
+DONE_ROW 354 size 1076 best 1025 visits 8551591 dual 371982
+DONE_ROW 355 size 1076 best 1025 visits 8551592 dual 371983
+DONE_ROW 356 size 1075 best 1025 visits 8551593 dual 371984
+DONE_ROW 357 size 1075 best 1025 visits 8551594 dual 371984
+DONE_ROW 358 size 1074 best 1025 visits 8551596 dual 371984
+DONE_ROW 359 size 1074 best 1025 visits 8551598 dual 371984
+DONE_ROW 360 size 1074 best 1025 visits 8551599 dual 371985
+DONE_ROW 361 size 1074 best 1025 visits 8551600 dual 371985
+DONE_ROW 362 size 1073 best 1025 visits 8551601 dual 371986
+DONE_ROW 363 size 1072 best 1025 visits 8551602 dual 371987
+DONE_ROW 364 size 1071 best 1025 visits 8551603 dual 371988
+DONE_ROW 365 size 1071 best 1025 visits 8551604 dual 371989
+DONE_ROW 366 size 1070 best 1025 visits 8551606 dual 371989
+DONE_ROW 367 size 1070 best 1025 visits 8551607 dual 371990
+DONE_ROW 368 size 1069 best 1025 visits 8551609 dual 371990
+DONE_ROW 369 size 1069 best 1025 visits 8551611 dual 371990
+DONE_ROW 370 size 1069 best 1025 visits 8551612 dual 371991
+DONE_ROW 371 size 1068 best 1025 visits 8551614 dual 371991
+DONE_ROW 372 size 1068 best 1025 visits 8551615 dual 371992
+DONE_ROW 373 size 1068 best 1025 visits 8551616 dual 371993
+DONE_ROW 374 size 1067 best 1025 visits 8551617 dual 371994
+DONE_ROW 375 size 1067 best 1025 visits 8551618 dual 371995
+DONE_ROW 376 size 1067 best 1025 visits 8551619 dual 371996
+DONE_ROW 377 size 1067 best 1025 visits 8551621 dual 371996
+DONE_ROW 378 size 1067 best 1025 visits 8551622 dual 371997
+DONE_ROW 379 size 1066 best 1025 visits 8551623 dual 371998
+DONE_ROW 380 size 1066 best 1025 visits 8551624 dual 371998
+DONE_ROW 381 size 1066 best 1025 visits 8551625 dual 371999
+DONE_ROW 382 size 1065 best 1025 visits 8551626 dual 372000
+DONE_ROW 383 size 1065 best 1025 visits 8551627 dual 372001
+DONE_ROW 384 size 1065 best 1025 visits 8551628 dual 372002
+DONE_ROW 385 size 1065 best 1025 visits 8551629 dual 372003
+DONE_ROW 386 size 1065 best 1025 visits 8551630 dual 372004
+DONE_ROW 387 size 1065 best 1025 visits 8551631 dual 372005
+DONE_ROW 388 size 1064 best 1025 visits 8551632 dual 372006
+DONE_ROW 389 size 1064 best 1025 visits 8551633 dual 372007
+DONE_ROW 390 size 1064 best 1025 visits 8551634 dual 372008
+DONE_ROW 391 size 1064 best 1025 visits 8551635 dual 372009
+DONE_ROW 392 size 1063 best 1025 visits 8551636 dual 372010
+DONE_ROW 393 size 1063 best 1025 visits 8551637 dual 372011
+DONE_ROW 394 size 1063 best 1025 visits 8551638 dual 372012
+DONE_ROW 395 size 1062 best 1025 visits 8551639 dual 372013
+DONE_ROW 396 size 1062 best 1025 visits 8551640 dual 372014
+DONE_ROW 397 size 1062 best 1025 visits 8551642 dual 372014
+DONE_ROW 398 size 1062 best 1025 visits 8551644 dual 372014
+DONE_ROW 399 size 1062 best 1025 visits 8551645 dual 372015
+DONE_ROW 400 size 1062 best 1025 visits 8551646 dual 372016
+DONE_ROW 401 size 1062 best 1025 visits 8551647 dual 372016
+DONE_ROW 402 size 1062 best 1025 visits 8551649 dual 372016
+DONE_ROW 403 size 1062 best 1025 visits 8551651 dual 372016
+DONE_ROW 404 size 1062 best 1025 visits 8551653 dual 372016
+DONE_ROW 405 size 1062 best 1025 visits 8551654 dual 372016
+DONE_ROW 406 size 1062 best 1025 visits 8551655 dual 372017
+DONE_ROW 407 size 1061 best 1025 visits 8551656 dual 372018
+DONE_ROW 408 size 1060 best 1025 visits 8551657 dual 372018
+DONE_ROW 409 size 1060 best 1025 visits 8551658 dual 372018
+DONE_ROW 410 size 1058 best 1025 visits 8551659 dual 372018
+DONE_ROW 411 size 1056 best 1025 visits 8551660 dual 372018
+DONE_ROW 412 size 1056 best 1025 visits 8551661 dual 372018
+DONE_ROW 413 size 1056 best 1025 visits 8551662 dual 372018
+DONE_ROW 414 size 1056 best 1025 visits 8551663 dual 372018
+DONE_ROW 415 size 1055 best 1025 visits 8551664 dual 372018
+DONE_ROW 416 size 1055 best 1025 visits 8551665 dual 372018
+DONE_ROW 417 size 1055 best 1025 visits 8551666 dual 372018
+DONE_ROW 418 size 1054 best 1025 visits 8551667 dual 372018
+DONE_ROW 419 size 1054 best 1025 visits 8551668 dual 372018
+DONE_ROW 420 size 1053 best 1025 visits 8551669 dual 372018
+DONE_ROW 421 size 1053 best 1025 visits 8551670 dual 372018
+DONE_ROW 422 size 1053 best 1025 visits 8551671 dual 372018
+DONE_ROW 423 size 1053 best 1025 visits 8551672 dual 372018
+DONE_ROW 424 size 1053 best 1025 visits 8551673 dual 372018
+DONE_ROW 425 size 1052 best 1025 visits 8551674 dual 372018
+DONE_ROW 426 size 1052 best 1025 visits 8551675 dual 372018
+DONE_ROW 427 size 1052 best 1025 visits 8551676 dual 372018
+DONE_ROW 428 size 1051 best 1025 visits 8551677 dual 372018
+DONE_ROW 429 size 1051 best 1025 visits 8551678 dual 372018
+DONE_ROW 430 size 1050 best 1025 visits 8551679 dual 372018
+DONE_ROW 431 size 1050 best 1025 visits 8551680 dual 372018
+DONE_ROW 432 size 1050 best 1025 visits 8551681 dual 372018
+DONE_ROW 433 size 1049 best 1025 visits 8551682 dual 372018
+DONE_ROW 434 size 1049 best 1025 visits 8551683 dual 372018
+DONE_ROW 435 size 1049 best 1025 visits 8551684 dual 372018
+DONE_ROW 436 size 1049 best 1025 visits 8551685 dual 372018
+DONE_ROW 437 size 1049 best 1025 visits 8551686 dual 372018
+DONE_ROW 438 size 1049 best 1025 visits 8551687 dual 372018
+DONE_ROW 439 size 1048 best 1025 visits 8551688 dual 372018
+DONE_ROW 440 size 1048 best 1025 visits 8551689 dual 372018
+DONE_ROW 441 size 1048 best 1025 visits 8551690 dual 372018
+DONE_ROW 442 size 1048 best 1025 visits 8551691 dual 372018
+DONE_ROW 443 size 1048 best 1025 visits 8551692 dual 372018
+DONE_ROW 444 size 1048 best 1025 visits 8551693 dual 372018
+DONE_ROW 445 size 1047 best 1025 visits 8551694 dual 372018
+DONE_ROW 446 size 1047 best 1025 visits 8551695 dual 372018
+DONE_ROW 447 size 1047 best 1025 visits 8551696 dual 372018
+DONE_ROW 448 size 1046 best 1025 visits 8551697 dual 372018
+DONE_ROW 449 size 1046 best 1025 visits 8551698 dual 372018
+DONE_ROW 450 size 1046 best 1025 visits 8551699 dual 372018
+DONE_ROW 451 size 1045 best 1025 visits 8551700 dual 372018
+DONE_ROW 452 size 1044 best 1025 visits 8551701 dual 372018
+DONE_ROW 453 size 1044 best 1025 visits 8551702 dual 372018
+DONE_ROW 454 size 1044 best 1025 visits 8551703 dual 372018
+DONE_ROW 455 size 1043 best 1025 visits 8551704 dual 372018
+DONE_ROW 456 size 1043 best 1025 visits 8551705 dual 372018
+DONE_ROW 457 size 1043 best 1025 visits 8551706 dual 372018
+DONE_ROW 458 size 1042 best 1025 visits 8551707 dual 372018
+DONE_ROW 459 size 1042 best 1025 visits 8551708 dual 372018
+DONE_ROW 460 size 1042 best 1025 visits 8551709 dual 372018
+DONE_ROW 461 size 1042 best 1025 visits 8551710 dual 372018
+DONE_ROW 462 size 1042 best 1025 visits 8551711 dual 372018
+DONE_ROW 463 size 1042 best 1025 visits 8551712 dual 372018
+DONE_ROW 464 size 1042 best 1025 visits 8551713 dual 372018
+DONE_ROW 465 size 1042 best 1025 visits 8551714 dual 372018
+DONE_ROW 466 size 1041 best 1025 visits 8551715 dual 372018
+DONE_ROW 467 size 1041 best 1025 visits 8551716 dual 372018
+DONE_ROW 468 size 1040 best 1025 visits 8551717 dual 372018
+DONE_ROW 469 size 1040 best 1025 visits 8551718 dual 372018
+DONE_ROW 470 size 1039 best 1025 visits 8551719 dual 372018
+DONE_ROW 471 size 1039 best 1025 visits 8551720 dual 372018
+DONE_ROW 472 size 1038 best 1025 visits 8551721 dual 372018
+DONE_ROW 473 size 1038 best 1025 visits 8551722 dual 372018
+DONE_ROW 474 size 1037 best 1025 visits 8551723 dual 372018
+DONE_ROW 475 size 1037 best 1025 visits 8551724 dual 372018
+DONE_ROW 476 size 1036 best 1025 visits 8551725 dual 372018
+DONE_ROW 477 size 1036 best 1025 visits 8551726 dual 372018
+DONE_ROW 478 size 1036 best 1025 visits 8551727 dual 372018
+DONE_ROW 479 size 1035 best 1025 visits 8551728 dual 372018
+DONE_ROW 480 size 1035 best 1025 visits 8551729 dual 372018
+DONE_ROW 481 size 1034 best 1025 visits 8551730 dual 372018
+DONE_ROW 482 size 1034 best 1025 visits 8551731 dual 372018
+DONE_ROW 483 size 1034 best 1025 visits 8551732 dual 372018
+DONE_ROW 484 size 1034 best 1025 visits 8551733 dual 372018
+DONE_ROW 485 size 1033 best 1025 visits 8551734 dual 372018
+DONE_ROW 486 size 1033 best 1025 visits 8551735 dual 372018
+DONE_ROW 487 size 1033 best 1025 visits 8551736 dual 372018
+DONE_ROW 488 size 1033 best 1025 visits 8551737 dual 372018
+DONE_ROW 489 size 1033 best 1025 visits 8551738 dual 372018
+DONE_ROW 490 size 1032 best 1025 visits 8551739 dual 372018
+DONE_ROW 491 size 1032 best 1025 visits 8551740 dual 372018
+DONE_ROW 492 size 1032 best 1025 visits 8551741 dual 372018
+DONE_ROW 493 size 1032 best 1025 visits 8551742 dual 372018
+DONE_ROW 494 size 1031 best 1025 visits 8551743 dual 372018
+DONE_ROW 495 size 1031 best 1025 visits 8551744 dual 372018
+DONE_ROW 496 size 1031 best 1025 visits 8551745 dual 372018
+DONE_ROW 497 size 1030 best 1025 visits 8551746 dual 372018
+DONE_ROW 498 size 1030 best 1025 visits 8551747 dual 372018
+DONE_ROW 499 size 1030 best 1025 visits 8551748 dual 372018
+DONE_ROW 500 size 1029 best 1025 visits 8551749 dual 372018
+DONE_ROW 501 size 1029 best 1025 visits 8551750 dual 372018
+DONE_ROW 502 size 1029 best 1025 visits 8551751 dual 372018
+DONE_ROW 503 size 1029 best 1025 visits 8551752 dual 372018
+DONE_ROW 504 size 1028 best 1025 visits 8551753 dual 372018
+DONE_ROW 505 size 1028 best 1025 visits 8551754 dual 372018
+DONE_ROW 506 size 1028 best 1025 visits 8551755 dual 372018
+DONE_ROW 507 size 1028 best 1025 visits 8551756 dual 372018
+DONE_ROW 508 size 1027 best 1025 visits 8551757 dual 372018
+DONE_ROW 509 size 1026 best 1025 visits 8551758 dual 372018
+DONE_ROW 510 size 1026 best 1025 visits 8551759 dual 372018
+DONE_ROW 511 size 1025 best 1025 visits 8551760 dual 372018
+DONE_ROW 512 size 1025 best 1025 visits 8551761 dual 372018
+DONE_ROW 513 size 1024 best 1025 visits 8551762 dual 372018
+DONE_ROW 514 size 1024 best 1025 visits 8551763 dual 372018
+DONE_ROW 515 size 1023 best 1025 visits 8551764 dual 372018
+DONE_ROW 516 size 1023 best 1025 visits 8551765 dual 372018
+DONE_ROW 517 size 1023 best 1025 visits 8551766 dual 372018
+DONE_ROW 518 size 1023 best 1025 visits 8551767 dual 372018
+DONE_ROW 519 size 1021 best 1025 visits 8551768 dual 372018
+DONE_ROW 520 size 1021 best 1025 visits 8551769 dual 372018
+DONE_ROW 521 size 1020 best 1025 visits 8551770 dual 372018
+DONE_ROW 522 size 1020 best 1025 visits 8551771 dual 372018
+DONE_ROW 523 size 1020 best 1025 visits 8551772 dual 372018
+DONE_ROW 524 size 1019 best 1025 visits 8551773 dual 372018
+DONE_ROW 525 size 1019 best 1025 visits 8551774 dual 372018
+DONE_ROW 526 size 1018 best 1025 visits 8551775 dual 372018
+DONE_ROW 527 size 1017 best 1025 visits 8551776 dual 372018
+DONE_ROW 528 size 1017 best 1025 visits 8551777 dual 372018
+DONE_ROW 529 size 1016 best 1025 visits 8551778 dual 372018
+DONE_ROW 530 size 1016 best 1025 visits 8551779 dual 372018
+DONE_ROW 531 size 1016 best 1025 visits 8551780 dual 372018
+DONE_ROW 532 size 1016 best 1025 visits 8551781 dual 372018
+DONE_ROW 533 size 1016 best 1025 visits 8551782 dual 372018
+done best 1025 visits 8551782 pruned 332803 dual 372018 packed 6821199

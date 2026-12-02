@@ -1,0 +1,3 @@
+'GapTwenty.mandatory_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapTwenty.early_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapTwenty.actual_prime_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

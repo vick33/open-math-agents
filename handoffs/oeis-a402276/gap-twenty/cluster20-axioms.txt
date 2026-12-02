@@ -1,0 +1,2 @@
+'Cluster20.data_check' does not depend on any axioms
+'Cluster20.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
