@@ -1,0 +1,2 @@
+'DigitTableaux.transition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DigitTableaux.wall_snoc' depends on axioms: [propext, Classical.choice, Quot.sound]
