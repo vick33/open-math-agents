@@ -1,0 +1,3 @@
+'OMA.FiniteFibres.card_small_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FiniteFibres.card_small_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.FiniteFibres.card_small_pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]

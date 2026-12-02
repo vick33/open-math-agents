@@ -1,0 +1,1 @@
+'OMA.SquarefulSum.GaussianAt15.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
