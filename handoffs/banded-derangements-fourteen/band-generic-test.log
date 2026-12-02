@@ -1,0 +1,20 @@
+W 2 missing None field roots [50, 27] all 4 cyclic modes
+W 3 missing None field roots [78, 30, 20] all 8 cyclic modes
+W 3 missing 1 field roots [229, 155, 190] all 8 cyclic modes
+W 3 missing 2 field roots [59, 240, 203] all 8 cyclic modes
+W 4 missing None field roots [223, 215, 152, 114] all 16 cyclic modes
+W 4 missing 1 field roots [76, 163, 233, 139] all 16 cyclic modes
+W 4 missing 2 field roots [116, 68, 55, 183] all 16 cyclic modes
+W 4 missing 3 field roots [247, 230, 2, 19] all 16 cyclic modes
+W 5 missing None field roots [55, 62, 141, 129, 188] all 32 cyclic modes
+W 5 missing 1 field roots [5, 78, 16, 175, 231] all 32 cyclic modes
+W 5 missing 2 field roots [67, 185, 88, 38, 254] all 32 cyclic modes
+W 5 missing 3 field roots [103, 55, 200, 180, 171] all 32 cyclic modes
+W 5 missing 4 field roots [18, 247, 114, 42, 189] all 32 cyclic modes
+W 6 missing None field roots [19, 245, 78, 243, 51, 90] all 64 cyclic modes
+W 6 missing 1 field roots [239, 84, 222, 191, 255, 85] all 64 cyclic modes
+W 6 missing 2 field roots [27, 92, 200, 202, 100, 198] all 64 cyclic modes
+W 6 missing 3 field roots [239, 189, 215, 49, 225, 81] all 64 cyclic modes
+W 6 missing 4 field roots [73, 65, 108, 248, 33, 197] all 64 cyclic modes
+W 6 missing 5 field roots [8, 55, 135, 119, 192, 15] all 64 cyclic modes
+19 cyclic full-rank witnesses and 69 open full-rank witnesses verified

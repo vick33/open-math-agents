@@ -1,0 +1,89 @@
+{
+  "series": {
+    "terms": 40133120,
+    "ascii_sha256": "720daaaaeb0683bd46528ad6b058b0057fb89c58d35ee44d78bc1935d7284256",
+    "chunks": [
+      {
+        "file": "k14-series-00.u16",
+        "terms": 4194304,
+        "sha256": "ab11505cd96e80c01c3070dafdfac0f86524c9d3879c15ac025ee377fbad6aba"
+      },
+      {
+        "file": "k14-series-01.u16",
+        "terms": 4194304,
+        "sha256": "bd51ac05449c595df1a7621de5e43ee7c9aed78cb746d3f3596175297d85a69d"
+      },
+      {
+        "file": "k14-series-02.u16",
+        "terms": 4194304,
+        "sha256": "d01e0cd7a5358c0b1d63e531c960004f9412517cbf454b027b44a5000a050ffd"
+      },
+      {
+        "file": "k14-series-03.u16",
+        "terms": 4194304,
+        "sha256": "670103179a637454cc933b498f38418dc3c62445a283ef43769b9918fa97041a"
+      },
+      {
+        "file": "k14-series-04.u16",
+        "terms": 4194304,
+        "sha256": "e37cfb5ace15776a79167a9bde4974596670018f5dbb4f5613d5316848bf713a"
+      },
+      {
+        "file": "k14-series-05.u16",
+        "terms": 4194304,
+        "sha256": "9614e81a3b47978232c0412546b571f8f8cd27b4bbc5391fa7e53184d4672033"
+      },
+      {
+        "file": "k14-series-06.u16",
+        "terms": 4194304,
+        "sha256": "feda4c9d1840f005f7407b9abeb5d2f85c0534e9f7af4a5b16dee8d634013afa"
+      },
+      {
+        "file": "k14-series-07.u16",
+        "terms": 4194304,
+        "sha256": "6e3c347dbc220fc278c011fff6bf1d1dfc0cf138b673ca1739fd91ec49b3d523"
+      },
+      {
+        "file": "k14-series-08.u16",
+        "terms": 4194304,
+        "sha256": "34e9eba937d06da6e5a9c1f7ec0cf6819b4fe927019498c270efe00be78c2b4a"
+      },
+      {
+        "file": "k14-series-09.u16",
+        "terms": 2384384,
+        "sha256": "13a1c254577cf3a0182ef5daaae70b6ad08dd4af44cc9523801729f0568cf571"
+      }
+    ]
+  },
+  "denominator": {
+    "terms": 20066493,
+    "ascii_sha256": "e03b9a444ec3718a951118cfbafc79c1886140313c1d8e0e32d3b86267450cbd",
+    "chunks": [
+      {
+        "file": "k14-denominator-00.u16",
+        "terms": 4194304,
+        "sha256": "13394ef0f6ca8d143b98641546f5d8aec2eee18d39592b64eb79ae3bb199e194"
+      },
+      {
+        "file": "k14-denominator-01.u16",
+        "terms": 4194304,
+        "sha256": "86d698c808dea4edc7a8cf14ef1d2b21a1f784dde535e5298da0dccababd070c"
+      },
+      {
+        "file": "k14-denominator-02.u16",
+        "terms": 4194304,
+        "sha256": "17fa9ae67dd78889be50e81d5c8d3608a82f929790e2367d60339b19f659a9ed"
+      },
+      {
+        "file": "k14-denominator-03.u16",
+        "terms": 4194304,
+        "sha256": "c1158151d916027261cec2f8ec72e5610ccac26565014072765a4a898fde6434"
+      },
+      {
+        "file": "k14-denominator-04.u16",
+        "terms": 3289277,
+        "sha256": "e2d54ead272760d4d60f84d29f2d23885a8fd9bdf67a275de626723f518614d8"
+      }
+    ]
+  }
+}
