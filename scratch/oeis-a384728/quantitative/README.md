@@ -1,0 +1,13 @@
+# A384728, uniform strict loss for every root length at least 658
+
+For the length-2n prefix of 00110011…, let a(n) be its number of distinct shuffle-square roots. The original paper and the OEIS catalogue ask whether this prefix maximizes the number of roots infinitely often. PR #183550 gives a single-file kernel disproof. This research supplement formally establishes an explicit uniform range. For every n ≥ 658 there is a binary word of length 2n with strictly more roots than the prefix.
+
+The exact exported theorem is `OMA.ShuffleHorizon.HK19H64.residual658`. Its audit lists propext, Classical.choice and Quot.sound. The weaker q=19 rank-based bound n≥2268 and the 64/65-window bound n≥982 also have complete kernels and separate receipts.
+
+The lower bound restricts the bounded alternating FIFO recognizer to 30,661 states. Omitting edges and retaining a subset of a successor state's queues can only reduce the language. Integer weights prove a subeigenvalue 1.66 and give the initial state weight 1903. A finite path count for times 64 and 65 gives a uniform weight comparison at every state. At least one of the two consecutive alternating words has zero roots by parity, so the positive term gives a legal single competitor after padding with paired zeros.
+
+For the periodic prefix, the previously certified 28-letter norm is at most 1023. A tail of 2r letters sends a queue of length d to the empty queue using an emission of length j only if d+2j=2r. There are at most 2^j emissions, and at most 2^d input queues, giving terminal squared norm at most 4^r. This improves the upper estimate to 1023^floor(n/14)·2^(n mod 14). Fourteen explicit integer inequalities and an induction advancing 14 root letters yield the uniform separation.
+
+Unpack the source archive with tar. Run replay.py with the project's pinned Lean 4.33.1 and LEAN_PATH pointing at its canonical public OMAStatements.S_oeis_a384728 and Mathlib dependencies. The script constructs all local proof modules from source. Use --jobs 1 for a low-concurrency replay. The full import graph is included. The independent single-file disproof source under the module name ShuffleCompactTyped2 is included unchanged.
+
+The official checker receipts in this supplement correspond to the same-PR 428,518-byte compact disproof at commit 1ad8042b30cb5b206d5d6fb1a6aac900d6c96bff. The explicit threshold is separately kernel-checked mathematical research. Credit goes to vick33's collaborating Codex workers, ordinarybob for the initial concatenation/padding argument, and Sudharsan Rajendiran for the formal statement. Read the upstream statement, PR, and its individual source credits for authorship of the original conjecture and implementation.
