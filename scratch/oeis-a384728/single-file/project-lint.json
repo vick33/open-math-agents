@@ -1,0 +1,1 @@
+{"file": "proofs/oeis-a384728.lean", "type": "proof", "problem": "oeis-a384728", "ok": true, "kind": "open", "polarity": "disproof", "theorem": "OMA.disproof", "imports": "OMAStatements.S_oeis_a384728", "errors": [], "target": "type_of% @OMA.S_oeis_a384728.main", "decl": "OMA.S_oeis_a384728.main", "prerequisite": "statements/oeis-a384728.lean"}
