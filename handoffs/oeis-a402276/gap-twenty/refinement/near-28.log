@@ -1,0 +1,42 @@
+wheel 2 max 3626 span 18878
+visits 100000 pruned 9289 dual 2437 packed 33044 forced 48684 best 1017
+visits 200000 pruned 18728 dual 3701 packed 55681 forced 109313 best 1017
+visits 300000 pruned 27509 dual 5047 packed 75191 forced 173798 best 1017
+visits 400000 pruned 33476 dual 8446 packed 116648 forced 215823 best 1017
+visits 500000 pruned 35407 dual 16792 packed 184390 forced 228160 best 1017
+visits 600000 pruned 36481 dual 25430 packed 255796 forced 236399 best 1017
+visits 700000 pruned 38519 dual 32731 packed 321088 forced 251438 best 1017
+visits 800000 pruned 43559 dual 37312 packed 367378 forced 288097 best 1017
+visits 900000 pruned 50336 dual 40778 packed 405506 forced 333012 best 1017
+visits 1000000 pruned 52458 dual 48358 packed 469037 forced 349624 best 1017
+visits 1100000 pruned 57265 dual 53457 packed 516067 forced 384740 best 1017
+visits 1200000 pruned 61959 dual 59172 packed 563914 forced 418275 best 1017
+visits 1300000 pruned 63841 dual 67458 packed 629006 forced 432649 best 1017
+visits 1400000 pruned 70457 dual 71298 packed 665491 forced 479360 best 1017
+visits 1500000 pruned 72639 dual 79055 packed 728525 forced 496540 best 1017
+visits 1600000 pruned 72645 dual 87459 packed 807038 forced 498904 best 1017
+visits 1700000 pruned 72687 dual 97143 packed 883685 forced 501148 best 1017
+visits 1800000 pruned 72736 dual 105965 packed 959360 forced 505021 best 1017
+visits 1900000 pruned 73326 dual 115630 packed 1031363 forced 511048 best 1017
+visits 2000000 pruned 76206 dual 121696 packed 1089201 forced 534888 best 1017
+visits 2100000 pruned 80197 dual 126690 packed 1136681 forced 569822 best 1017
+visits 2200000 pruned 86316 dual 130463 packed 1172395 forced 617180 best 1017
+visits 2300000 pruned 91735 dual 135165 packed 1214239 forced 657623 best 1017
+visits 2400000 pruned 100616 dual 136788 packed 1233245 forced 722614 best 1017
+visits 2500000 pruned 108114 dual 139824 packed 1260422 forced 779046 best 1017
+visits 2600000 pruned 113522 dual 145229 packed 1304838 forced 816461 best 1017
+visits 2700000 pruned 121257 dual 147663 packed 1330938 forced 874439 best 1017
+visits 2800000 pruned 128125 dual 150502 packed 1361487 forced 928657 best 1017
+visits 2900000 pruned 136627 dual 151690 packed 1376807 forced 999269 best 1017
+visits 3000000 pruned 141689 dual 156472 packed 1423664 forced 1035613 best 1017
+visits 3100000 pruned 149775 dual 158344 packed 1446741 forced 1097755 best 1017
+visits 3200000 pruned 156585 dual 161168 packed 1477796 forced 1151420 best 1017
+visits 3300000 pruned 163671 dual 164280 packed 1509285 forced 1203744 best 1017
+visits 3400000 pruned 170896 dual 166712 packed 1538124 forced 1259137 best 1017
+visits 3500000 pruned 177376 dual 170077 packed 1568767 forced 1312034 best 1017
+visits 3600000 pruned 183960 dual 172673 packed 1593971 forced 1371765 best 1017
+visits 3700000 pruned 190704 dual 175405 packed 1621944 forced 1427854 best 1017
+visits 3800000 pruned 198696 dual 177917 packed 1651659 forced 1481364 best 1017
+visits 3900000 pruned 207132 dual 179823 packed 1672832 forced 1543952 best 1017
+DONE_ROW 0 size 1368 best 1017 visits 3984712 dual 181321
+done best 1017 visits 3984712 pruned 213802 dual 181321 packed 1694358 budget_options 621321792 used 340389 overlap_cuts 29323 overlap_options 311805145
