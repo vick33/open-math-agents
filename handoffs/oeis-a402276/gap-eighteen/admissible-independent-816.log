@@ -1,0 +1,15 @@
+roots 413 threshold 816 pre-sieved through 37 subproblems 1306
+done 100/1306 nodes 1239
+done 200/1306 nodes 1891
+done 300/1306 nodes 2598
+done 400/1306 nodes 2840
+done 500/1306 nodes 3037
+done 600/1306 nodes 3204
+done 700/1306 nodes 3349
+done 800/1306 nodes 3479
+done 900/1306 nodes 3579
+done 1000/1306 nodes 3679
+done 1100/1306 nodes 3779
+done 1200/1306 nodes 3879
+done 1300/1306 nodes 3979
+complete 1306 positive 0 nodes 53951519 weighted exclusions 33418470 forced reductions 5205494

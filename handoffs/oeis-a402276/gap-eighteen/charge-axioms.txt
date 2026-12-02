@@ -1,0 +1,3 @@
+'AdmissibleClusterCharge.one_option' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdmissibleClusterCharge.dual_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdmissibleClusterCharge.ceiling_charge' depends on axioms: [propext, Quot.sound]

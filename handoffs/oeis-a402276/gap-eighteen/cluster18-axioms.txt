@@ -1,0 +1,2 @@
+'Cluster18.data_check' does not depend on any axioms
+'Cluster18.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]

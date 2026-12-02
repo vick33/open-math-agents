@@ -1,0 +1,19 @@
+796 common + 29 optional = 825 total positions
+9 obstructing primes, 5760 choices
+p 127 omit one of 3518,5550 1896,2150,4436
+p 173 omit one of 30,1068 4358,5742 3690,6458 2150,4572 5000,5346
+p 179 omit one of 3812 1722
+p 191 omit one of 3702 5306
+p 197 omit one of 2372 638 5412 5052
+p 199 omit one of 1808 968,5346
+p 211 omit one of 1068,1490 6402
+p 223 omit one of 6536 3698 4368
+p 227 omit one of 4572 1490 1722
+costs [(10, 336), (11, 1824), (12, 2400), (13, 1056), (14, 144)] minimum closures 264
+256 canonical shapes, 512 oriented shapes, span 6908 for all
+varying local factors 381 primes; distinct singular-series values 256
+maximum sorted shape 236 omitted [30, 1068, 1490, 1722, 1808, 2372, 3518, 3702, 4368, 5550]
+normalized mass among reflection classes 0.0108305267975
+minimum sorted shape 19 omitted [1808, 1896, 2150, 3812, 4436, 4572, 5306, 5412, 6402, 6536]
+normalized mass among reflection classes 0.000592761862799
+ratio max/min 18.2712948946

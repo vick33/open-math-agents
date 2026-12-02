@@ -1,0 +1,6 @@
+Equality frontier row 414, size 815, forbidden by prime 29
+Equality frontier row 415, size 815, forbidden by prime 29
+Equality frontier row 416, size 815, forbidden by prime 29
+Equality frontier row 417, size 815, forbidden by prime 29
+Equality frontier row 418, size 815, forbidden by prime 29
+Unique remaining normalized host for equality: row 12; 1174 entries; sha256 3ca77a5ddeee55ddba8ec791c1b3b86a19a506f4da61ca974417e8dc27512326

@@ -1,0 +1,1 @@
+hosts 60000, obstructing-prime options 165270, forced-union and individual charge checks 108519, joint-charge tests 31753, independent exhaustive replays of positive prunes 4371
