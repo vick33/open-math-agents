@@ -1,0 +1,1 @@
+'OMA.SquarefulDivisor.divisor_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
