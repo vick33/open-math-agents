@@ -142,3 +142,7 @@ Two independent segmented sieves and opposite-direction digit checks counted **1
 ## Ordered counts of all digit labels
 
 For any radix the ordered-count variant has a sharp prime asymptotic, a growing initial block described by the Schur–Weyl law, and independent local Dyson and macroscopic chamber-meander limits. [Proof and finite checks](ordered-digit-counts.md)
+
+## Decimal wedges of arbitrary slope
+
+Every real logarithmic exponent above one half occurs for a decimal suffix rule. Every positive rational slope except one yields a transcendental exponent and prime counts by length with no polynomial recurrence. [Proof, process laws and independent census](decimal-wedges.md)
