@@ -1,0 +1,34 @@
+root_length,prefix_roots,challenger_roots,evidence
+16,204,231,Lean kernel exact counts
+17,304,333,Lean kernel exact counts
+18,450,572,Lean kernel exact counts
+19,674,848,Lean kernel exact counts
+20,1016,1428,Lean kernel exact counts
+21,1519,2176,Lean kernel exact counts
+22,2267,3606,Lean kernel exact counts
+23,3408,5612,Lean kernel exact counts
+24,5138,9221,Lean kernel exact counts
+25,7718,14554,Lean kernel exact counts
+26,11574,23843,Lean kernel exact counts
+27,17431,37983,Lean kernel exact counts
+28,26325,62191,Lean kernel exact counts
+29,39653,99771,Lean kernel exact counts
+30,59637,163310,two independent exact decision-diagram counts
+31,89962,263687,two independent exact decision-diagram counts
+32,136038,431249,two independent exact decision-diagram counts
+33,205288,700873,two independent exact decision-diagram counts
+34,309398,1144646,two independent exact decision-diagram counts
+35,467365,1872648,two independent exact decision-diagram counts
+36,707419,3053233,two independent exact decision-diagram counts
+37,1069043,5027488,two independent exact decision-diagram counts
+38,1613776,8183012,two independent exact decision-diagram counts
+39,2440562,13556303,two independent exact decision-diagram counts
+40,3697006,22029578,two independent exact decision-diagram counts
+41,5593116,36698546,two independent exact decision-diagram counts
+42,8454010,59549528,two independent exact decision-diagram counts
+43,12797766,99702669,two independent exact decision-diagram counts
+44,19398770,161569696,two independent exact decision-diagram counts
+45,29374186,271747952,two independent exact decision-diagram counts
+46,44446508,439840314,two independent exact decision-diagram counts
+47,67337420,742849738,two independent exact decision-diagram counts
+48,102124830,1201026295,two independent exact decision-diagram counts
