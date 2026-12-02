@@ -1,0 +1,13 @@
+'OMA.PrimeClusterAttainment.uniform_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.maximum_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.cluster_iff_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.saturated_shape_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.maximal_shape_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.hardy_littlewood_cluster_attainment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.PrimeClusterAttainment.realization_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.eventual_prime_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.forbid_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.mixed_patterns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.PrimeClusterAttainment.every_shape_realized' depends on axioms: [propext, Classical.choice, Quot.sound]

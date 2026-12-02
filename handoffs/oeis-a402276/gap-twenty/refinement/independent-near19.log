@@ -1,0 +1,8 @@
+graph 1 92 416 distance [(0, 1), (1, 10), (2, 32), (3, 36), (4, 13)]
+graph 2 1707 33069 distance [(0, 1), (1, 46), (2, 222), (3, 527), (4, 627), (5, 230), (6, 50), (7, 4)]
+radius 5 card 595 minimum common points 1012
+radius 9 card 3739 minimum common points 1008
+radius 13 card 8061 minimum common points 1004
+radius 16 card 9561 minimum common points 1001
+radius 19 card 10061 minimum common points 998
+direct cardinality, gap, all-prime and wheel-stability checks: 10061

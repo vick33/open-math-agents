@@ -1,0 +1,21 @@
+wheel 2 max 3626 span 18878
+visits 100000 pruned 9334 dual 2015 packed 27660 forced 54714 best 1016
+visits 200000 pruned 19075 dual 3154 packed 48197 forced 118014 best 1016
+visits 300000 pruned 27738 dual 4305 packed 66094 forced 184075 best 1016
+visits 400000 pruned 37450 dual 5431 packed 84163 forced 249218 best 1016
+visits 500000 pruned 45125 dual 7333 packed 109525 forced 308141 best 1016
+visits 600000 pruned 55023 dual 9386 packed 142039 forced 358634 best 1016
+visits 700000 pruned 59099 dual 14337 packed 196101 forced 385503 best 1016
+visits 800000 pruned 62895 dual 20368 packed 255196 forced 404789 best 1016
+visits 900000 pruned 66079 dual 25728 packed 321941 forced 421264 best 1016
+visits 1000000 pruned 73286 dual 29151 packed 367210 forced 458758 best 1016
+visits 1100000 pruned 80028 dual 31781 packed 412182 forced 498725 best 1016
+visits 1200000 pruned 89234 dual 33811 packed 445180 forced 549364 best 1016
+visits 1300000 pruned 94803 dual 37441 packed 487678 forced 585790 best 1016
+visits 1400000 pruned 102839 dual 39652 packed 517331 forced 640388 best 1016
+visits 1500000 pruned 111503 dual 41633 packed 543308 forced 698638 best 1016
+visits 1600000 pruned 120213 dual 43080 packed 564376 forced 761626 best 1016
+visits 1700000 pruned 129358 dual 43980 packed 579625 forced 829604 best 1016
+visits 1800000 pruned 138838 dual 44799 packed 592761 forced 899587 best 1016
+DONE_ROW 0 size 1296 best 1016 visits 1816842 dual 44861
+done best 1016 visits 1816842 pruned 140321 dual 44861 packed 593845 budget_options 164639597 used 112308 overlap_cuts 27178 overlap_options 170726888

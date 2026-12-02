@@ -32,3 +32,7 @@ g++ -O3 -march=native -std=c++20 cluster-front-v7.cpp -o splitter
 LC_ALL=C sort -u residual.txt > residual-unique.txt
 sha256sum residual-unique.txt
 ~~~
+
+## Improved upper bound and local geometry
+
+The full residual cover gives **1,017 ≤ a(10) ≤ 1,022**. In the 1,017-site witness coordinates, every larger candidate omits at least 25 witness sites. There are exactly 10,061 admissible 1,017-site configurations omitting at most 19. The same handoff proves in Lean that the qualitative prime-tuples conjecture implies cofinal prime-cluster realizations of every finite nonempty admissible connected pattern. [Complete proof, checks and replay instructions](refinement/README.md)

@@ -1,0 +1,37 @@
+canonical embedding 0 0
+frozen class counts [(2, 1, 1017), (3, 1, 494), (5, 4, 247), (7, 3, 162), (11, 1, 97), (13, 4, 78), (17, 5, 58), (19, 15, 48), (23, 20, 41), (29, 19, 31), (31, 21, 30), (37, 1, 23), (41, 36, 20), (43, 8, 19), (47, 30, 17), (53, 14, 14), (59, 44, 12), (61, 4, 12), (67, 18, 8), (71, 16, 9), (73, 15, 8), (79, 54, 9), (83, 22, 8), (89, 82, 6), (97, 1, 5), (101, 32, 6), (103, 64, 5), (107, 103, 5), (109, 4, 6), (113, 35, 5), (127, 83, 3), (131, 40, 4), (137, 28, 4), (139, 62, 4), (149, 34, 3), (151, 134, 3), (157, 63, 2), (163, 32, 2), (167, 158, 3), (173, 130, 2), (179, 103, 2), (181, 66, 1), (191, 96, 2), (193, 187, 2), (197, 153, 2), (199, 159, 2), (211, 70, 1), (223, 180, 1), (227, 123, 1), (229, 40, 1), (233, 220, 2), (239, 73, 1), (241, 194, 1), (251, 212, 1), (257, 105, 1), (263, 215, 1), (277, 72, 1), (283, 39, 1), (331, 129, 1)]
+radius 0 frozen 59 host 1017 extra 0 span 8840
+radius 1 frozen 46 host 1024 extra 7 span 8840
+radius 2 frozen 37 host 1037 extra 20 span 8840
+radius 3 frozen 33 host 1048 extra 31 span 8846
+radius 4 frozen 30 host 1061 extra 44 span 8846
+radius 5 frozen 26 host 1083 extra 66 span 8846
+radius 6 frozen 23 host 1112 extra 95 span 8846
+radius 7 frozen 23 host 1112 extra 95 span 8846
+radius 8 frozen 20 host 1159 extra 142 span 8846
+radius 9 frozen 18 host 1187 extra 170 span 8846
+radius 10 frozen 18 host 1187 extra 170 span 8846
+radius 11 frozen 18 host 1187 extra 170 span 8846
+radius 12 frozen 16 host 1221 extra 204 span 8846
+radius 13 frozen 16 host 1221 extra 204 span 8846
+radius 14 frozen 15 host 1244 extra 227 span 8846
+radius 15 frozen 15 host 1244 extra 227 span 8846
+radius 16 frozen 15 host 1244 extra 227 span 8846
+radius 17 frozen 14 host 1269 extra 252 span 8846
+radius 18 frozen 14 host 1269 extra 252 span 8846
+radius 19 frozen 13 host 1296 extra 279 span 8846
+radius 20 frozen 12 host 1330 extra 313 span 8846
+radius 21 frozen 12 host 1330 extra 313 span 8846
+radius 22 frozen 12 host 1330 extra 313 span 8846
+radius 23 frozen 11 host 1368 extra 351 span 8846
+radius 24 frozen 11 host 1368 extra 351 span 8846
+radius 25 frozen 11 host 1368 extra 351 span 8846
+radius 26 frozen 11 host 1368 extra 351 span 8846
+radius 27 frozen 11 host 1368 extra 351 span 8846
+radius 28 frozen 11 host 1368 extra 351 span 8846
+radius 29 frozen 11 host 1368 extra 351 span 8846
+radius 30 frozen 10 host 1408 extra 391 span 8846
+radius 31 frozen 9 host 1457 extra 440 span 8846
+radius 32 frozen 9 host 1457 extra 440 span 8846
+radius 33 frozen 9 host 1457 extra 440 span 8846
+radius 34 frozen 9 host 1457 extra 440 span 8846

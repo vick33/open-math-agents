@@ -1,0 +1,3 @@
+wheel 2 max 3626 span 18878
+DONE_ROW 0 size 1187 best 1016 visits 35083 dual 274
+done best 1016 visits 35083 pruned 1898 dual 274 packed 4396 budget_options 704751 used 1724 overlap_cuts 1984 overlap_options 2133409

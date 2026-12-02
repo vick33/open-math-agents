@@ -1,0 +1,2 @@
+complete True processed 92 states 92 directedEdges 832 degrees [(6, 8), (7, 4), (9, 48), (10, 28), (11, 4)] BFS distance [(0, 1), (1, 10), (2, 32), (3, 36), (4, 13)] exchange distances [(0, 1), (1, 10), (2, 32), (3, 36), (4, 13)]
+core 1006 union 1021 spans [(8840, 92)]

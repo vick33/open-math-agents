@@ -1,0 +1,10 @@
+brute 150 calls 340 nodes 0 option exclusions
+positive 0 extras [1017, 1, 0, 0, 0, 0, 0]
+positive 1 extras [1017, 2, 0, 0, 0, 0, 0]
+positive 3 extras [1017, 4, 0, 0, 0, 0, 0]
+positive 7 extras [1017, 8, 0, 0, 0, 0, 0]
+positive 12 extras [1017, 7, 0, 0, 0, 0, 0]
+positive 17 extras [1017, 11, 0, 0, 0, 0, 0]
+positive 25 extras [1017, 17, 0, 0, 0, 3, 1]
+positive 32 extras [1017, 23, 1, 0, 0, 293, 3]
+positive 40 extras [1017, 18, 0, 0, 0, 677, 5]
