@@ -1,0 +1,19 @@
+ShuffleOuterDefs 0 
+OuterPageDef 0 
+OuterShortDef 0 
+ShuffleFeasibleOuter 0 'OMA.ShuffleOuter.possible_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleOuterMask 0 'OMA.ShuffleOuter.accepts_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleOuterNarrow 0 'OMA.ShuffleOuter.narrow_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleOuterTree 0 'OMA.ShuffleOuter.test_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleOuterGlobal 0 'OMA.ShuffleOuter.max_of_pages' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleClassificationCore 0 'OMA.ShuffleSharp.maximizes_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleSharp.sharp_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleSharp.exact_small_of_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Outer15Theorem 0 'OMA.ShuffleSharp.max15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleSharp.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleFinalClassification 0 'OMA.ShuffleSharp.maximizes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleSharp.sharp_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleSharp.exact_small_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleSeparationRate 0 'OMA.ShuffleSeparationRate.exponential_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ShuffleSeparationRate.winning_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShuffleRatioEnvelope 0 'OMA.ShuffleSeparationRate.rational_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
