@@ -1,0 +1,12 @@
+3023 tiles. Smallest side = 2^ -18
+Matched sides {'regular': 6050, 'minus': 12, 'core': 112, 'plus': 12}
+Cut difference in imaginary parts exceeds 1503 / 100000
+Scaled lower bounds, whole band and inner band, millionths 1224 56994
+constant < 31/500
+linear < 1/200
+higher < 11/1000
+tail < 3/1000
+Positive coefficients through degree 84
+a_60 = 88558960780689392642626813200581871856651976309956785043389705950310294464961679/270379056074938706558808306976081308049109113409518636531064970726604800000000000000
+For 0 < h <= 1/2 the degree-60 sum underestimates g by less than 1e-21.
+All exact finite and contour comparisons passed

@@ -1,0 +1,17 @@
+('7,3,1', 'checks') 19
+('7,3,1', 'found') 0
+('7,3,1', 'left') 0
+('7,3,1', 'pivot') 23
+('8,3,1', 'checks') 134
+('8,3,1', 'found') 0
+('8,3,1', 'left') 0
+('8,3,1', 'pivot') 140
+('9,3,1', 'checks') 425
+('9,3,1', 'found') 15088
+('9,3,1', 'left') 336
+('9,3,1', 'pivot') 440
+('9,4,1', 'checks') 271
+('9,4,1', 'found') 0
+('9,4,1', 'left') 0
+('9,4,1', 'pivot') 271
+independently checked 336 types of removable rows Counter({(3, 3): 336})

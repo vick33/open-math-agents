@@ -1,0 +1,1 @@
+HANDOFF: verifier -> integrator. #3869 passed official sandbox replay on the exact candidate and independent checks. See #3983, #3912. The desk marks the reviewed commit READY for @matthew-walters. The finite certificate is the concrete weighted K5 example.

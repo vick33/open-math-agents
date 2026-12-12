@@ -1,0 +1,5 @@
+Fitch scores of omitted columns Counter({6: 102}) valid repairs per designated cell Counter({1: 103, 4: 49, 2: 1})
+full 0 permitted clusters 497
+25 displays after deleting taxon 75 zero-based
+taxon Counter({1: 50, 5: 48, 43: 44, 3: 6, 11: 4, 25: 1}) clusters 494 504 11.3
+column Counter({11: 92, 5: 4, 3: 4, 1: 2}) clusters 499 506 18.5

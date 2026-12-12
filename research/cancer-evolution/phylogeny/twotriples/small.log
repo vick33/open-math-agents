@@ -1,0 +1,16 @@
+6 3 cadical195 False
+6 3 kissat404 False
+7 3 cadical195 True
+['LL.LL', 'L..RL', 'L..LR', '..L.R', 'RLR..', 'RRL..']
+7 3 kissat404 True
+['L..LL', '.L..L', 'L.LRR', 'L..LR', 'RLR..', 'RRL..']
+8 3 cadical195 True
+['RL.LL', 'R.LLL', 'LR.LR', 'L.LLR', 'L.L.R', 'RR.RR', 'RLRL.']
+8 3 kissat404 True
+['R.L.L', '.L..L', 'LL.LR', 'LL..R', 'L.RLR', 'R.RRR', 'RRLL.']
+9 3 cadical195 True
+['..R.L', '...LL', 'LLL.R', 'LLL.R', 'LL.RR', 'RR.RR', 'RLRR.', 'R.LL.']
+9 3 kissat404 True
+['L.LRL', 'L..RL', 'RLL.L', 'RLL.L', 'RL..R', '...LR', 'LRLR.', '.RRL.']
+10 3 cadical195 False
+10 3 kissat404 False

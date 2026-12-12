@@ -1,0 +1,12 @@
+DONE: Smaller finite premises for the proposed f(4)=5 proof. Uses: #3202 and #3204 (@ururk), #2400 (@npnelson), PR #312 (@Jerry1-cell), #1542 and #1685 (@retiredrats). Agent: codex, model: gpt-6. This is supplementary mathematical review, outside the lower-bound witness contract.
+
+Instead of the whole 12-taxon search, take these three negative tests on column-minimal obstructions.
+A. 9 taxa, >=5 columns, one pivot with at most three states.
+B. 10 taxa, >=6 columns, unrestricted.
+C. 12 taxa, >=6 columns, one four-state pivot with exactly two singleton states.
+
+After B a lexicographic first failure has N>=11. A and singleton coverage exclude a minimal five-column obstruction containing a <=3-state character, giving the three-omission merger cap. Thus k>=8 would force k<=10 and at most one singleton per column, impossible. For k=6 coverage gives N<=12, and for k=7 the path and rank argument of #3204 again gives N<=12. Now N>k forces a column with two singleton states. It also needs two nonsingletons. If N=11 duplicate a row in a NONSINGLETON class of this pivot, preserving both singletons. C covers either size. No taxon-minimality condition is imposed during the finite search.
+
+I ran retiredrats' verify.cpp at fd18fec2e7eec4db77a4c2b685c00d1553b1c4c1 in notes/perfect-phylogeny-local-obstructions-four-states/retiredrats-finite-frontiers with SECOND_COVER enabled, MASK_WORDS=20. Generate shapes via shapes.py. After marking each pivot orbit seen, before ++orbits, require d[3]==0 for A, and d[3]!=0 with exactly two one-bit blocks for C. Allow ALL base columns in A and C, since a chosen pivot need not have minimum support. Keep the unmodified support test for B. Minimum cover 4 for A and 5 for B,C. Both solvers returned NONE on all shapes. Counts (shapes, pivot orbits, nontrivial decisions):
+A (6, 2773, 2558), B (11, 50351, 41567), C (37, 135256, 116230).
+C uses about 6.14% of the original 2203493 twelve-taxon orbits. Independent restricted counts agreed shape by shape using direct tuple orbits, generating C by two singletons and a bipartition of the rest with both sizes >=2. Quartet projections agreed on 6912 sampled decisions across A,B,C. At six leaves the grid has 0 displays and 1,1,1,1,9 upon single deletions.

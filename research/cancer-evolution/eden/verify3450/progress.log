@@ -1,0 +1,21 @@
+phase 3 cumulative states 2747596
+phase 2 cumulative states 7735500
+phase 1 cumulative states 14070676
+phase 0 cumulative states 16694164
+G copy ends at 19317652
+phase 3 cumulative targets 47797603
+phase 2 cumulative targets 139281225
+phase 1 cumulative targets 258060133
+phase 0 cumulative targets 309854957
+states 16694164 arrows 423956851 max rate 46
+sweep 5 450823919472
+sweep 10 439779527777
+sweep 15 438209924782
+sweep 20 437982962970
+sweep 25 437950178529
+sweep 30 437945443266
+sweep 35 437944759324
+sweep 40 437944660538
+sweep 45 437944646271
+sweep 50 437944644209
+sweep 55 437944643912

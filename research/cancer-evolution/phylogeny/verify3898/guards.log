@@ -1,0 +1,26 @@
+p 4 rows 27 possible cells 54 trees 122 substitutions 112 multiplicities [(1, 24), (3, 32), (5, 24), (11, 32)]
+p 5 rows 33 possible cells 66 trees 166 substitutions 140 multiplicities [(1, 28), (3, 36), (5, 28), (11, 48)]
+p 6 rows 39 possible cells 78 trees 210 substitutions 168 multiplicities [(1, 32), (3, 40), (5, 32), (11, 64)]
+p 7 rows 45 possible cells 90 trees 254 substitutions 196 multiplicities [(1, 36), (3, 44), (5, 36), (11, 80)]
+p 8 rows 51 possible cells 102 trees 298 substitutions 224 multiplicities [(1, 40), (3, 48), (5, 40), (11, 96)]
+p 9 rows 57 possible cells 114 trees 342 substitutions 252 multiplicities [(1, 44), (3, 52), (5, 44), (11, 112)]
+p 10 rows 63 possible cells 126 trees 386 substitutions 280 multiplicities [(1, 48), (3, 56), (5, 48), (11, 128)]
+p 11 rows 69 possible cells 138 trees 430 substitutions 308 multiplicities [(1, 52), (3, 60), (5, 52), (11, 144)]
+p 12 rows 75 possible cells 150 trees 474 substitutions 336 multiplicities [(1, 56), (3, 64), (5, 56), (11, 160)]
+p 13 rows 81 possible cells 162 
+p 14 rows 87 possible cells 174 
+p 15 rows 93 possible cells 186 
+p 16 rows 99 possible cells 198 
+p 17 rows 105 possible cells 210 trees 694 substitutions 476 multiplicities [(1, 76), (3, 84), (5, 76), (11, 240)]
+p 18 rows 111 possible cells 222 
+p 19 rows 117 possible cells 234 
+p 20 rows 123 possible cells 246 
+p 21 rows 129 possible cells 258 
+p 22 rows 135 possible cells 270 
+p 23 rows 141 possible cells 282 
+p 24 rows 147 possible cells 294 
+p 25 rows 153 possible cells 306 
+p 26 rows 159 possible cells 318 trees 1090 substitutions 728 multiplicities [(1, 112), (3, 120), (5, 112), (11, 384)]
+p 30 rows 183 possible cells 366 
+p 50 rows 303 possible cells 606 
+p 100 rows 603 possible cells 1206 

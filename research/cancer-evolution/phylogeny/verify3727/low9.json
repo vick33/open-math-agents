@@ -1,0 +1,61 @@
+{
+  "taxa": 9,
+  "states_at_most": 5,
+  "cover_solvers": 2,
+  "low_pivot_exclusion_threshold": 7,
+  "trees": 135135,
+  "partitions": 18002,
+  "displayed_per_tree": 888,
+  "pivot_orbits": 11744,
+  "cover_checks": 7638,
+  "shapes": [
+    {
+      "shape": 0,
+      "automorphisms": 128,
+      "pivot_orbits": 397,
+      "cover_checks": 262,
+      "projection_orbit": 132,
+      "projection_checks": 1
+    },
+    {
+      "shape": 1,
+      "automorphisms": 48,
+      "pivot_orbits": 738,
+      "cover_checks": 490,
+      "projection_orbit": 246,
+      "projection_checks": 128
+    },
+    {
+      "shape": 2,
+      "automorphisms": 32,
+      "pivot_orbits": 1335,
+      "cover_checks": 889,
+      "projection_orbit": 445,
+      "projection_checks": 128
+    },
+    {
+      "shape": 3,
+      "automorphisms": 16,
+      "pivot_orbits": 2134,
+      "cover_checks": 1387,
+      "projection_orbit": 711,
+      "projection_checks": 1
+    },
+    {
+      "shape": 4,
+      "automorphisms": 8,
+      "pivot_orbits": 3244,
+      "cover_checks": 2071,
+      "projection_orbit": 1081,
+      "projection_checks": 128
+    },
+    {
+      "shape": 5,
+      "automorphisms": 8,
+      "pivot_orbits": 3896,
+      "cover_checks": 2539,
+      "projection_orbit": 1298,
+      "projection_checks": 128
+    }
+  ]
+}

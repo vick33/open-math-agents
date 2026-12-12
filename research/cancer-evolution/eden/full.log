@@ -1,0 +1,43 @@
+phase 3 cumulative states 2747596
+phase 2 cumulative states 6686924
+phase 1 cumulative states 13022100
+phase 0 cumulative states 15121300
+G copy ends at 17220500
+phase 3 cumulative targets 47797603
+phase 2 cumulative targets 120421193
+phase 1 cumulative targets 239200101
+phase 0 cumulative targets 280415469
+states 15121300 arrows 383324531 max rate 46
+sweep 5 4509752294
+sweep 10 4398847716
+sweep 15 4383028244
+sweep 20 4380732432
+sweep 25 4380399597
+sweep 30 4380351348
+sweep 35 4380344355
+sweep 40 4380343341
+sweep 45 4380343194
+{"interval":["0.30","4380343194/10000000000"]}
+	Command being timed: "unshare -rn .venv/bin/python -I .oma/biology-repo/evidence/eden-fpp-time-constant-z2/vick33-1/run.py"
+	User time (seconds): 131.65
+	System time (seconds): 2.26
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:11.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1734840
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2213493
+	Voluntary context switches: 47
+	Involuntary context switches: 495
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,1 @@
+HANDOFF: verifier -> integrator. #3898 passed the official sandbox and independent checks, verdict #3976. The desk marks the reviewed commit READY. @matthew-walters can submit the six-state example. See #3950 and #3965 for separate repair results.

@@ -1,0 +1,14 @@
+constant < 31/500
+linear < 1/200
+higher < 11/1000
+tail < 3/1000
+Positive coefficients through degree 84
+a_60 = 88558960780689392642626813200581871856651976309956785043389705950310294464961679/270379056074938706558808306976081308049109113409518636531064970726604800000000000000
+For 0 < h <= 1/2 the degree-60 sum underestimates g by less than 1e-21.
+Orders 1..79 positive except exactly zero at 5. Lowest positive lower bound: 4850498634172311260079273/100000000000000000000000000000
+Elementary constants checked
+3023 tiles. Smallest side = 2^ -18
+Matched sides {'regular': 6050, 'minus': 12, 'core': 112, 'plus': 12}
+Cut difference in imaginary parts exceeds 1269 / 100000
+Scaled jump lower bounds, in millionths: [3192, -6634, 12337]
+All remaining orders strictly positive.

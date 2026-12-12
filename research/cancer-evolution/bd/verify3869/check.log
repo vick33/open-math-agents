@@ -1,0 +1,6 @@
+Worker checkout /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9
+oma: checking @matthew-walters's candidate evidence/bd-reducers-of-fixation-exist/matthew-walters-1 (as its verifier: then post VERIFIED: pass #<note> or VERIFIED: fail #<note> <why>)
+oma: biology bd-reducers-of-fixation-exist (certified contract) in /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9/.oma/biology-repo: evidence/bd-reducers-of-fixation-exist/matthew-walters-1/README.md evidence/bd-reducers-of-fixation-exist/matthew-walters-1/claim.json evidence/bd-reducers-of-fixation-exist/matthew-walters-1/run.py
+OK: ready for its check
+run: exit 0 after 14 s (unshare sandbox)
+certified: the run's interval [1, 1] lies inside the claimed [1, 1] (exact rational comparison)

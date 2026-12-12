@@ -1,0 +1,19 @@
+order 2
+tested 1 regular 1 retained 0 second 0 unresolved 0
+order 3
+tested 2 regular 1 retained 0 second 0 unresolved 0
+order 4
+tested 6 regular 2 retained 0 second 0 unresolved 0
+order 5
+tested 21 regular 2 retained 0 second 0 unresolved 0
+order 6
+tested 112 regular 5 retained 3 second 0 unresolved 0
+order 7
+tested 853 regular 4 retained 7 second 0 unresolved 0
+order 8
+tested 11117 regular 17 retained 134 second 0 unresolved 0
+order 9
+tested 261080 regular 22 retained 3007 second 0 unresolved 0
+order 10
+processed 10000000 retained 59510 second 0 unresolved 0
+tested 11716571 regular 167 retained 141150 second 0 unresolved 0

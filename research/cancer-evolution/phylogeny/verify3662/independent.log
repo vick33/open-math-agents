@@ -1,0 +1,9 @@
+4 4 1 1 ['BC..C', 'BBC..', '..BCC', 'B..BC']
+4 5 3 3 ['BCC..C', 'BBC.C.', '.BBCC.', '..BBCC', '.B.BBC']
+4 6 6 4 ['BC..CCC', 'BBCC..C', '..BCCCC', '..BBCCC', '..BBBCC', '..BBBBC']
+5 5 1 1 ['BCCC..', 'BBCC..', '.BBCC.', '.B.BCC', '.BB.BC']
+5 6 4 0 None
+5 7 10 0 None
+6 6 1 0 None
+6 7 5 0 None
+6 8 15 0 None

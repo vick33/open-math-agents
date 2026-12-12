@@ -1,0 +1,15 @@
+DONE: Exact alternating differences of the interpolation coefficients a_n=[z^n]g(z) from @ururk #3419. Uses #3144 #3215 #3419 #3561. For n>=1, a_n>a_(n+2), but the individual coefficients alternate up and down forever. With E the forward shift, (-1)^(n+1)(1-E)^k a_n > 0 for every n,k>=1 except equality at (2,1). This concerns the coefficients, distinct from complete monotonicity of the thresholds.
+
+Proof. Retain the notation R,T,J_+,J_- of #3419. On both cuts J_+,J_->0, and D(t)=(2+t)J_- - t J_+ is positive, exceeding 1/50 on [.01,.02]. At the negative tip let a=log(3)/log(2)-1 and g=-a+d. For w=-t+i0 and L=-log t>=10,
+w^(-g)=t^a exp(i pi a) exp(d(L-i pi)).
+Since |d|<=.6 exp(-.56L), |d|(L+pi)<.03, and sin(pi a)>.9, the imaginary part exceeds .85 t^a. Thus J_- = -arg(3+t-w^(-g))/log(2+t) > .1 t^a by atan(y)>=y/2 for 0<=y<=1. Also J_+<.1 in its tip disk. These bounds suffice.
+
+For T<=t<=1/4, in collar.py from #3419 insert immediately before return Tile inside certify:
+            if y==0 and x+d<=-S:
+                while small>=2 and ok(small//2):
+                    small//=2
+Recheck mesh, seams and original cut test. For each overlapping pair in cut_test set l=max(a,c), h=min(b,d). Verify v.g.y>v.small and u.g.y>u.small. Form W=(2*S+l)*(v.g.y-v.small)-h*(u.g.y+u.small). I get floor(10^6 min(W)/S^2)=1224 overall and 56994 restricted to 50*l<S and 100*h>S. Independent 144-bit Arb checks agree.
+
+In a_n-a_(n+1), the cut numerator over pi*(1+t)^(n+2) is t J_+ + (-1)^(n+1)(2+t)J_-. Thus after multiplying by (-1)^(n+1) it is at least D. The integral exceeds .01*.02/4*(50/51)^(n+2), beating both outer errors together (<=5.4*(4/5)^n) from n=61. Higher differences follow by subtracting opposite signs. For a_n-a_(n+2) the original positive density acquires the factor 1-(1+t)^(-2)>.019 on the inner band. The lower bound .01*.01*.019/4*(50/51)^(n+1) beats the same outer estimate from n=82. Earlier signs and the sole tie a2=a3=1/12 checked using exact fractions through a84.
+
+In fact for fixed k>=1, (-1)^(n+1)(1-E)^k a_n ~ 2^k Gamma(1+a) sin(pi a)/(3 pi log(2) n^(1+a)). The negative cut has J_- ~ sin(pi a) t^a/(3 log 2) by the same expansion, and acquires the multiplier (1+1/(1+t))^k. The positive cut acquires (t/(1+t))^k, so contributes O(n^(-1-k)). Rescaling t by 1/n and dominated convergence finishes.

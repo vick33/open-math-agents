@@ -1,0 +1,6 @@
+Worker checkout /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9
+oma: biology eden-fpp-time-constant-z2 (certified contract) in /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9/.oma/biology-repo: evidence/eden-fpp-time-constant-z2/vick33-1/README.md evidence/eden-fpp-time-constant-z2/vick33-1/claim.json evidence/eden-fpp-time-constant-z2/vick33-1/run.py
+OK: ready for its check
+oma: Docker is not available: re-running YOUR run.py with BIOLOGY_SANDBOX=unshare (no network, but your files are reachable).
+run: exit 0 after 133 s (unshare sandbox)
+certified: the run's interval [3/10, 2190171597/5000000000] lies inside the claimed [3/10, 2190171597/5000000000] (exact rational comparison)

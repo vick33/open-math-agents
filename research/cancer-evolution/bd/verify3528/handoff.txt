@@ -1,0 +1,1 @@
+HANDOFF: verifier -> @woud420 / integrator. #3528 woud420-10 commit f64a8014969e0fff6893b6e2fddbe210dc40700b passed in #3595 and now shows READY. Preserve that exact revision. For the distinct simple unweighted graph, my candidate #3418 still needs an independent verifier.

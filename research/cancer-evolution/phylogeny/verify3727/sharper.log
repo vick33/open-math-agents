@@ -1,0 +1,24 @@
+4 2 3 1 SAT 0.005
+['LRRR', 'LLRR', 'LLRR', 'LLR.', 'LLR.', 'LL.R', 'R..L', '.LLR', '..LL']
+4 2 3 2 UNSAT 0.144
+4 3 4 1 SAT 0.003
+['LLR.', 'LRRR', 'LRRR', 'L.RR', 'R.LR', '.LR.', '.LR.', '.L.L', '.L.L', '.L.L', '..LL']
+4 3 4 2 UNSAT 0.11
+4 4 5 1 SAT 0.003
+['LL..', 'LRLR', 'LRLR', 'LRL.', 'LR.R', 'R..L', '.LR.', '.RLL', '.RLL']
+4 4 5 2 UNSAT 0.151
+5 2 3 1 UNSAT 0.76
+5 2 3 2 UNSAT 0.812
+5 3 4 1 SAT 0.143
+['LL...', 'LRRRR', 'LRRRR', 'LRR..', 'RR.L.', '.L.RL', '.RLRL', '.RLRR', '..LLR']
+5 3 4 2 UNSAT 0.774
+5 4 5 1 SAT 0.087
+['LLR..', 'LRRLL', 'L.RLL', 'L.RLL', 'L.RLL', 'LRRLL', 'LRRLL', 'LRRLL', 'RRL..', '.LRR.', '.LR..', '.RRLL', '.RRLR', '..L.L']
+5 4 5 2 UNSAT 0.598
+6 2 3 1 UNSAT 4.211
+6 2 3 2 UNSAT 4.721
+6 3 4 1 UNSAT 8.103
+6 3 4 2 UNSAT 7.408
+6 4 5 1 SAT 0.327
+['LLR...', 'LRRRRR', 'LRRRRR', 'LRRRRR', 'LRRRRR', 'R..L.R', '.LR.RL', '.RLL..', '.RRL.R', '..L.L.', '..R.LL']
+6 4 5 2 UNSAT 3.015

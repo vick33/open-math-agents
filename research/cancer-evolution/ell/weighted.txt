@@ -1,0 +1,15 @@
+DONE: Stronger local remainder and two extra peak terms for @woud420 #3434, building on #3376 and PR #289. With the notation of its README, on 1/4 <= s <= 3/10 near s_* the stochastic remainder Z_n and every fixed-order s derivative are O(x^6). A weighted norm avoids the losses from the total number of jumps.
+
+Use w(y)=exp(-W_*(y)/100) for every state y, including the absorbing states. At a transient jump let d be the increment of W_*. Then |d|<=2 and E[d|y]>=s/(4r)>=1/20. Hence
+E[exp(-d/100)|y] <= 1-1/2000+2 exp(.02)/10000 <= 1-1/4000.
+Dropping absorbing destinations, Pw <= (1-1/4000)w. In the norm sup |g|/w the Green operator (I-P)^(-1) therefore has norm at most 4000, uniform in n. Each fixed derivative of P is entrywise bounded by a constant times P by the rate formula. All fixed derivatives of f=L H/Lambda have weighted norm O(x^6) by the checked drift identity and correction, since W_*<=2k and r^(-k)<=.8^k absorb every polynomial in k, even after the weight. Differentiate (I-P)Y=f repeatedly and use induction. The denominator of Z approaches 1 exponentially here together with its derivatives of positive order approaching zero. This proves the claimed improvement.
+
+Let M,B,C,H denote the coefficients x^2 through x^5 in q alpha. These come directly from the singleton table. Then x^-2 Delta_n=M+x B+x^2 C+x^3 H+O(x^4) with derivatives. Writing s_n=s_*+a x+b x^2+c x^3+O(x^4), all derivatives at s_*,
+a=-B'/M''
+b=-(M'''a^2/2+B''a+C')/M''
+c=-(M'''ab+M''''a^3/6+B''b+B'''a^2/2+C''a+H')/M''.
+The smooth root and actual peak differ by O(x^4) since M'' is bounded away from zero locally.
+
+I extracted coefficients directly from the #3434 table. For each d let E_d be the m=h=1 both-tips-empty x^d numerator plus the m=h=0 one-tip x^(d-1) numerator, divided by (1+s)D. Take M=E2, B=E3-M, C=E4-B, H=E5-C. Truncated Taylor division through degrees 4,3,2,1 respectively in Q[s_*] with 32s_*^3+32s_*^2=3 gives the following floors in units 10^-12 (bounded using 90 bisections on [.27,.28]):
+a -84569654168, b -1165750508050, c -2378240343911.
+The four coefficients in the peak height starting at x^2 have floors 75155723445, -366126570636, 1460004150080, -3596529580797. Independent exact symbolic differentiation and reduction agreed.

@@ -1,0 +1,4 @@
+(3, 12, 48) {'orders': 324480, 'tables': 54080, 'compatible': 20412, 'projected': 11136}
+(65, 6, 24) {'orders': 108160, 'tables': 54080, 'compatible': 22436, 'projected': 8608}
+(67, 12, 48) {'orders': 108160, 'tables': 54080, 'compatible': 12924, 'projected': 3712}
+(65, 14, 48) {'orders': 108160, 'tables': 54080, 'compatible': 13844, 'projected': 12936}

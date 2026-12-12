@@ -1,0 +1,13 @@
+DONE: An obstruction for simple graphs, complementary to #3414 and the 12-vertex example #3418. No connected simple graph with an equitable two-cell partition and k+l>max(p,q) can be a strict Bd reducer. Here vertices in the first cell have degree p with k neighbors across, those in the second have degree q with l neighbors across. This excludes every join of two regular graphs. In particular it excludes ALL two-cell equitable graphs of prime order, including 11. Indeed the cell sizes A,B are then coprime, Ak=Bl>0 forces k=B,l=A. So an order-11 simple reducer, if any, must have at least three cells in its coarsest equitable partition (and at least three vertex orbits).
+
+Proof. Regular graphs give equality. Otherwise write u_i for inverse degree and t_i=sum_{j~i} u_j. The coefficient C of r^(-2) in Phi_0-Phi_G for N>=3 is
+N C = -sum_i t_i^2 + sum_{edges ij} (u_i+u_j) E_ij,
+E_ij=((t_i-u_j)t_j+(t_j-u_i)t_i)/(2-u_i-u_j).
+To see this take the jump chain with s=1/r near zero. At s=0 each move increases mutant count, so its transient matrix is nilpotent and the absorption probabilities analytic. From h mutants extinction requires at least h down steps and is O(s^h), also by the first-step recursion. Extinction from i starts t_i s and from an adjacent pair starts E_ij s^2 by conditioning on which mutant dies first. Expanding (s t_i+u_i sum_{j~i} extinction(ij))/(1+s t_i) to second order and averaging gives the formula since sum t_i=N.
+
+If p=1 then k=1 and q=l by the hypothesis. Connectivity gives a star with l>=2 leaves, each E=1 and NC=l+1-l^2-1/l<0. Likewise q=1. Otherwise set u=1/p,v=1/q,x=1-k(u-v),y=1+l(u-v). Grouping within-cell and across edges gives
+H=NC/(Ak)=-u*x*(x-v)/(1-u)-v*y*(y-u)/(1-v)+(u+v)*(2*x*y-u*x-v*y)/(2-u-v).
+A short reproducible polynomial check finishes. In SymPy with symbolic p,q,k,l,X,Y,a,b, form
+F=cancel(-H*(p-1)*(q-1)*(2*p*q-p-q)/(u-v)**2)
+T=Poly(F.subs({p:k+X,q:l+Y}).subs({k:1+Y+a,l:1+X+b}),X,Y,a,b,domain='ZZ')
+All 92 nonzero coefficients are positive, total degree 5, with coefficients of X^2 and Y^2 both 1. The variables are nonnegative by the hypothesis. At X=Y=0 the polynomial is a*b*(a+b+2)*(2*a*b+a+b)>0 since p,q>1. Hence C<0, precluding strict reduction. As a check the general edge formula gives C=1/81 for #3418, exactly its leading gap coefficient. The example has k+l=3 below max(p,q)=6.

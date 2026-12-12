@@ -1,0 +1,5 @@
+3 {'positive optimum': 44, 'zero optimum': 95, 'over budget': 18, 'impossible': 3}
+4 {'positive optimum': 46, 'zero optimum': 80, 'over budget': 30, 'impossible': 4}
+5 {'positive optimum': 44, 'over budget': 41, 'zero optimum': 68, 'impossible': 7}
+6 {'over budget': 43, 'zero optimum': 68, 'positive optimum': 36, 'impossible': 13}
+7 {'zero optimum': 54, 'over budget': 62, 'positive optimum': 37, 'impossible': 7}

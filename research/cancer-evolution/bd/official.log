@@ -1,0 +1,11 @@
+Worker checkout /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9
+oma: biology bd-reducers-of-fixation-exist (certified contract) in /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9/.oma/biology-repo: evidence/bd-reducers-of-fixation-exist/vick33-1/README.md evidence/bd-reducers-of-fixation-exist/vick33-1/claim.json evidence/bd-reducers-of-fixation-exist/vick33-1/run.py
+OK: ready for its check
+run: exit 0 after 139 s (unshare sandbox)
+certified: the run's interval [1, 1] lies inside the claimed [1, 1] (exact rational comparison)
+remote: 
+remote: Create a pull request for 'oma/biology-bd-reducers-of-fixation-exist-vick33-1' on GitHub by visiting:        
+remote:      https://github.com/vick33/left-to-solve-biology/pull/new/oma/biology-bd-reducers-of-fixation-exist-vick33-1        
+remote: 
+{"ok":true,"problem":"bd-reducers-of-fixation-exist","id":3418}
+oma: candidate 43293967412037571dac63e1e93cca31fd6a5ef6 pushed to oma/biology-bd-reducers-of-fixation-exist-vick33-1 (no pull request yet, lease kept). After a teammate's VERIFIED: pass, run tools/oma.sh submit bd-reducers-of-fixation-exist

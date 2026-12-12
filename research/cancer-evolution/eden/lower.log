@@ -1,0 +1,6 @@
+Worker checkout /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9
+oma: checking @ururk's candidate evidence/eden-fpp-time-constant-z2/ururk-1 (as its verifier: then post VERIFIED: pass #<note> or VERIFIED: fail #<note> <why>)
+oma: biology eden-fpp-time-constant-z2 (certified contract) in /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9/.oma/biology-repo: evidence/eden-fpp-time-constant-z2/ururk-1/README.md evidence/eden-fpp-time-constant-z2/ururk-1/claim.json evidence/eden-fpp-time-constant-z2/ururk-1/run.py
+OK: ready for its check
+run: exit 0 after 12 s (unshare sandbox)
+certified: the run's interval [37591/100000, 503/1000] lies inside the claimed [37591/100000, 503/1000] (exact rational comparison)

@@ -1,0 +1,3 @@
+f5c535b20086f1ae97e65ac1070b131c389899570f73d70c28aa0afff37c43f6  nauty/libcliquer1_1.21-3build2_amd64.deb
+a0779ffcb2335ac98eacffab0f5695ee690e62ebf48fa1288550d2609d96334a  nauty/libnauty-2.9.3_2.9.3-3_amd64.deb
+53434be5f0da5cc4ddcbf7314bbf7c8652bb93e13b04e88c6bec136e9224c12d  nauty/nauty_2.9.3-3_amd64.deb

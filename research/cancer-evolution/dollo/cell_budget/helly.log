@@ -1,0 +1,6 @@
+4 rows, 1024 families, feasible 864 minimal obstructions by size (duplicate request sets folded): Counter({2: 11328, 1: 2624, 3: 64}) individual forbidden cells: Counter({2: 5280, 1: 1472})
+Three-star requires all three size restrictions for infeasibility
+5 rows, sampled 1500 families, all requests: Counter({2: 5800, 1: 914, 3: 21}) individual cells: Counter({2: 4425, 1: 902})
+6 rows, sampled 1500 families, all requests: Counter({2: 8033, 1: 881, 3: 16}) individual cells: Counter({2: 5757, 1: 868})
+7 rows, sampled 1500 families, all requests: Counter({2: 8815, 1: 888, 3: 15}) individual cells: Counter({2: 6127, 1: 878})
+8 rows, sampled 1500 families, all requests: Counter({2: 9400, 1: 899, 3: 20}) individual cells: Counter({2: 6520, 1: 892})

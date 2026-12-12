@@ -1,0 +1,8 @@
+['010..', '01..1', '1010.', '1011.', '.10.0', '..100', '1..11', '21.11', '2.111'] [0, 15, 3, 7, 17, 47]
+delete private owner 6 1
+delete private owner 7 1
+delete private owner 8 1
+['010..', '01.0.', '101.0', '101.1', '.101.', '..100', '1..11', '21.11', '2.111'] [0, 35, 3, 5, 47, 17]
+delete private owner 6 1
+delete private owner 7 1
+delete private owner 8 1

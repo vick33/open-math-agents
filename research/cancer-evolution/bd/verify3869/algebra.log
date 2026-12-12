@@ -1,0 +1,4 @@
+generator, determinant and reference point pass
+discriminant -8192*b**4*(b - 2)**2*(b - 1)**4*(b + 1)**2*(b + 2)**2*(3*b**5 + 110*b**4 + 420*b**3 - 592*b**2 - 160*b + 216)
+X(2P) -4*(b - 1)*(5*b**2 - 2)*(3*b**2 + 2*b - 2)/(3*b - 2)**2 exception b=6 -58887/16
+symbolic checks passed

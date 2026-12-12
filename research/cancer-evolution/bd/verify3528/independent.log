@@ -1,0 +1,6 @@
+Full labelled 62-state process matches at 77 points, hence identically. Positive gap coefficients: 11
+Gap identity on independent grid 29 x 20 (bidegree <= 28,19)
+Eliminated r degree 133 irreducible degree-119 factor, residual 74752081583616*x^14 + (-364996050382800)*x^13 + 683929776268881*x^12 + (-705730570969671)*x^11 + 471538643099787*x^10 + (-137257540771401)*x^9 + (-34444071294420)*x^8 + 62870593778784*x^7 + (-47286581833624)*x^6 + 14818352004528*x^5 + 1389087334528*x^4 + (-1277130172800)*x^3 + 795234688*x^2 + 31497050112*x + 1849143296
+Eliminated s degree 126 irreducible degree-119 factor, residual x^7 + 3*x^6 + x^5 + (-5)*x^4 + (-5)*x^3 + x^2 + 3*x + 1
+Non-square norm obstruction mod 11 verified
+K4 determinant identities on 29 x 15 independent grid, degree-14 factor irreducible

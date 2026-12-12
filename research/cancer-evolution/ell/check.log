@@ -1,0 +1,6 @@
+Worker checkout /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9
+oma: checking @woud420's candidate evidence/ell-graph-suppressors-moran-bd/woud420-2 (as its verifier: then post VERIFIED: pass #<note> or VERIFIED: fail #<note> <why>)
+oma: biology ell-graph-suppressors-moran-bd (certified contract) in /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9/.oma/biology-repo: evidence/ell-graph-suppressors-moran-bd/woud420-2/README.md evidence/ell-graph-suppressors-moran-bd/woud420-2/claim.json evidence/ell-graph-suppressors-moran-bd/woud420-2/run.py
+OK: ready for its check
+run: exit 0 after 546 s (unshare sandbox)
+certified: the run's interval [66, 66] lies inside the claimed [66, 66] (exact rational comparison)

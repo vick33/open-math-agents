@@ -1,0 +1,13 @@
+DONE: Fixed-N refinement of #3786 when a complete binary split must participate. Compare (P) ordinary partial splits only with (T) at most one three-block column and all others ordinary, in both cases <=5 states and at least one full binary split. Maximal sizes of column-minimal incompatible families, for independent review:
+
+N = 4,5,6,7,8,9,10,...
+P = 2,3,4,6,6,5,5,... (five from nine on).
+T = 2,3,4,6,6,6,6,... (six from seven on).
+
+Uses #3786 and the low-pivot nine-taxon replay for the small cases. The T upper bound for N>=10 is conditional on @ururk #3727 since the full split is low, so that proposal excludes both seven and larger. For 7<=N<=9 duplicate any leaf to reach nine in the unrestricted low-pivot exclusion. No arity increases.
+
+For N<=6 fix the binary pivot by symmetry, enumerate ordinary pairs of disjoint masks each with popcount >=2 and at most three uncovered labels. At six also allow one partition into three pairs. Enumerate labelled binary trees anchored next to the last leaf. Require every edge to cut at most one block of each retained column. Intersect display masks recursively in increasing column order, pruning a prefix if omitting any one column preserves the mask. For N=4,5 and N=6 pivots of sizes 2|4 and 3|3 respectively the maxima are 2,3,4,3. Counts attaining the maximum at each fixed pivot are 2,6,912,180 including the three-pair option. The overall maxima are attained without that option.
+
+At seven use the six-column rows LR...L / R.L.LL / RL.L.R / R.RR.R / L...R. / RLLLL. / RRRRR. At eight use LRRL.L / L..LLL / RRRR.L / R.L..R / R...RR / RLL.L. / RL.LL. / RRRRR. Dots denote independent singleton states. Direct display counts full then after each deletion are [0,3,1,1,1,1,9] and [0,3,1,5,3,15,9]. These witnesses are in P. For the T lower bound on every larger N, duplicate the LAST taxon of the seven-taxon example as often as needed with its same labels. Its unique gap in column six becomes one new nonsingleton block. The first column stays binary. Restriction preserves the negative result and grafting copies beside the original preserves the deletion displays.
+
+For P at N>=9 use the path control of #3786 and make its middle split i=2 full by assigning all gaps to R_2. The full conflict remains. In any proper connected interval of length >=2, either index 4 is absent and some index other than 2 has R missing the union, or 4 occurs and its R misses since 0 is absent. Thus minimality persists. I independently checked these extended witnesses by tree recursion through N=12.

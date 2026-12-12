@@ -1,0 +1,5 @@
+4 {'labelled': 3779136, 'tests': 164070, 'labelled_single_mask': 1265625, 'feasible': 2015, 'feasible_labelled': 40672}
+5 {'labelled': 2500, 'tests': 2500, 'feasible': 1615, 'feasible_labelled': 1615, 'labelled_single_mask': 42}
+6 {'labelled': 2500, 'tests': 2500, 'feasible': 1458, 'feasible_labelled': 1458, 'labelled_single_mask': 32}
+7 {'labelled': 2500, 'tests': 2500, 'feasible': 1358, 'feasible_labelled': 1358, 'labelled_single_mask': 35}
+8 {'labelled': 2500, 'tests': 2500, 'feasible': 1323, 'feasible_labelled': 1323, 'labelled_single_mask': 29}

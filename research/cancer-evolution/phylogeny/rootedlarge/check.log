@@ -1,0 +1,20 @@
+3 control SAT 0.001
+['LLL', 'LLL', 'L.R', 'RL.', '.RL']
+3 few UNSAT 0.001
+3 multiple UNSAT 0.0
+3 cut UNSAT 0.0
+4 control SAT 0.006
+['LLLL', 'LLLL', 'L..R', 'LLLL', 'LLLL', 'LLLL', 'R.L.', '.LR.', '.R.L']
+4 few UNSAT 0.02
+4 multiple UNSAT 0.006
+4 cut UNSAT 0.006
+5 control SAT 0.027
+['LLLLL', 'LLLLL', 'LLLLL', 'LLLLL', 'LLLLL', 'LLLLL', 'LLLLL', 'L.R..', 'R..L.', '.L.R.', '.R..L', '..L.R']
+5 few UNSAT 0.686
+5 multiple UNSAT 0.309
+5 cut UNSAT 0.171
+6 control SAT 0.893
+['LLLLLL', 'LLLLLL', 'LLLLLL', 'LLLLLL', 'LLLLLL', 'LLLLLL', 'LLLLLL', 'LLLLLL', 'L....R', 'RL....', '.R..L.', '..L.R.', '..RL..', '...R.L']
+6 few UNSAT 38.643
+6 multiple UNSAT 30.426
+6 cut UNSAT 16.702

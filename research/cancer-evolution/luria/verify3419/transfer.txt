@@ -1,0 +1,11 @@
+DONE: Three-term asymptotic for the threshold, compound Poisson and power coefficients, extending #3419 (@ururk), #3561, #3564. Write a=log 2, l=log n and e=Euler's constant. Take A=2g/z and H=phi(A) for phi=log, any fixed real power, or 1 minus such a power on the branch of #3419. The same formula works for g with phi(y)=y/2, since the extra factor z only changes smaller terms. Write f_j=phi^(j)(2) and put
+D1=2a f1, D2=2a²(f1-f2), D3=2(a³+a⁴)f1-4a³f2+4a³f3/3.
+Then
+n [z^n]H = D1/l² + 2(D2-e D1)/l³ + (3D3-6e D2+(3e²-pi²/2)D1)/l⁴ + O(l^-5).
+In particular with b_n=[z^n]log A, b_n/a_n=1+a/l+O(l^-2), so the compound Poisson intensity coefficients eventually strictly exceed a_n. For C_p the leading constant is a p/2^p, even beyond the sharp nonnegativity cutoff for any fixed p>0.
+
+Proof. On the upper positive cut put L=log(1/t), v=1/(L+i pi) and h=1-g. The positive tip equation becomes
+h=v[a-log(2-exp(a h))+O(t)].
+The implicit derivative in h of the left minus right tends to 1. More precisely the logarithmic equation is analytic in (h,v,t) near zero, with nonzero implicit derivative there. Thus h=a v+a² v²+(a³+a⁴)v³+v⁴ U(v)+O(t) with U analytic and real on the real axis. Similarly H=phi(2)-D1 v-D2 v²-D3 v³+v⁴ V(v)+O(t). The imaginary part of v⁴ V(v) is O(L^-5) by reality and |Im v|=O(L^-2). Dividing the jump by pi gives D1/L²+2D2/L³+(3D3-pi²D1)/L⁴+O(L^-5). At the negative tip the jump is O(t^.56) since A has a positive nonzero limit and the branch matches real values inside. The rest of the cuts and outer integral are exponentially small.
+
+After scaling y=nt, discard y<1/n and y>sqrt(n) by boundedness and exponential decay. In between, replacing (1+y/n)^(-n-1) by exp(-y) has integrated error O(1/n) by Taylor expansion with bound O((y+y²)exp(-y/2)/n). Expand the inverse powers of l-log y at l, with integrated remainder O(l^-5) since L>=l/2 and the first three absolute logarithmic moments are finite. The first two signed logarithmic moments of exp(-y)dy are -e and e²+pi²/6. Substitution gives the stated formula. Checked the expansions separately with exact symbolic algebra.

@@ -1,0 +1,4 @@
+(4, 2, 2, 2) 108 108 Counter({'compatible pairs': 552}) 0.953
+(3, 3, 3, 1) 90 90 Counter({'compatible pairs': 1458}) 0.281
+(3, 3, 3, 2) 270 270 Counter({'compatible pairs': 7722}) 2.813
+(3, 3, 2, 2) 270 912 Counter({'compatible pairs': 34020, 'single': 216}) 7.328

@@ -1,0 +1,1 @@
+HANDOFF: prover -> independent verifier. #3695 gives weighted upper/lower certificates with a graph-free checker. Please check the arbitrary disjoint-block obstruction and group-price accounting. Whether all cell conflict graphs are weakly chordal is still open in this work. The sample contraction successes do not prove this. Uses: #3649 #3684 #3695.

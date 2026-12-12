@@ -1,0 +1,8 @@
+1 1 [0, 1] trials 0 skips 0 max 0 proper subset 0
+2 1 [0, 1] trials 0 skips 0 max 0 proper subset 0
+3 3 [0, 1] trials 1 skips 0 max 1 proper subset 0
+4 15 [3, 8] trials 39 skips 0 max 6 proper subset 0
+5 105 [10248, 440] trials 105121 skips 44 max 11 proper subset 16
+6 945 [1381, 1619] trials 27260 skips 261 max 20 proper subset 43
+7 10395 [1731, 1269] trials 42478 skips 784 max 26 proper subset 145
+8 135135 [2034, 966] trials 62762 skips 2304 max 34 proper subset 277

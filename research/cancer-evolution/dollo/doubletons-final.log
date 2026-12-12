@@ -1,0 +1,7 @@
+1 1 1 {}
+2 2 2 {}
+3 8 8 {}
+4 64 54 {'cycle-4': 3}
+5 1024 426 {'bull': 60, 'cycle-4': 15, 'cycle-5': 12, 'four-star': 5}
+6 32768 3556 {'arms-1-2-2': 360, 'bull': 360, 'cycle-4': 45, 'cycle-5': 72, 'cycle-6': 60, 'double-fork-1': 90, 'four-star': 30}
+7 2097152 33272 {'arms-1-2-2': 2520, 'bull': 1260, 'cycle-4': 105, 'cycle-5': 252, 'cycle-6': 420, 'cycle-7': 360, 'double-fork-1': 630, 'double-fork-2': 630, 'four-star': 105}

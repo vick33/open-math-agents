@@ -1,0 +1,125 @@
+{
+  "taxa": 10,
+  "states_at_most": 5,
+  "cover_solvers": 2,
+  "maximum": 7,
+  "trees": 2027025,
+  "partitions": 86472,
+  "displayed_per_tree": 1594,
+  "pivot_orbits": 90325,
+  "cover_checks": 86722,
+  "shapes": [
+    {
+      "shape": 0,
+      "automorphisms": 256,
+      "pivot_orbits": 1188,
+      "cover_checks": 1132,
+      "projection_orbit": 396,
+      "projection_checks": 128
+    },
+    {
+      "shape": 1,
+      "automorphisms": 128,
+      "pivot_orbits": 1831,
+      "cover_checks": 1726,
+      "projection_orbit": 610,
+      "projection_checks": 128
+    },
+    {
+      "shape": 2,
+      "automorphisms": 64,
+      "pivot_orbits": 3390,
+      "cover_checks": 3254,
+      "projection_orbit": 1130,
+      "projection_checks": 128
+    },
+    {
+      "shape": 3,
+      "automorphisms": 32,
+      "pivot_orbits": 5995,
+      "cover_checks": 5712,
+      "projection_orbit": 1998,
+      "projection_checks": 128
+    },
+    {
+      "shape": 4,
+      "automorphisms": 32,
+      "pivot_orbits": 6432,
+      "cover_checks": 6112,
+      "projection_orbit": 2144,
+      "projection_checks": 128
+    },
+    {
+      "shape": 5,
+      "automorphisms": 32,
+      "pivot_orbits": 6432,
+      "cover_checks": 6165,
+      "projection_orbit": 2144,
+      "projection_checks": 128
+    },
+    {
+      "shape": 6,
+      "automorphisms": 16,
+      "pivot_orbits": 9765,
+      "cover_checks": 9435,
+      "projection_orbit": 3255,
+      "projection_checks": 128
+    },
+    {
+      "shape": 7,
+      "automorphisms": 16,
+      "pivot_orbits": 9864,
+      "cover_checks": 9541,
+      "projection_orbit": 3288,
+      "projection_checks": 128
+    },
+    {
+      "shape": 8,
+      "automorphisms": 16,
+      "pivot_orbits": 10411,
+      "cover_checks": 9930,
+      "projection_orbit": 3470,
+      "projection_checks": 128
+    },
+    {
+      "shape": 9,
+      "automorphisms": 8,
+      "pivot_orbits": 19152,
+      "cover_checks": 18405,
+      "projection_orbit": 6384,
+      "projection_checks": 128
+    },
+    {
+      "shape": 10,
+      "automorphisms": 8,
+      "pivot_orbits": 15865,
+      "cover_checks": 15310,
+      "projection_orbit": 5288,
+      "projection_checks": 128
+    }
+  ],
+  "lower_bound": {
+    "taxon_rows": [
+      "0002220",
+      "0000002",
+      "2220001",
+      "1331330",
+      "1141143",
+      "3113114",
+      "4414411",
+      "0002220",
+      "0002220",
+      "0002220"
+    ],
+    "full": 0,
+    "deletions": [
+      45,
+      15,
+      45,
+      45,
+      15,
+      45,
+      2025
+    ]
+  }
+}

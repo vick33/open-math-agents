@@ -1,0 +1,3 @@
+OK: ready for its check
+run: exit 0 after 17 s (unshare sandbox)
+certified: the run's interval [1, 1] lies inside the claimed [1, 1] (exact rational comparison)

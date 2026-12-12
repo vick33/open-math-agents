@@ -1,0 +1,6 @@
+Expected Counter({'partial': 722, 'one': 344, 'two': 69, 'ternary': 69, 'joint': 37, 'ten': 30, 'individual': 18})
+ten.log 85 matched, 0 repeated
+kissat.log 1259 matched, 55 repeated
+cross.log 413 matched, 413 repeated
+Unique 1289 remaining Counter()
+ALL 1289 MATCH

@@ -1,0 +1,24 @@
+11 3 cadical195 False
+11 3 kissat404 False
+11 2 cadical195 True
+['LRR.L', 'L.RLL', 'RR.RL', 'RR.RL', 'RR.RL', 'R.LLL', 'RLR.R', 'R.RRR', '.LL..', '.RRR.']
+11 2 kissat404 True
+['LRL.L', 'LRL.L', 'LR.LL', 'L.LRL', 'L.LRL', 'L.LRL', '.L..R', '.RLRR', 'LRRL.', 'RL.R.']
+12 3 cadical195 False
+12 3 kissat404 False
+12 2 cadical195 True
+['LL.RL', 'RLR.L', 'RLR.L', 'R.RRL', 'RLL.R', 'R.LRR', 'R..LR', '.LLRR', '.LLRR', 'LLLR.', 'RR.L.']
+12 2 kissat404 True
+['L.RRL', 'RLL.L', 'RR.RL', 'RR.RL', 'RR.RL', 'R.LLL', '.RRRL', 'L.R.R', '.LR.R', 'RRRL.', 'RRRL.']
+13 3 cadical195 False
+13 3 kissat404 False
+13 2 cadical195 True
+['L.LRL', 'R.RRL', 'LRR.R', 'LRR.R', 'LRR.R', 'LR.RR', 'LR.RR', 'LR.RR', 'L.RLR', '.RRRR', 'LLLR.', 'LLRL.']
+13 2 kissat404 True
+['RR.RL', 'R.LRL', 'L.RRR', 'RL.LR', 'RRR.R', 'RRR.R', 'RRR.R', 'R.LLR', '.RRRR', '.RRRR', 'LL.R.', 'RRRR.']
+14 3 cadical195 False
+14 3 kissat404 False
+14 2 cadical195 True
+['LR.LL', 'RRR.L', 'RRR.L', 'RRR.L', 'R.RLL', 'R.RLL', 'R.RLL', '.RRLL', '.RRLL', 'RL.LR', 'RR.RR', 'LRLL.', 'RLLL.']
+14 2 kissat404 True
+['LRL.L', 'RRR.L', 'RLL.R', 'RR.RR', 'RR.RR', 'RR.RR', 'R.LRR', 'R.LRR', 'R.LRR', '.RLRR', '.RLRR', 'LRLL.', 'RLLL.']

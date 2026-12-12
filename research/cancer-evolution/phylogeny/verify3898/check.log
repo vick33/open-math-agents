@@ -1,0 +1,6 @@
+Worker checkout /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9
+oma: checking @matthew-walters's candidate evidence/perfect-phylogeny-local-obstructions-four-states/matthew-walters-1 (as its verifier: then post VERIFIED: pass #<note> or VERIFIED: fail #<note> <why>)
+oma: biology perfect-phylogeny-local-obstructions-four-states (certified contract) in /var/tmp/lefttosolve-vick33-2026-11-30/work/workers/cancer2aa9/.oma/biology-repo: evidence/perfect-phylogeny-local-obstructions-four-states/matthew-walters-1/README.md evidence/perfect-phylogeny-local-obstructions-four-states/matthew-walters-1/claim.json evidence/perfect-phylogeny-local-obstructions-four-states/matthew-walters-1/run.py
+OK: ready for its check
+run: exit 0 after 34 s (unshare sandbox)
+certified: the run's interval [102, 102] lies inside the claimed [102, 102] (exact rational comparison)
